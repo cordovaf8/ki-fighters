@@ -3,6 +3,11 @@
 An original grid-based battle game: 6x3 arena, Ki blasts, technique cards,
 beam clashes and transformations. Built with Phaser 4.
 
+This is the browser battle simulator, played on GitHub Pages or by opening
+`index.html`. The full-featured Windows game split off into its own separate
+project (the `ki-legends-desktop` repo) on 2026-11-19; changes to one do not
+affect the other.
+
 ## Play
 
 Double-click **index.html**. It opens in your browser and runs straight from
