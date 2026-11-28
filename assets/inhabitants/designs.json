@@ -1,0 +1,706 @@
+[
+  {
+    "id": "stormbreak",
+    "name": "Stormbreak Highlands",
+    "theme": "Warm mountain village; cedar green, slate blue, cream, copper details; practical layered clothing and rain wraps.",
+    "inhabitants": [
+      {
+        "id": "stormbreak-market-steward",
+        "key": "market-steward",
+        "name": "Market steward",
+        "appearance": "adult brown-skinned woman, dark braided bun, cream blouse, cedar apron, copper belt clasp"
+      },
+      {
+        "id": "stormbreak-terrace-grower",
+        "key": "terrace-grower",
+        "name": "Terrace grower",
+        "appearance": "older tan man, short gray beard, straw hat, slate work tunic, earth-brown trousers"
+      },
+      {
+        "id": "stormbreak-clinic-helper",
+        "key": "clinic-helper",
+        "name": "Clinic helper",
+        "appearance": "young dark-skinned woman, short black curls, green wrap coat, cream medical satchel"
+      },
+      {
+        "id": "stormbreak-relay-apprentice",
+        "key": "relay-apprentice",
+        "name": "Relay apprentice",
+        "appearance": "young light-skinned man, auburn crop, blue-gray overalls, copper goggles above forehead"
+      },
+      {
+        "id": "stormbreak-school-neighbor",
+        "key": "school-neighbor",
+        "name": "School neighbor",
+        "appearance": "elderly light-skinned woman, silver bun, plum shawl, long cream skirt, sturdy boots"
+      },
+      {
+        "id": "stormbreak-courier-resident",
+        "key": "courier-resident",
+        "name": "Courier resident",
+        "appearance": "brown-skinned adult with short dark hair, teal scarf, tan travel vest, compact shoulder bag"
+      },
+      {
+        "id": "stormbreak-roof-mender",
+        "key": "roof-mender",
+        "name": "Roof mender",
+        "appearance": "stocky medium-skinned woman, black tied hair, rust headwrap, slate padded vest, rolled sleeves"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "titan-canyon",
+    "name": "Titan Canyon",
+    "theme": "Desert canyon mining settlements; ochre, rust, indigo, stone gray; dust scarves, sturdy civilian workwear.",
+    "inhabitants": [
+      {
+        "id": "titan-canyon-quarry-worker",
+        "key": "quarry-worker",
+        "name": "Quarry worker",
+        "appearance": "broad tan woman, dark braid, ochre work vest, gray trousers, thick gloves"
+      },
+      {
+        "id": "titan-canyon-freight-clerk",
+        "key": "freight-clerk",
+        "name": "Freight clerk",
+        "appearance": "slim dark-skinned man, short curls, indigo waistcoat, cream sleeves, belt pouch"
+      },
+      {
+        "id": "titan-canyon-stoneborn-mason",
+        "key": "stoneborn-mason",
+        "name": "Stoneborn mason",
+        "appearance": "friendly broad nonhuman stone-skinned adult, rounded slate brow plates, rust apron, canvas trousers"
+      },
+      {
+        "id": "titan-canyon-water-carrier",
+        "key": "water-carrier",
+        "name": "Water carrier",
+        "appearance": "brown-skinned woman, turquoise headwrap, loose cream tunic, small closed water flask at hip"
+      },
+      {
+        "id": "titan-canyon-lift-mechanic",
+        "key": "lift-mechanic",
+        "name": "Lift mechanic",
+        "appearance": "older pale man, gray mustache, leather cap, copper goggles, ochre overalls"
+      },
+      {
+        "id": "titan-canyon-road-trader",
+        "key": "road-trader",
+        "name": "Road trader",
+        "appearance": "dark-skinned older woman, broad sand hat, terracotta shawl, blue travel skirt"
+      },
+      {
+        "id": "titan-canyon-mineral-sorter",
+        "key": "mineral-sorter",
+        "name": "Mineral sorter",
+        "appearance": "small green reptilian civilian with blunt crest, round muzzle, indigo work shirt, ochre apron, short tail close to body"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "moonveil",
+    "name": "Moonveil Basin",
+    "theme": "Lakeside shrines and fishing villages; muted teal, silver, lavender, reed beige; soft water-resistant wraps.",
+    "inhabitants": [
+      {
+        "id": "moonveil-boatkeeper",
+        "key": "boatkeeper",
+        "name": "Boatkeeper",
+        "appearance": "tan older woman, black-gray braid, teal vest, rolled beige trousers"
+      },
+      {
+        "id": "moonveil-reed-weaver",
+        "key": "reed-weaver",
+        "name": "Reed weaver",
+        "appearance": "dark-skinned woman, silver headscarf, lavender dress, beige work apron"
+      },
+      {
+        "id": "moonveil-shrine-attendant",
+        "key": "shrine-attendant",
+        "name": "Shrine attendant",
+        "appearance": "slim pale man, straight dark bob, white and muted blue layered robe"
+      },
+      {
+        "id": "moonveil-lakefolk-fisher",
+        "key": "lakefolk-fisher",
+        "name": "Lakefolk fisher",
+        "appearance": "friendly blue-green amphibian adult, smooth rounded head, fin ears, dark teal tunic, beige sash"
+      },
+      {
+        "id": "moonveil-sluice-tender",
+        "key": "sluice-tender",
+        "name": "Sluice tender",
+        "appearance": "stocky brown-skinned man, short beard, slate cap, blue work jacket, hip tool pouch"
+      },
+      {
+        "id": "moonveil-lantern-maker",
+        "key": "lantern-maker",
+        "name": "Lantern maker",
+        "appearance": "older medium-skinned woman, white bun, plum vest, cream long sleeves, silver belt"
+      },
+      {
+        "id": "moonveil-basin-traveler",
+        "key": "basin-traveler",
+        "name": "Basin traveler",
+        "appearance": "young dark-skinned adult, short hair, pale hood down, sage rain cape, lavender trousers"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "inferno",
+    "name": "Inferno Caldera",
+    "theme": "Volcanic workshops and hot settlements; charcoal, ember orange, ash cream, burnished brass; heat-resistant civilian clothes.",
+    "inhabitants": [
+      {
+        "id": "inferno-forge-worker",
+        "key": "forge-worker",
+        "name": "Forge worker",
+        "appearance": "dark-skinned muscular woman, close hair, orange bandanna, charcoal apron, cream trousers"
+      },
+      {
+        "id": "inferno-furnace-tender",
+        "key": "furnace-tender",
+        "name": "Furnace tender",
+        "appearance": "tan man, black beard, brass goggles, ash coat, orange gloves"
+      },
+      {
+        "id": "inferno-ashfolk-potter",
+        "key": "ashfolk-potter",
+        "name": "Ashfolk potter",
+        "appearance": "friendly nonhuman slate-gray skin, small blunt forehead ridges, warm amber eyes, cream shirt, rust apron"
+      },
+      {
+        "id": "inferno-supply-runner",
+        "key": "supply-runner",
+        "name": "Supply runner",
+        "appearance": "young brown-skinned woman, dark ponytail, orange short coat, charcoal travel trousers, hip bag"
+      },
+      {
+        "id": "inferno-heat-medic",
+        "key": "heat-medic",
+        "name": "Heat medic",
+        "appearance": "older light-skinned man, white short beard, cream hood down, terracotta medical coat"
+      },
+      {
+        "id": "inferno-glass-artisan",
+        "key": "glass-artisan",
+        "name": "Glass artisan",
+        "appearance": "medium-skinned woman, plum curls, round goggles on head, brass-trimmed charcoal vest"
+      },
+      {
+        "id": "inferno-shelter-cook",
+        "key": "shelter-cook",
+        "name": "Shelter cook",
+        "appearance": "stocky dark-skinned older woman, cream headwrap, orange apron over dark long tunic"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "emerald",
+    "name": "Emerald Sanctuary",
+    "theme": "Living forest sanctuary and refugee gardens; moss, cream, plum, warm bark; humans and gentle plantlike or green-skinned residents.",
+    "inhabitants": [
+      {
+        "id": "emerald-garden-tender",
+        "key": "garden-tender",
+        "name": "Garden tender",
+        "appearance": "brown-skinned woman, braided dark hair, moss dress, cream short apron"
+      },
+      {
+        "id": "emerald-grovefolk-healer",
+        "key": "grovefolk-healer",
+        "name": "Grovefolk healer",
+        "appearance": "gentle green-skinned long-eared adult, smooth bald head, cream robe, plum sash"
+      },
+      {
+        "id": "emerald-seed-keeper",
+        "key": "seed-keeper",
+        "name": "Seed keeper",
+        "appearance": "small friendly bark-skinned humanoid, leafy hair tuft, amber eyes, plum vest, moss trousers"
+      },
+      {
+        "id": "emerald-refuge-parent",
+        "key": "refuge-parent",
+        "name": "Refuge parent",
+        "appearance": "dark-skinned adult, short black curls, patched cream wrap coat, brown travel bag"
+      },
+      {
+        "id": "emerald-canopy-carpenter",
+        "key": "canopy-carpenter",
+        "name": "Canopy carpenter",
+        "appearance": "tan broad man, dark tied hair, moss vest, bark-brown work trousers, cream belt"
+      },
+      {
+        "id": "emerald-sanctuary-elder",
+        "key": "sanctuary-elder",
+        "name": "Sanctuary elder",
+        "appearance": "older green-skinned woman, pale vine-like hair, plum shawl, cream skirt"
+      },
+      {
+        "id": "emerald-herb-gatherer",
+        "key": "herb-gatherer",
+        "name": "Herb gatherer",
+        "appearance": "young medium-skinned woman, copper-red bob, cream tunic, green hood down, small belt pouches"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "scarlet-heights",
+    "name": "Scarlet Dragon Heights",
+    "theme": "Highland temple communities with bells and incense; burgundy, charcoal, cream, muted gold; civilian robes and mountain wraps.",
+    "inhabitants": [
+      {
+        "id": "scarlet-heights-bell-tender",
+        "key": "bell-tender",
+        "name": "Bell tender",
+        "appearance": "tan older man, salt-gray beard, burgundy vest, cream sleeves, charcoal trousers"
+      },
+      {
+        "id": "scarlet-heights-incense-maker",
+        "key": "incense-maker",
+        "name": "Incense maker",
+        "appearance": "dark-skinned woman, black bun, charcoal dress, red apron, gold clasp"
+      },
+      {
+        "id": "scarlet-heights-temple-steward",
+        "key": "temple-steward",
+        "name": "Temple steward",
+        "appearance": "pale adult with shaved head, cream robe, burgundy sash, simple sandals"
+      },
+      {
+        "id": "scarlet-heights-ridge-courier",
+        "key": "ridge-courier",
+        "name": "Ridge courier",
+        "appearance": "brown-skinned young woman, short black hair, red scarf, dark travel jacket, shoulder pouch"
+      },
+      {
+        "id": "scarlet-heights-dragonkin-resident",
+        "key": "dragonkin-resident",
+        "name": "Dragonkin resident",
+        "appearance": "friendly small russet-scaled humanoid, short blunt horns, cream vest, charcoal pants, short close-held tail"
+      },
+      {
+        "id": "scarlet-heights-tea-keeper",
+        "key": "tea-keeper",
+        "name": "Tea keeper",
+        "appearance": "older brown-skinned woman, white braid, muted gold shawl, burgundy skirt"
+      },
+      {
+        "id": "scarlet-heights-temple-carpenter",
+        "key": "temple-carpenter",
+        "name": "Temple carpenter",
+        "appearance": "stocky light-skinned man, auburn beard, charcoal headband, burgundy work tunic, cream belt"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "solar-dominion",
+    "name": "Solar Dominion",
+    "theme": "Sunlit civic capital; ivory, gold, navy, terracotta; dignified everyday clothing, varied classes, no royal battle armor.",
+    "inhabitants": [
+      {
+        "id": "solar-dominion-archive-assistant",
+        "key": "archive-assistant",
+        "name": "Archive assistant",
+        "appearance": "dark-skinned woman, high curly bun, ivory blouse, navy long vest, gold clasp"
+      },
+      {
+        "id": "solar-dominion-civic-engineer",
+        "key": "civic-engineer",
+        "name": "Civic engineer",
+        "appearance": "brown-skinned man, short hair, terracotta work coat, ivory trousers, small gold goggles"
+      },
+      {
+        "id": "solar-dominion-market-vendor",
+        "key": "market-vendor",
+        "name": "Market vendor",
+        "appearance": "stocky tan older woman, patterned gold headwrap, navy dress, ivory apron"
+      },
+      {
+        "id": "solar-dominion-sunfolk-resident",
+        "key": "sunfolk-resident",
+        "name": "Sunfolk resident",
+        "appearance": "friendly bronze-skinned nonhuman adult, subtle radial brow ridges, ivory tunic, terracotta sash"
+      },
+      {
+        "id": "solar-dominion-hospital-orderly",
+        "key": "hospital-orderly",
+        "name": "Hospital orderly",
+        "appearance": "pale young man, short blond hair, cream medical coat, navy trousers"
+      },
+      {
+        "id": "solar-dominion-district-messenger",
+        "key": "district-messenger",
+        "name": "District messenger",
+        "appearance": "young dark-skinned woman, cropped hair, navy jacket, gold scarf, cream travel bag"
+      },
+      {
+        "id": "solar-dominion-retired-teacher",
+        "key": "retired-teacher",
+        "name": "Retired teacher",
+        "appearance": "older medium-skinned man, silver curly hair, ivory robe, muted blue shawl, round spectacles"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "astral-ridge",
+    "name": "Astral Ridge",
+    "theme": "Physical mountain observatories and crystal research outposts; indigo, silver, dusty violet, cream; practical scholars and local residents.",
+    "inhabitants": [
+      {
+        "id": "astral-ridge-observatory-scholar",
+        "key": "observatory-scholar",
+        "name": "Observatory scholar",
+        "appearance": "dark-skinned woman, silver hair braid, indigo coat, cream trousers"
+      },
+      {
+        "id": "astral-ridge-lens-polisher",
+        "key": "lens-polisher",
+        "name": "Lens polisher",
+        "appearance": "tan man, black curls, round goggles, violet work apron over gray tunic"
+      },
+      {
+        "id": "astral-ridge-ridge-herder",
+        "key": "ridge-herder",
+        "name": "Ridge herder",
+        "appearance": "older brown-skinned woman, cream hood down, slate warm coat, violet sash"
+      },
+      {
+        "id": "astral-ridge-crystalfolk-resident",
+        "key": "crystalfolk-resident",
+        "name": "Crystalfolk resident",
+        "appearance": "friendly lavender mineral-skinned humanoid, small faceted hair crest, silver tunic, indigo pants, opaque solid body"
+      },
+      {
+        "id": "astral-ridge-chart-clerk",
+        "key": "chart-clerk",
+        "name": "Chart clerk",
+        "appearance": "light-skinned adult, auburn bob, cream blouse, navy waistcoat, small hip satchel"
+      },
+      {
+        "id": "astral-ridge-instrument-repairer",
+        "key": "instrument-repairer",
+        "name": "Instrument repairer",
+        "appearance": "stocky dark-skinned man, gray beard, slate cap, indigo overalls"
+      },
+      {
+        "id": "astral-ridge-night-watch-resident",
+        "key": "night-watch-resident",
+        "name": "Night watch resident",
+        "appearance": "medium-skinned woman, dark ponytail, silver-gray hood down, violet weather cape, navy trousers"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "foundry",
+    "name": "Foundry District",
+    "theme": "Industrial worker neighborhoods and coolant galleries; steel blue, faded mustard, charcoal, safety orange; civilians and friendly synthetic workers.",
+    "inhabitants": [
+      {
+        "id": "foundry-assembly-worker",
+        "key": "assembly-worker",
+        "name": "Assembly worker",
+        "appearance": "brown-skinned woman, dark tied hair, faded mustard coveralls, charcoal boots"
+      },
+      {
+        "id": "foundry-coolant-technician",
+        "key": "coolant-technician",
+        "name": "Coolant technician",
+        "appearance": "dark-skinned man, close hair, blue work coat, orange gloves, belt pouch"
+      },
+      {
+        "id": "foundry-synthetic-resident",
+        "key": "synthetic-resident",
+        "name": "Synthetic resident",
+        "appearance": "friendly humanoid robot, rounded steel-blue head, two small amber eyes, cream work vest, charcoal articulated legs"
+      },
+      {
+        "id": "foundry-dormitory-cook",
+        "key": "dormitory-cook",
+        "name": "Dormitory cook",
+        "appearance": "stocky pale older woman, gray headwrap, orange apron over blue shirt"
+      },
+      {
+        "id": "foundry-freight-auditor",
+        "key": "freight-auditor",
+        "name": "Freight auditor",
+        "appearance": "tan woman, short black bob, charcoal jacket, mustard scarf, small satchel"
+      },
+      {
+        "id": "foundry-maintenance-elder",
+        "key": "maintenance-elder",
+        "name": "Maintenance elder",
+        "appearance": "older dark-skinned man, silver beard, blue cap, patched mustard overalls"
+      },
+      {
+        "id": "foundry-freed-traveler",
+        "key": "freed-traveler",
+        "name": "Freed traveler",
+        "appearance": "medium-skinned adult, wavy auburn hair, patched cream coat, slate trousers, modest shoulder bag"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "raider-anchorage",
+    "name": "Star Raider Anchorage",
+    "theme": "Physical spaceport docks inhabited by workers, stranded travelers and liberated captives; petrol teal, rust, gray, plum; civilian aliens and humans, no pirate combat armor.",
+    "inhabitants": [
+      {
+        "id": "raider-anchorage-dock-worker",
+        "key": "dock-worker",
+        "name": "Dock worker",
+        "appearance": "dark-skinned woman, close hair, rust padded vest, gray cargo trousers"
+      },
+      {
+        "id": "raider-anchorage-alien-navigator",
+        "key": "alien-navigator",
+        "name": "Alien navigator",
+        "appearance": "friendly teal-skinned long-eared adult, short swept crest, plum coat, cream scarf, short tail tucked close"
+      },
+      {
+        "id": "raider-anchorage-cargo-broker",
+        "key": "cargo-broker",
+        "name": "Cargo broker",
+        "appearance": "older tan man, gray beard, petrol waistcoat, rust headwrap, hip pouch"
+      },
+      {
+        "id": "raider-anchorage-port-medic",
+        "key": "port-medic",
+        "name": "Port medic",
+        "appearance": "medium-skinned woman, black braided bun, cream coat, teal medical satchel"
+      },
+      {
+        "id": "raider-anchorage-salvage-dealer",
+        "key": "salvage-dealer",
+        "name": "Salvage dealer",
+        "appearance": "small friendly copper robot civilian, round dark face with amber eyes, petrol vest, compact sturdy legs"
+      },
+      {
+        "id": "raider-anchorage-stranded-pilot",
+        "key": "stranded-pilot",
+        "name": "Stranded pilot",
+        "appearance": "brown-skinned young adult, auburn cropped hair, plum flight jacket, gray trousers, goggles on head"
+      },
+      {
+        "id": "raider-anchorage-rescued-passenger",
+        "key": "rescued-passenger",
+        "name": "Rescued passenger",
+        "appearance": "older pale woman, white short curls, patched teal shawl, rust travel skirt, small bag"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  },
+  {
+    "id": "central-relay",
+    "name": "Central Relay and Calamity Rift",
+    "theme": "Damaged physical relay district; slate, cream, muted cyan, violet; engineers, evacuees and peaceful constructs, solid physical bodies, no ghosts.",
+    "inhabitants": [
+      {
+        "id": "central-relay-relay-engineer",
+        "key": "relay-engineer",
+        "name": "Relay engineer",
+        "appearance": "dark-skinned woman, short gray curls, cream utility coat, cyan belt, slate trousers"
+      },
+      {
+        "id": "central-relay-evacuation-steward",
+        "key": "evacuation-steward",
+        "name": "Evacuation steward",
+        "appearance": "tan man, dark beard, violet weather jacket, cream scarf, shoulder pouch"
+      },
+      {
+        "id": "central-relay-concord-construct",
+        "key": "concord-construct",
+        "name": "Concord construct",
+        "appearance": "friendly slim humanoid machine, rounded ivory head with two cyan eyes, slate joints, violet utility vest"
+      },
+      {
+        "id": "central-relay-district-resident",
+        "key": "district-resident",
+        "name": "District resident",
+        "appearance": "brown-skinned woman, black long braid, slate dress, cream patched shawl"
+      },
+      {
+        "id": "central-relay-old-network-scholar",
+        "key": "old-network-scholar",
+        "name": "Old network scholar",
+        "appearance": "older pale man, silver hair, round spectacles, violet coat, cream trousers"
+      },
+      {
+        "id": "central-relay-restoration-apprentice",
+        "key": "restoration-apprentice",
+        "name": "Restoration apprentice",
+        "appearance": "young dark-skinned adult, dark tied hair, cyan work vest, slate coveralls"
+      },
+      {
+        "id": "central-relay-relief-courier",
+        "key": "relief-courier",
+        "name": "Relief courier",
+        "appearance": "green-skinned long-eared civilian woman, short pale hair, cream travel jacket, violet scarf, small slate bag"
+      }
+    ],
+    "sourceLayout": {
+      "columns": 12,
+      "rows": 7,
+      "views": [
+        "south",
+        "north",
+        "east"
+      ],
+      "poses": [
+        "idle",
+        "walk-a",
+        "passing",
+        "walk-b"
+      ]
+    }
+  }
+]

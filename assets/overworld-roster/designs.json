@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sora",
+    "fighterId": "sparring",
+    "name": "Sora Kuren",
+    "className": "Sora",
+    "reference": "sparring/base-idle0.png",
+    "details": "Athletic young woman, dark purple high ponytail, charcoal sleeveless gi, red sash, red-and-white boots. Preserve her female face and long tied ponytail; relaxed open hands. Ponytail follows walking with subtle secondary sway."
+  },
+  {
+    "id": "brakka",
+    "fighterId": "brakka",
+    "name": "Brakka",
+    "className": "Brakka",
+    "reference": "brakka/base-idle0.png",
+    "details": "Preserve this broad muscular tan-skinned bald man with black beard, black sleeveless tank, olive-green loose cargo trousers, brown boots, dark wristbands and gold neck pendant. Thick torso and arms, heavy grounded gait. His base skin is warm human tan, not rock; do not add stone or magma transformation armor."
+  },
+  {
+    "id": "selune",
+    "fighterId": "selune",
+    "name": "Selune",
+    "className": "Selune",
+    "reference": "selune/base-idle0.png",
+    "details": "Preserve this pale lunar woman, silver-lavender hair, exact charcoal/purple outfit, purple scarf and split clothing panels. Calm elegant grounded walking; scarf and hair sway slightly. No halo, wings or transformation effects."
+  },
+  {
+    "id": "vorr",
+    "fighterId": "vorr",
+    "name": "Vorr",
+    "className": "Vorr",
+    "reference": "vorr/base-idle0.png",
+    "details": "Preserve this teal reptilian alien, swept head crest, sharp amber eyes, exact dark gold-trimmed coat and white scarf, clawed hands and feet. Preserve any visible short tail in the reference, tucked safely inside the cell. Do not replace alien head with a human head or add transformed golden crest."
+  },
+  {
+    "id": "zeta",
+    "fighterId": "zeta",
+    "name": "ZETA-7",
+    "className": "Zeta",
+    "reference": "zeta/base-idle0.png",
+    "details": "Preserve this mechanical humanoid, exact angular dark helmet with cyan face visor, long BLUE swept reactor plume, BLUE/dark navy base armor, blue integrated forearms, silver-gray chest details and heavy blue armored legs. Entirely mechanical head and limbs, no human face or skin. Purposeful jointed mechanical walking, no rockets, muzzle flashes or powered-up reactor effects."
+  },
+  {
+    "id": "draal",
+    "fighterId": "draal",
+    "name": "Draal",
+    "className": "Draal",
+    "reference": "draal/base-idle0.png",
+    "details": "Preserve this blue-purple dragon-like humanoid, swept head spikes, alien muzzle, muscular arms, dark brown/purple vest and loose trousers, long thick scaled tail. Tail remains attached and curls close so all anatomy fits in the cell. No final-form white mane or new armor."
+  },
+  {
+    "id": "kael",
+    "fighterId": "redhair",
+    "name": "Kael Ignis",
+    "className": "Kael",
+    "reference": "redhair/form-0-idle0.png",
+    "details": "Preserve this exact red-haired base character, angular hair silhouette, face, base outfit, waist sash and boots. Natural relaxed grounded walking; no fire, no glowing attacks and no transformed costume."
+  },
+  {
+    "id": "orun",
+    "fighterId": "green",
+    "name": "Orun",
+    "className": "Orun",
+    "reference": "green/form-0-idle0.png",
+    "details": "Preserve this bald green-skinned pointed-ear guardian, nonhuman facial structure, purple gi, white scarf, gold-edged belt and dark purple/gold boots. Preserve the base white back cloth/cape visible in the reference; no hair, no final-form crown or new armor. Calm grounded walking with subtle scarf sway."
+  },
+  {
+    "id": "aurelia",
+    "fighterId": "gold",
+    "name": "Aurelia Sol",
+    "className": "Aurelia",
+    "reference": "gold/form-0-idle0.png",
+    "details": "Preserve this exact woman, long SILVER-WHITE high ponytail bound with gold, violet eyes, black fitted outfit with GOLD armor panels, gold bracers, charcoal/gold boots, warm gold cloth accents as shown. Preserve feminine silhouette without exaggeration. Poised relaxed walking; no wings, aura or final-form armor."
+  },
+  {
+    "id": "vaelis",
+    "fighterId": "mage",
+    "name": "Vaelis",
+    "className": "Vaelis",
+    "reference": "mage/form-0-idle0.png",
+    "details": "Preserve this exact base arcane male character, swept TEAL hair and face, BLACK long coat edged in GOLD with WHITE inner coat panels, black trousers, gold gloves and black/gold boots as shown. Calm grounded walking with cloth sway; do not add a staff, floating pose, magic circles, transformed hair or new clothing."
+  }
+]

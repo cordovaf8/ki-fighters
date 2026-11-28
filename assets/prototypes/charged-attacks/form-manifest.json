@@ -1,0 +1,234 @@
+{
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "feet": {
+    "x": 128,
+    "y": 240
+  },
+  "forms": [
+    {
+      "id": "brakka",
+      "form": 1,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "brakka/forms/form-1/atlas.png",
+      "idleHeight": 201,
+      "feetY": 240
+    },
+    {
+      "id": "brakka",
+      "form": 2,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "brakka/forms/form-2/atlas.png",
+      "idleHeight": 194,
+      "feetY": 240
+    },
+    {
+      "id": "redhair",
+      "form": 1,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "kael/forms/form-1/atlas.png",
+      "idleHeight": 196,
+      "feetY": 240
+    },
+    {
+      "id": "redhair",
+      "form": 2,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "kael/forms/form-2/atlas.png",
+      "idleHeight": 196,
+      "feetY": 240
+    },
+    {
+      "id": "gold",
+      "form": 1,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "aurelia/forms/form-1/atlas.png",
+      "idleHeight": 202,
+      "feetY": 240
+    },
+    {
+      "id": "gold",
+      "form": 2,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "aurelia/forms/form-2/atlas.png",
+      "idleHeight": 204,
+      "feetY": 240
+    },
+    {
+      "id": "mage",
+      "form": 1,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "vaelis/forms/form-1/atlas.png",
+      "idleHeight": 209,
+      "feetY": 240
+    },
+    {
+      "id": "mage",
+      "form": 2,
+      "frames": 16,
+      "charge": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "transformation": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "atlas": "vaelis/forms/form-2/atlas.png",
+      "idleHeight": 208,
+      "feetY": 240
+    }
+  ]
+}

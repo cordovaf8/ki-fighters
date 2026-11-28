@@ -1,0 +1,2522 @@
+{
+  "version": 1,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "feet": {
+    "x": 128,
+    "y": 240
+  },
+  "characters": [
+    {
+      "id": "jin",
+      "name": "Jin Arashi",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "jin/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "jin/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "jin/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goro",
+      "name": "Master Goro",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 7
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 2
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "goro/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 7
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "goro/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 7
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "goro/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redgi",
+      "name": "Renzai",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "redgi/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "redgi/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "redgi/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparring",
+      "name": "Sora Kuren",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 4
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "sparring/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 2
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "sparring/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 24
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "sparring/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selune",
+      "name": "Selune",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "selune/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "selune/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "selune/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorr",
+      "name": "Vorr",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 6
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "vorr/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 6
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "vorr/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 4
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 3
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 6
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 13
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "vorr/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeta",
+      "name": "ZETA-7",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "zeta/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "zeta/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "zeta/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "draal",
+      "name": "Draal",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 28
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 1
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 25
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 6
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "draal/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 28
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 27
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 5
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "draal/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 29
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 7
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 25
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 21
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "draal/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Orun",
+      "forms": [
+        {
+          "form": 0,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "green/form-0/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 1,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "green/form-1/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "form": 2,
+          "frames": [
+            {
+              "index": 0,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 1,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 2,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 3,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 4,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 5,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 6,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 7,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 8,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 9,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 10,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 11,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 12,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 13,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 14,
+              "sourceEdgePixels": 0
+            },
+            {
+              "index": 15,
+              "sourceEdgePixels": 0
+            }
+          ],
+          "uniqueFrames": 16,
+          "atlas": "green/form-2/atlas.png",
+          "charge": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "transformation": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    }
+  ]
+}

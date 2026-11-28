@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "scope": "Animation lab and source art for the four live battle charged attacks.",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "anchor": {
+    "x": 128,
+    "y": 240
+  },
+  "characters": [
+    {
+      "id": "brakka",
+      "name": "Brakka",
+      "attack": "Faultslide",
+      "frames": 12,
+      "uniqueFrames": 12,
+      "atlas": "brakka/atlas.png",
+      "clips": {
+        "windup": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "active": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "recovery": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "timeline": {
+        "name": "Brakka",
+        "attack": "Faultslide",
+        "accent": "#eaa86d",
+        "summary": "A two-hand slam sends erupting rock slabs down one row.",
+        "response": "Change rows or cross behind the advancing front.",
+        "chargeMs": 900,
+        "warningMs": 350,
+        "endMs": 4000
+      }
+    },
+    {
+      "id": "kael",
+      "name": "Kael Ignis",
+      "attack": "Furnace Breath",
+      "frames": 12,
+      "uniqueFrames": 12,
+      "atlas": "kael/atlas.png",
+      "clips": {
+        "windup": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "active": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "recovery": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "timeline": {
+        "name": "Kael Ignis",
+        "attack": "Furnace Breath",
+        "accent": "#ff9063",
+        "summary": "A short flamethrower scorches two panels, then leaves one second of ground fire.",
+        "response": "Leave the row, stay beyond the two-panel range, or interrupt the channel.",
+        "chargeMs": 900,
+        "warningMs": 350,
+        "endMs": 4000
+      }
+    },
+    {
+      "id": "aurelia",
+      "name": "Aurelia Sol",
+      "attack": "Dawn Column",
+      "frames": 12,
+      "uniqueFrames": 12,
+      "atlas": "aurelia/atlas.png",
+      "clips": {
+        "windup": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "active": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "recovery": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "timeline": {
+        "name": "Aurelia Sol",
+        "attack": "Dawn Column",
+        "accent": "#ffe49b",
+        "summary": "A curtain of sunlight hits every row in one locked column.",
+        "response": "Move forward or backward; changing rows will not escape.",
+        "chargeMs": 900,
+        "warningMs": 550,
+        "endMs": 4000
+      }
+    },
+    {
+      "id": "vaelis",
+      "name": "Vaelis",
+      "attack": "Astral Relay",
+      "frames": 12,
+      "uniqueFrames": 12,
+      "atlas": "vaelis/atlas.png",
+      "clips": {
+        "windup": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "active": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "recovery": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "timeline": {
+        "name": "Vaelis",
+        "attack": "Astral Relay",
+        "accent": "#9ae7ec",
+        "summary": "Leave a rune, change rows, then fire two shots from the rune’s original position.",
+        "response": "Watch the rune’s lane rather than the caster’s lane.",
+        "chargeMs": 900,
+        "warningMs": 0,
+        "endMs": 4000
+      }
+    }
+  ]
+}

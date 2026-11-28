@@ -1,0 +1,82 @@
+[
+  {
+    "id": "goro",
+    "form": 0,
+    "index": 6
+  },
+  {
+    "id": "goro",
+    "form": 0,
+    "index": 14
+  },
+  {
+    "id": "goro",
+    "form": 1,
+    "index": 6
+  },
+  {
+    "id": "goro",
+    "form": 2,
+    "index": 6
+  },
+  {
+    "id": "sparring",
+    "form": 0,
+    "index": 14
+  },
+  {
+    "id": "sparring",
+    "form": 1,
+    "index": 14
+  },
+  {
+    "id": "sparring",
+    "form": 2,
+    "index": 14
+  },
+  {
+    "id": "vorr",
+    "form": 0,
+    "index": 4
+  },
+  {
+    "id": "vorr",
+    "form": 1,
+    "index": 4
+  },
+  {
+    "id": "vorr",
+    "form": 2,
+    "index": 4
+  },
+  {
+    "id": "vorr",
+    "form": 2,
+    "index": 9
+  },
+  {
+    "id": "vorr",
+    "form": 2,
+    "index": 13
+  },
+  {
+    "id": "vorr",
+    "form": 2,
+    "index": 14
+  },
+  {
+    "id": "draal",
+    "form": 0,
+    "index": 1
+  },
+  {
+    "id": "draal",
+    "form": 0,
+    "index": 2
+  },
+  {
+    "id": "draal",
+    "form": 0,
+    "index": 4
+  }
+]

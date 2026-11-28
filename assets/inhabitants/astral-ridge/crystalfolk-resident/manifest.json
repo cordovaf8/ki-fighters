@@ -1,0 +1,303 @@
+{
+  "id": "astral-ridge-crystalfolk-resident",
+  "key": "crystalfolk-resident",
+  "name": "Crystalfolk resident",
+  "appearance": "friendly lavender mineral-skinned humanoid, small faceted hair crest, silver tunic, indigo pants, opaque solid body",
+  "region": "astral-ridge",
+  "atlas": "astral-ridge/crystalfolk-resident/atlas.png",
+  "frameWidth": 96,
+  "frameHeight": 128,
+  "origin": {
+    "x": 0.5,
+    "y": 0.9375
+  },
+  "directions": [
+    "south",
+    "west",
+    "north",
+    "east"
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "name": "south-idle",
+      "direction": "south",
+      "pose": 0,
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 0,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 1,
+      "name": "south-walk-0",
+      "direction": "south",
+      "pose": 1,
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 1,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 2,
+      "name": "south-walk-1",
+      "direction": "south",
+      "pose": 2,
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 2,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 3,
+      "name": "south-walk-2",
+      "direction": "south",
+      "pose": 3,
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 3,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 4,
+      "name": "west-idle",
+      "direction": "west",
+      "pose": 0,
+      "x": 0,
+      "y": 128,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 8,
+      "mirrored": true,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 5,
+      "name": "west-walk-0",
+      "direction": "west",
+      "pose": 1,
+      "x": 96,
+      "y": 128,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 9,
+      "mirrored": true,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 6,
+      "name": "west-walk-1",
+      "direction": "west",
+      "pose": 2,
+      "x": 192,
+      "y": 128,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 10,
+      "mirrored": true,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 7,
+      "name": "west-walk-2",
+      "direction": "west",
+      "pose": 3,
+      "x": 288,
+      "y": 128,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 11,
+      "mirrored": true,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 8,
+      "name": "north-idle",
+      "direction": "north",
+      "pose": 0,
+      "x": 0,
+      "y": 256,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 4,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 9,
+      "name": "north-walk-0",
+      "direction": "north",
+      "pose": 1,
+      "x": 96,
+      "y": 256,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 5,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 10,
+      "name": "north-walk-1",
+      "direction": "north",
+      "pose": 2,
+      "x": 192,
+      "y": 256,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 6,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 11,
+      "name": "north-walk-2",
+      "direction": "north",
+      "pose": 3,
+      "x": 288,
+      "y": 256,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 7,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 12,
+      "name": "east-idle",
+      "direction": "east",
+      "pose": 0,
+      "x": 0,
+      "y": 384,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 8,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 13,
+      "name": "east-walk-0",
+      "direction": "east",
+      "pose": 1,
+      "x": 96,
+      "y": 384,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 9,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 14,
+      "name": "east-walk-1",
+      "direction": "east",
+      "pose": 2,
+      "x": 192,
+      "y": 384,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 10,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    },
+    {
+      "index": 15,
+      "name": "east-walk-2",
+      "direction": "east",
+      "pose": 3,
+      "x": 288,
+      "y": 384,
+      "width": 96,
+      "height": 128,
+      "sourceColumn": 11,
+      "mirrored": false,
+      "sourceEdgePixels": 0
+    }
+  ],
+  "clips": {
+    "idle-south": {
+      "frames": [
+        0
+      ],
+      "frameRate": 1,
+      "repeat": -1
+    },
+    "walk-south": {
+      "frames": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "frameRate": 10,
+      "repeat": -1
+    },
+    "idle-west": {
+      "frames": [
+        4
+      ],
+      "frameRate": 1,
+      "repeat": -1
+    },
+    "walk-west": {
+      "frames": [
+        5,
+        6,
+        7,
+        6
+      ],
+      "frameRate": 10,
+      "repeat": -1
+    },
+    "idle-north": {
+      "frames": [
+        8
+      ],
+      "frameRate": 1,
+      "repeat": -1
+    },
+    "walk-north": {
+      "frames": [
+        9,
+        10,
+        11,
+        10
+      ],
+      "frameRate": 10,
+      "repeat": -1
+    },
+    "idle-east": {
+      "frames": [
+        12
+      ],
+      "frameRate": 1,
+      "repeat": -1
+    },
+    "walk-east": {
+      "frames": [
+        13,
+        14,
+        15,
+        14
+      ],
+      "frameRate": 10,
+      "repeat": -1
+    }
+  },
+  "speed": 64,
+  "stepDistance": 10,
+  "uniqueFrames": 16
+}

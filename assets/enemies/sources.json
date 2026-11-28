@@ -1,0 +1,14 @@
+{
+  "toll-runner": "assets/enemies/toll-runner/source-sheet.png",
+  "bridge-enforcer": "assets/enemies/bridge-enforcer/source-sheet.png",
+  "debt-collector": "assets/enemies/debt-collector/source-sheet.png",
+  "quarry-bruiser": "assets/enemies/quarry-bruiser/source-sheet.png",
+  "relic-scavenger": "assets/enemies/relic-scavenger/source-sheet.png",
+  "lens-smuggler": "assets/enemies/lens-smuggler/source-sheet.png",
+  "furnace-hired-blade": "assets/enemies/furnace-hired-blade/source-sheet.png",
+  "thorn-poacher": "assets/enemies/thorn-poacher/source-sheet.png",
+  "rogue-sun-warden": "assets/enemies/rogue-sun-warden/source-sheet.png",
+  "foundry-overseer": "assets/enemies/foundry-overseer/source-sheet.png",
+  "raider-navigator": "assets/enemies/raider-navigator/source-sheet.png",
+  "concord-custodian": "assets/enemies/concord-custodian/source-sheet.png"
+}

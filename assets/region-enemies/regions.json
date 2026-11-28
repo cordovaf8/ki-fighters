@@ -1,0 +1,233 @@
+[
+  {
+    "id": "stormbreak",
+    "name": "Stormbreak Highlands",
+    "physicalWorld": true,
+    "reason": "Electrical storms and damaged pylons have agitated mountain wildlife and shorted old maintenance insects.",
+    "encounters": [
+      {
+        "enemy": "coilwing",
+        "weight": 45
+      },
+      {
+        "enemy": "cragback-ram",
+        "weight": 20
+      },
+      {
+        "enemy": "relay-mite",
+        "weight": 35
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "titan-canyon",
+    "name": "Titan Canyon",
+    "physicalWorld": true,
+    "reason": "Abandoned quarry vibration, disturbed nests and exposed mineral energy draw burrowing and armored creatures onto freight routes.",
+    "encounters": [
+      {
+        "enemy": "dustspitter",
+        "weight": 45
+      },
+      {
+        "enemy": "ballast-crab",
+        "weight": 35
+      },
+      {
+        "enemy": "shalejaw",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "moonveil",
+    "name": "Moonveil Basin",
+    "physicalWorld": true,
+    "reason": "Damaged sluices and the submerged core have disturbed the lake creatures. They defend nesting water and shrine approaches.",
+    "encounters": [
+      {
+        "enemy": "mirrorfin",
+        "weight": 45
+      },
+      {
+        "enemy": "reedwidow",
+        "weight": 35
+      },
+      {
+        "enemy": "moonbell-snail",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "inferno",
+    "name": "Inferno Caldera",
+    "physicalWorld": true,
+    "reason": "Unregulated furnace runoff draws heat-feeding creatures toward workshops and transport lanes.",
+    "encounters": [
+      {
+        "enemy": "cinder-newt",
+        "weight": 45
+      },
+      {
+        "enemy": "bellows-beetle",
+        "weight": 35
+      },
+      {
+        "enemy": "slagback",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "emerald",
+    "name": "Emerald Sanctuary",
+    "physicalWorld": true,
+    "reason": "The sanctuary cultivates a living ecosystem. Poaching and altered Ki flow make some organisms defensive; Orun wants them calmed or relocated.",
+    "encounters": [
+      {
+        "enemy": "briarhopper",
+        "weight": 45
+      },
+      {
+        "enemy": "lanterncap",
+        "weight": 35
+      },
+      {
+        "enemy": "rootmaw",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "scarlet-heights",
+    "name": "Scarlet Dragon Heights",
+    "physicalWorld": true,
+    "reason": "Temple wildlife and old stone guardians react to disrupted bells and contaminated incense stores.",
+    "encounters": [
+      {
+        "enemy": "ribbon-serpent",
+        "weight": 45
+      },
+      {
+        "enemy": "bellback-gecko",
+        "weight": 20
+      },
+      {
+        "enemy": "incense-moth",
+        "weight": 35
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "solar-dominion",
+    "name": "Solar Dominion",
+    "physicalWorld": true,
+    "reason": "Malfunctioning civic constructs mistake ordinary travelers for intruders after Oren alters their authorizations.",
+    "encounters": [
+      {
+        "enemy": "prism-strider",
+        "weight": 45
+      },
+      {
+        "enemy": "sunscarab",
+        "weight": 35
+      },
+      {
+        "enemy": "brassmane",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "astral-ridge",
+    "name": "Astral Ridge",
+    "physicalWorld": true,
+    "reason": "Vaelis’s experiments disturb physical crystal fauna around the observatory, not creatures that only exist inside a separate realm.",
+    "encounters": [
+      {
+        "enemy": "orbit-jelly",
+        "weight": 35
+      },
+      {
+        "enemy": "glass-skater",
+        "weight": 45
+      },
+      {
+        "enemy": "starquill",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "foundry",
+    "name": "Foundry District",
+    "physicalWorld": true,
+    "reason": "Maintenance machines follow corrupt routines and cannot distinguish workers from obstructions.",
+    "encounters": [
+      {
+        "enemy": "rivet-weevil",
+        "weight": 45
+      },
+      {
+        "enemy": "slag-roller",
+        "weight": 35
+      },
+      {
+        "enemy": "clampjaw",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "raider-anchorage",
+    "name": "Star Raider Anchorage",
+    "physicalWorld": true,
+    "reason": "Scrap-nesting scavengers, fuel parasites and tampered navigation drones thrive around neglected docks.",
+    "encounters": [
+      {
+        "enemy": "scrapgull",
+        "weight": 45
+      },
+      {
+        "enemy": "tank-tick",
+        "weight": 20
+      },
+      {
+        "enemy": "beacon-ray",
+        "weight": 35
+      }
+    ],
+    "safeZonesExcluded": true
+  },
+  {
+    "id": "central-relay",
+    "name": "Central Relay and Calamity Rift",
+    "physicalWorld": true,
+    "reason": "Rift stress alters physical wildlife and the central guardian mechanisms. They occupy real streets and maintenance halls.",
+    "encounters": [
+      {
+        "enemy": "rift-snail",
+        "weight": 35
+      },
+      {
+        "enemy": "phasehound",
+        "weight": 45
+      },
+      {
+        "enemy": "concord-sentinel",
+        "weight": 20
+      }
+    ],
+    "safeZonesExcluded": true
+  }
+]

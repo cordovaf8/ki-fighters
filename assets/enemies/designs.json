@@ -1,0 +1,182 @@
+[
+  {
+    "id": "toll-runner",
+    "name": "Toll Runner",
+    "design": "Lean adult road bandit wearing a sand-colored short hood, rust-red scarf, patchwork olive travel jacket, narrow dark trousers and dusty boots. Leather sling and hip stone pouch. Clearly NOT a martial arts gi or spiky-haired hero.",
+    "actions": [
+      {
+        "name": "Sling Snap",
+        "description": "Draw a stone from hip pouch then spin SLING above shoulder, snap sling toward RIGHT, release stone with empty sling trailing; recover lowering hand to pouch."
+      },
+      {
+        "name": "Skipstone",
+        "description": "Crouch and load two visible stones in sling pouch, wind up underhand, two successive physical sling releases RIGHT, settle into crouch."
+      }
+    ]
+  },
+  {
+    "id": "bridge-enforcer",
+    "name": "Bridge Enforcer",
+    "design": "Broad heavy adult bruiser in battered blue-gray work armor, squared helmet, thick boots. Large RECTANGULAR SCRAP SHIELD on LEFT arm, heavy short BATON in RIGHT hand, orange hazard stripe. No hero gi.",
+    "actions": [
+      {
+        "name": "Baton Sweep",
+        "description": "Plant rectangular shield, lift baton high across shoulder, sweep baton RIGHT with torso rotation, arm follows through leaving shield open, restore shield."
+      },
+      {
+        "name": "Shield Drive",
+        "description": "Lower body behind large shield, lean forward, committed shield-led lunge RIGHT, overshoot into off-balance stumble, regain footing."
+      }
+    ]
+  },
+  {
+    "id": "debt-collector",
+    "name": "Debt Collector",
+    "design": "Tall wiry sinister debt enforcer, long charcoal leather coat with muted plum lining, brass mechanical forearm chain reel, hooked capture tool, cropped dark hair, leather boots. No martial gi.",
+    "actions": [
+      {
+        "name": "Chain Cast",
+        "description": "Uncoil a short hooked chain at reel, draw hook back, CAST chain straight RIGHT, recoil with extended chain, visibly crank reel and retrieve loose chain."
+      },
+      {
+        "name": "Collection Shove",
+        "description": "Brace mechanical shoulder and pull chain toward chest, shoulder pulled back, aggressive rightward SHOULDER SHOVE with planted boot, follow through and reset."
+      }
+    ]
+  },
+  {
+    "id": "quarry-bruiser",
+    "name": "Quarry Bruiser",
+    "design": "Stocky strong miner wearing ochre hardhat, dusty moss work trousers, heavy leather apron and thick gloves. HUGE TWO-HANDED STONE QUARRY HAMMER. Not a martial artist.",
+    "actions": [
+      {
+        "name": "Fault Line",
+        "description": "Lift huge hammer with BOTH HANDS overhead, plant boots, slam hammer onto ground to RIGHT, hammer wedged into ground, visibly struggle to extract."
+      },
+      {
+        "name": "Rockfall",
+        "description": "Lower hammer aside with one hand, scoop large rock with gloved hands, brace and lift rubble, lob rock toward RIGHT, regain balance and grip hammer."
+      }
+    ]
+  },
+  {
+    "id": "relic-scavenger",
+    "name": "Relic Scavenger",
+    "design": "Small hunched adult junk scavenger, pale cropped hair under leather goggles, patched tan coat, asymmetrical metal salvage backpack with cylindrical capacitors, dark leggings. Hand tools, no hero gi.",
+    "actions": [
+      {
+        "name": "Capacitor Toss",
+        "description": "Search backpack side pocket, remove small cylindrical capacitor bomb, twist fuse with both hands, overhand toss RIGHT, empty throwing hand follows through, return to pack."
+      },
+      {
+        "name": "Emergency Discharge",
+        "description": "Brace wide-legged and grip backpack hose connector, turn side vent RIGHT, discharge from pack exhaust with dramatic recoil, slump with empty vent, reconnect hose. No painted energy effects."
+      }
+    ]
+  },
+  {
+    "id": "lens-smuggler",
+    "name": "Lens Smuggler",
+    "design": "Slim adult smuggler wearing violet travel hood, silver tinted visor over eyes, charcoal fitted coat and silver boots. Large CIRCULAR MIRROR DISC held on articulated bracer, satchel at waist. No hero gi.",
+    "actions": [
+      {
+        "name": "Lens Catch and Borrowed Ray",
+        "description": "Rotate circular mirror upright facing RIGHT, brace reflective disc and crouch, angle charged mirror forward and point it RIGHT, recoil, close mechanical shutters then lower cooling disc."
+      },
+      {
+        "name": "Disc Jab",
+        "description": "Hold circular mirror disc close to chest, draw disc back like a shield, thrust mirror rim RIGHT as a close jab, full extension, retract and return to guarded stance."
+      }
+    ]
+  },
+  {
+    "id": "furnace-hired-blade",
+    "name": "Furnace Hired Blade",
+    "design": "Adult industrial mercenary wearing dark red heatproof half-coat, soot-stained mask below nose, insulated tan gloves and heavy work boots. Broad heavy industrial CUTTER sword with orange heated metal edge, no hero gi.",
+    "actions": [
+      {
+        "name": "Cutter Dash",
+        "description": "Crouch gripping heated cutter to side, load back leg, fast forward lunge and horizontal cutting stroke RIGHT, blade follow-through, braking step and steam-vent recovery pose."
+      },
+      {
+        "name": "Hot Edge",
+        "description": "Raise broad cutter overhead with BOTH hands, glowing orange edge held still, downward heavy cut RIGHT to floor, recoil with weapon low, shake overheated blade and vent."
+      }
+    ]
+  },
+  {
+    "id": "thorn-poacher",
+    "name": "Thorn Poacher",
+    "design": "Lean adult forest poacher wearing leaf-pattern olive hood, short moss-green cloak, leather harness with round seed canisters, boots, compact two-handed NET LAUNCHER. Distinct crooked silhouette no hero gi.",
+    "actions": [
+      {
+        "name": "Briar Capsule",
+        "description": "Select round seed capsule from chest belt, load wrist throwing cup, lob seed capsule RIGHT, throwing arm follow-through, retreat and reload canister."
+      },
+      {
+        "name": "Net Shot",
+        "description": "Unfold compact net launcher with BOTH hands, shoulder and aim launcher RIGHT, fire net projectile with shoulder recoil, follow-through holding empty barrel, lower and reload net spool."
+      }
+    ]
+  },
+  {
+    "id": "rogue-sun-warden",
+    "name": "Rogue Sun Warden",
+    "design": "Tall disciplined adult guard in ivory and muted gold segmented armor, short crimson officer cape, close-cropped black hair. LONG GOLD SUN SPEAR in RIGHT hand and SMALL ROUND BUCKLER on LEFT forearm. No crown or hero gi.",
+    "actions": [
+      {
+        "name": "Measured Thrust",
+        "description": "Step into measured spear stance, draw long spear back at shoulder level, thrust spear tip straight RIGHT, fully extended lunge, retract shaft and brace buckler."
+      },
+      {
+        "name": "Sunline",
+        "description": "Raise small gold buckler toward RIGHT while spear angles safely down, mechanical slit opens on buckler, brace and aim buckler RIGHT as a focused weapon, recoil and lower overheated buckler."
+      }
+    ]
+  },
+  {
+    "id": "foundry-overseer",
+    "name": "Foundry Overseer",
+    "design": "Huge adult industrial guard in slate protective harness, bulky bronze ammunition backpack and heavy gray boots. LARGE ROTARY CANNON supported by deployable mechanical TRIPOD harness. Human operator clearly visible with helmet. No martial gi.",
+    "actions": [
+      {
+        "name": "Sweep Burst",
+        "description": "Folded cannon carried at hip, plant tripod legs on ground, crouch into rotary cannon braced aiming RIGHT, spin and fire with recoil, empty ammunition belt and visible belt-reloading pose."
+      },
+      {
+        "name": "Pressure Mortar",
+        "description": "Open upper mortar tube on cannon backpack, lift and insert a large shell, brace and launch tube upward-right with full body recoil, smoke-free empty tube held back, close loading hatch and fold tripod."
+      }
+    ]
+  },
+  {
+    "id": "raider-navigator",
+    "name": "Raider Navigator",
+    "design": "Lean adult raider scout in cropped navy travel coat with pale teal lining, dark headband over short gray hair, black trousers and light boots. TWO SHORT CURVED BLADES, bright teal RELAY BEACON at wrist. No hero gi.",
+    "actions": [
+      {
+        "name": "Beacon Feint and Crosscut",
+        "description": "Crouch and plant small beacon at ground with one hand, low sideways spring keeping two short blades, arrival brace in rotated stance, cross both blades in X and slash RIGHT, recover blades outward."
+      },
+      {
+        "name": "Beacon Throw",
+        "description": "Lift wrist beacon to shoulder, draw a small physical metal disc back, throw spinning disc RIGHT, extend empty hand, catch returning disc and recharge wrist with other hand."
+      }
+    ]
+  },
+  {
+    "id": "concord-custodian",
+    "name": "Concord Custodian",
+    "design": "NONHUMANOID squat antique autonomous machine, THREE articulated mechanical LEGS, bronze and dark teal bell-shaped armored body, single large cyan circular rotating EYE, hinged front shutters and small vents. Absolutely no human torso, hands, face or martial stance.",
+    "actions": [
+      {
+        "name": "Survey Sweep",
+        "description": "Three-legged machine straightens and turns single eye RIGHT, segmented eye lens scans up then down, front shutters open, eye extends as beam emitter, shutters cool partially open then close."
+      },
+      {
+        "name": "Anchor Pulse",
+        "description": "Machine crouches on three spread legs, all three feet plant firmly, upper body compresses and side vents open, body rebounds sending pulse through planted feet, exposed cyan core venting and settle."
+      }
+    ]
+  }
+]

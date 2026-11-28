@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ki Legends - Enemy Animation Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1120;color:#e7eef8;font:15px/1.5 system-ui,sans-serif}header{padding:28px 4vw 18px;border-bottom:1px solid #31445d;background:#111d30}h1{margin:0;font-size:27px}p{max-width:920px;color:#b5c5dc}header p{margin:8px 0 14px}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}select,button{background:#203553;color:white;border:1px solid #4d709b;border-radius:6px;padding:8px;font:inherit}button{cursor:pointer}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:18px;padding:24px 4vw}.card{background:#142136;border:1px solid #334d6d;border-radius:10px;overflow:hidden}.card h2{font-size:18px;margin:14px 16px 0}.stage{position:relative;background:linear-gradient(#101c30,#1e3446);border-bottom:1px solid #334d6d}canvas{display:block;width:100%;height:240px;image-rendering:pixelated}.caption{position:absolute;bottom:5px;left:12px;font:12px monospace;color:#9cbbda}.detail{padding:12px 16px 16px}.detail p{font-size:12px;margin:8px 0}.row{display:flex;gap:10px;align-items:center;justify-content:space-between}.tag{font-size:11px;color:#80e3cf;text-transform:uppercase;letter-spacing:1px}a{color:#8dd8ff}small{color:#9bb0cb}#loading{padding:30px}label{display:flex;align-items:center;gap:5px}
+</style></head><body>
+<header><h1>Ki Legends / Enemy Animation Library</h1>
+<p>Original enemy sprite sheets and timed animation clips. Each fighter has two weapon-specific actions. These are animation assets and previews; campaign enemy AI is a separate implementation step.</p>
+<div class="toolbar"><select id="global"><option value="showcase">Full animation showcase</option><option value="idle">Idle</option><option value="move">Movement</option><option value="attackA">Attack A</option><option value="attackB">Attack B</option><option value="hurt">Hurt</option><option value="stagger">Stagger</option><option value="defeat">Defeat</option></select><button id="pause">Pause</button><label>Speed <select id="speed"><option value=".5">0.5x</option><option value="1" selected>1x</option><option value="1.5">1.5x</option></select></label><label><input id="flip" type="checkbox">Face left</label><span id="total"></span></div></header>
+<main class="grid" id="grid"></main><div id="loading">Loading animation manifest...</div>
+<script src="manifest.js"></script><script>
+const manifest=window.ENEMY_ANIMATIONS,grid=document.querySelector('#grid');
+const states=[];let paused=false,clock=0,last=0,speed=1,flip=false;
+const showcase=['idle','move','attackA','attackB','hurt','heavyHurt','stagger','defeat'];
+function seq(e,key){if(key!=='showcase')return e.animations[key];const frames=[],durations=[];for(const name of showcase){const c=e.animations[name];frames.push(...c.frames);durations.push(...c.durations);}return{frames,durations,loop:true};}
+for(const e of manifest.enemies){
+ const el=document.createElement('section');el.className='card';el.dataset.enemy=e.id;
+ el.innerHTML=`<h2>${e.name}</h2><div class="stage"><canvas width="480" height="320" aria-label="${e.name} animation"></canvas><span class="caption"></span></div><div class="detail"><div class="row"><span class="tag">24 frames / custom moveset</span><select aria-label="${e.name} animation"><option value="showcase">Showcase</option>${Object.keys(e.animations).map(k=>`<option>${k}</option>`).join('')}</select></div><p><b>A: ${e.actions[0].name}</b><br>${e.actions[0].description}</p><p><b>B: ${e.actions[1].name}</b><br>${e.actions[1].description}</p><small><a href="${e.source}">Original sheet</a> · <a href="${e.atlas}">Game atlas</a> · <a href="${e.id}/preview.gif">Animated GIF</a></small></div>`;
+ grid.append(el);const img=new Image();img.src=e.atlas;
+ const state={e,el,img,ctx:el.querySelector('canvas').getContext('2d'),key:'showcase',start:0};
+ el.querySelector('select').onchange=event=>{state.key=event.target.value;state.start=clock;};states.push(state);
+}
+document.querySelector('#loading').remove();document.querySelector('#total').textContent=`${states.length} enemies / ${states.length*24} frames`;
+document.querySelector('#global').onchange=e=>states.forEach(s=>{s.key=e.target.value;s.start=clock;s.el.querySelector('select').value=s.key;});
+document.querySelector('#pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'Play':'Pause';};
+document.querySelector('#speed').onchange=e=>speed=Number(e.target.value);document.querySelector('#flip').onchange=e=>flip=e.target.checked;
+function draw(t){const dt=last?Math.min(t-last,100):0;last=t;if(!paused)clock+=dt*speed;for(const s of states){
+ const clip=seq(s.e,s.key),duration=clip.durations.reduce((a,b)=>a+b,0);let at=(clock-s.start)%(duration+((s.key==='idle'||s.key==='move')?0:500));at=Math.min(at,duration-1);let idx=0;while(idx<clip.durations.length-1&&at>=clip.durations[idx]){at-=clip.durations[idx++];}const n=clip.frames[idx],f=s.e.frames[n],c=s.ctx;c.clearRect(0,0,480,320);c.imageSmoothingEnabled=false;c.fillStyle='#080e19';c.beginPath();c.ellipse(240,275,65,9,0,0,Math.PI*2);c.fill();if(s.img.complete&&s.img.naturalWidth){c.save();if(flip){c.translate(480,0);c.scale(-1,1);}c.drawImage(s.img,f.x,f.y,320,320,80,0,320,320);c.restore();}s.el.querySelector('.caption').textContent=`${s.key} / ${f.name}`;
+ }requestAnimationFrame(draw);}requestAnimationFrame(draw);
+window.__enemyPreview={states,seek(ms){clock=ms;states.forEach(s=>s.start=0);},get clock(){return clock;}};
+</script></body></html>

@@ -1,0 +1,926 @@
+[
+  {
+    "id": "coilwing",
+    "name": "Coilwing",
+    "region": "stormbreak",
+    "regionName": "Stormbreak Highlands",
+    "design": "A small stocky cobalt thunderbird, two feathered wings, hooked ivory beak, amber eyes, three short tail feathers, cyan feather tips; nonhumanoid avian body.",
+    "actions": [
+      {
+        "name": "Feather Bolt",
+        "description": "Bird folds wings, raises charged crest, snaps beak RIGHT and flares short wings; firing motion then crest droops."
+      },
+      {
+        "name": "Gust Hop",
+        "description": "Bird crouches on talons, beats wings strongly, hops forward-right with both wings extended, lands bracing feet."
+      }
+    ],
+    "counter": "Crest locks the firing row; move before the snap. Its landing and crest cooldown are vulnerable.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "cragback-ram",
+    "name": "Cragback Ram",
+    "region": "stormbreak",
+    "regionName": "Stormbreak Highlands",
+    "design": "Four-legged mountain ram with slate stone back plates, cream wool belly, thick curled dark horns and small blue mineral seams. Animal quadruped.",
+    "actions": [
+      {
+        "name": "Summit Charge",
+        "description": "Ram lowers horns, scrapes forehoof, lunges RIGHT with four-legged gallop, brakes horns-down and shakes head."
+      },
+      {
+        "name": "Hoof Quake",
+        "description": "Ram lifts both front hooves then pounds ground, front knees buckle, slowly raises heavy stone shoulders."
+      }
+    ],
+    "counter": "Sidestep its committed row charge; punish the brake. Hoof warning leaves a reachable safe row.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "relay-mite",
+    "name": "Relay Mite",
+    "region": "stormbreak",
+    "regionName": "Stormbreak Highlands",
+    "design": "Small six-legged copper mechanical insect with dark teal segmented abdomen, two exposed cyan capacitor prongs, tiny glass eye and low crawly silhouette.",
+    "actions": [
+      {
+        "name": "Static Arc",
+        "description": "Mite plants six feet, capacitor prongs spread and glow internally, abdomen pitches forward to discharge RIGHT, prongs close."
+      },
+      {
+        "name": "Magnet Clamp",
+        "description": "Mite crouches, two front pincer legs open, hops a short distance RIGHT, pinches and retracts with exposed abdomen."
+      }
+    ],
+    "counter": "Shoot the prongs during its stationary charge or dodge the clamp; no instant stun follow-up.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "dustspitter",
+    "name": "Dustspitter",
+    "region": "titan-canyon",
+    "regionName": "Titan Canyon",
+    "design": "Squat ochre desert lizard on four legs, blue tongue, large expandable throat pouch, dark back spines and curled banded tail.",
+    "actions": [
+      {
+        "name": "Grit Shot",
+        "description": "Lizard inflates throat, lifts head, snaps snout RIGHT in spitting motion, throat deflates then gulps."
+      },
+      {
+        "name": "Tail Fan",
+        "description": "Lizard coils tail aside, turns hips, sweeps long tail low RIGHT, body follows through and settles."
+      }
+    ],
+    "counter": "Read its inflated throat to change row. Tail sweep is close-range and leaves its flank exposed.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "ballast-crab",
+    "name": "Ballast Crab",
+    "region": "titan-canyon",
+    "regionName": "Titan Canyon",
+    "design": "Broad rust-red canyon crab with six low legs, two stone-encrusted claws, ore-cart wheel-shaped armored shell and small yellow eyes.",
+    "actions": [
+      {
+        "name": "Ore Lob",
+        "description": "Crab crouches, large claw scoops a stone, raises it and makes overhand toss RIGHT, empty claw lowers."
+      },
+      {
+        "name": "Shell Brace",
+        "description": "Crab folds claws against shell, braces squat legs, heaves shell forward in a heavy short shove RIGHT, opens claws after."
+      }
+    ],
+    "counter": "Destroy or avoid lobbed rubble; bait its shielded shove and strike while its claws reopen.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "shalejaw",
+    "name": "Shalejaw",
+    "region": "titan-canyon",
+    "regionName": "Titan Canyon",
+    "design": "Long low segmented burrowing rock worm, blunt shovel snout, four stubby digging legs near head, dark shale plates and amber mouth interior; no humanoid limbs.",
+    "actions": [
+      {
+        "name": "Burrow Breach",
+        "description": "Worm contracts into arched body, digs snout down, compressed tunnel posture, thrusts head upward-right, slumps panting."
+      },
+      {
+        "name": "Plate Rattle",
+        "description": "Worm raises shale plates, arches segments, shakes its body forward to fling scales RIGHT, plates droop revealing soft sides."
+      }
+    ],
+    "counter": "A ground ripple locks its breach tile before surfacing. Attack the softened body after the plate rattle.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "mirrorfin",
+    "name": "Mirrorfin",
+    "region": "moonveil",
+    "regionName": "Moonveil Basin",
+    "design": "Hovering pale silver fish with translucent lavender side fins, blue reflective scales, round luminous eye and crescent tail; swimming-in-air creature.",
+    "actions": [
+      {
+        "name": "Glint Shot",
+        "description": "Fish fins tuck, cheek plates expand, head tilts RIGHT to release a glint, tail counterbalances and fins reopen."
+      },
+      {
+        "name": "Mirror Roll",
+        "description": "Fish rotates reflective side toward RIGHT, curls body, rolls once showing bright flank, returns with dull scales."
+      }
+    ],
+    "counter": "Bait its one-shot reflective flank; attack after the scales dim. Its shot row locks during cheek inflation.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "reedwidow",
+    "name": "Reedwidow",
+    "region": "moonveil",
+    "regionName": "Moonveil Basin",
+    "design": "Eight-legged water spider, dark indigo body, long reed-green legs, pearl droplet abdomen and tiny pale eyes. Low arachnid silhouette.",
+    "actions": [
+      {
+        "name": "Silk Anchor",
+        "description": "Spider spreads front legs, abdomen rises, rear spinnerets curl under to cast silk RIGHT, front feet settle."
+      },
+      {
+        "name": "Skitter Pounce",
+        "description": "Spider pulls all legs inward, lowers body, springs RIGHT with legs splayed, lands in deep crouch."
+      }
+    ],
+    "counter": "Cut its silk anchor with a basic shot; a brief landing tell gives time to dodge the pounce.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "moonbell-snail",
+    "name": "Moonbell Snail",
+    "region": "moonveil",
+    "regionName": "Moonveil Basin",
+    "design": "Large pale blue snail with thick lavender spiral shell shaped like a hanging bell, silver rim, two long eye stalks and broad soft foot.",
+    "actions": [
+      {
+        "name": "Bell Pulse",
+        "description": "Snail retracts stalks, shell lifts slightly on muscular foot, rocks shell forward-right, then lowers ringing shell."
+      },
+      {
+        "name": "Foam Trail",
+        "description": "Snail extends stalks, foot bunches, crawls forward leaving no painted trail, belly contracts to lay foam then rests."
+      }
+    ],
+    "counter": "Its shell pulse has a slow obvious lift. Foam hazards expire and can never seal every movement route.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "cinder-newt",
+    "name": "Cinder Newt",
+    "region": "inferno",
+    "regionName": "Inferno Caldera",
+    "design": "Four-legged charcoal volcanic salamander, bright orange gill frills, glowing belly seams, blunt snout and short muscular tail.",
+    "actions": [
+      {
+        "name": "Ember Cough",
+        "description": "Newt inhales with gills spread, cheeks swell, head thrusts RIGHT in a cough, gills sag during recovery."
+      },
+      {
+        "name": "Hot Skid",
+        "description": "Newt crouches belly-low, pushes with hind legs, skids RIGHT with tail stretched back, brakes sideways."
+      }
+    ],
+    "counter": "The cough has a locked row; its skid cannot turn. Punish the cooling gills after either attack.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "bellows-beetle",
+    "name": "Bellows Beetle",
+    "region": "inferno",
+    "regionName": "Inferno Caldera",
+    "design": "Huge squat black iron-shelled beetle with six articulated legs, orange accordion-like belly, two curved horn nozzles and round amber eyes.",
+    "actions": [
+      {
+        "name": "Pressure Jet",
+        "description": "Beetle compresses bellows abdomen, horn nozzles aim RIGHT, abdomen extends explosively, then contracts slowly."
+      },
+      {
+        "name": "Vent Stomp",
+        "description": "Beetle spreads feet, raises front legs, stamps body down opening shell vents, droops and closes vents."
+      }
+    ],
+    "counter": "Move out of the nozzle row before pressure releases; opened vents are its major weakness.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "slagback",
+    "name": "Slagback",
+    "region": "inferno",
+    "regionName": "Inferno Caldera",
+    "design": "Heavy four-legged volcanic tortoise with jagged black obsidian shell, orange molten cracks, blunt stone beak and thick dark feet.",
+    "actions": [
+      {
+        "name": "Slag Lob",
+        "description": "Tortoise braces, neck extends, jaw scoops molten rock internally, snout lifts to lob RIGHT, neck retracts."
+      },
+      {
+        "name": "Kiln Roll",
+        "description": "Tortoise withdraws limbs, tilts shell onto rim, rolls a short distance RIGHT, rocks back to four feet."
+      }
+    ],
+    "counter": "Shell rolling is committed and slow to recover. Landing tiles are warned; exposed neck takes normal damage.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "briarhopper",
+    "name": "Briarhopper",
+    "region": "emerald",
+    "regionName": "Emerald Sanctuary",
+    "design": "Leaf-green six-legged mantis creature with two long thorn forelimbs, folded leaf wings, small gold eyes and slim insect torso.",
+    "actions": [
+      {
+        "name": "Thorn Jab",
+        "description": "Mantis folds serrated forelimbs tightly, leans back, extends both thorn arms RIGHT, recoils then folds them."
+      },
+      {
+        "name": "Leaf Vault",
+        "description": "Mantis crouches rear legs, opens leaf wings, jumps RIGHT in a low arc, lands with forelimbs down."
+      }
+    ],
+    "counter": "Jab has finite reach. Its jump destination is marked and landing offers a punish window.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "lanterncap",
+    "name": "Lanterncap",
+    "region": "emerald",
+    "regionName": "Emerald Sanctuary",
+    "design": "Walking mushroom creature with five root feet, broad dark emerald cap, dangling amber bioluminescent gills and no humanoid face or arms.",
+    "actions": [
+      {
+        "name": "Spore Shake",
+        "description": "Mushroom crouches root feet, cap tilts, vigorously shakes cap RIGHT, gills exposed then settles."
+      },
+      {
+        "name": "Root Snare",
+        "description": "Mushroom spreads roots, lowers cap defensively, front root tendrils extend RIGHT, tendrils retract slowly."
+      }
+    ],
+    "counter": "Leave the spore zone or interrupt early. Shoot rooted tendrils; cap shaking exposes vulnerable gills.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "rootmaw",
+    "name": "Rootmaw",
+    "region": "emerald",
+    "regionName": "Emerald Sanctuary",
+    "design": "Low crawling carnivorous plant, thick bark body on four twisting root limbs, large folded green trap-jaw and red inner leaves; no human body.",
+    "actions": [
+      {
+        "name": "Vine Reel",
+        "description": "Plant jaw opens, front vine curls back, vine whips RIGHT, roots brace as it reels vine, jaw closes."
+      },
+      {
+        "name": "Trap Bite",
+        "description": "Plant compresses root body, trap-jaw spreads wide, lunges jaw RIGHT, jaws snap and body slowly pulls back."
+      }
+    ],
+    "counter": "Sever the vine to prevent its pull. Bite target locks before lunging and cannot chain unavoidable damage.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "ribbon-serpent",
+    "name": "Ribbon Serpent",
+    "region": "scarlet-heights",
+    "regionName": "Scarlet Dragon Heights",
+    "design": "Nonhumanoid long vermilion snake with ivory belly, two ribbon-like side fins and a small scarlet fan crest; no arms legs or human face.",
+    "actions": [
+      {
+        "name": "Coil Strike",
+        "description": "Serpent coils into low spring, crest rises, head shoots RIGHT with body stretched, recoils into loose coil."
+      },
+      {
+        "name": "Ribbon Sweep",
+        "description": "Serpent curves neck upright, ribbon fins flare, body turns and tail sweeps RIGHT, fins fold in recovery."
+      }
+    ],
+    "counter": "Its raised crest telegraphs the row strike. Stay beyond tail reach and punish its loose recovery coil.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "bellback-gecko",
+    "name": "Bellback Gecko",
+    "region": "scarlet-heights",
+    "regionName": "Scarlet Dragon Heights",
+    "design": "Small four-legged ivory stone gecko construct with bronze temple bell mounted on back, red lacquer joints and tiny blue crystal eyes.",
+    "actions": [
+      {
+        "name": "Bell Ram",
+        "description": "Gecko lowers head, bell tilts forward, scampers then rams RIGHT with bronze bell, stumbles back."
+      },
+      {
+        "name": "Chime Brace",
+        "description": "Gecko plants feet, bell lifts on back hinge, bell swings outward-right while body crouches, then settles."
+      }
+    ],
+    "counter": "Listen or watch the bell lift; sidestep the charge. Bell hinge opens during its chime recovery.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "incense-moth",
+    "name": "Incense Moth",
+    "region": "scarlet-heights",
+    "regionName": "Scarlet Dragon Heights",
+    "design": "Large hovering charcoal moth with four folded crimson-and-ivory patterned wings, feathery antennae and thick pale abdomen; entirely insect.",
+    "actions": [
+      {
+        "name": "Ash Flick",
+        "description": "Moth folds wings, abdomen bends, wings snap RIGHT in a flick, wings droop then reopen."
+      },
+      {
+        "name": "Lulling Fan",
+        "description": "Moth hovers upright, spreads patterned wings wide, beats wings slowly toward RIGHT, curls body to recover."
+      }
+    ],
+    "counter": "Ash is a physical row attack. Fan marks a slow zone; move out before it settles, then punish low wings.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "prism-strider",
+    "name": "Prism Strider",
+    "region": "solar-dominion",
+    "regionName": "Solar Dominion",
+    "design": "Mechanical peacock-like bird with two slender gold legs, ivory plated body, faceted circular prism tail and narrow blue glass beak; no human parts.",
+    "actions": [
+      {
+        "name": "Prism Lance",
+        "description": "Bird tail opens into faceted fan, beak aligns RIGHT, tail facets tilt to focus a beam pose, fan closes."
+      },
+      {
+        "name": "Facet Peck",
+        "description": "Bird crouches on gold legs, neck pulls back, fast long-neck peck RIGHT, neck retracts with tail down."
+      }
+    ],
+    "counter": "Tail facets show which row is targeted. Break its concentration before the lance or dodge; peck is short-range.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "sunscarab",
+    "name": "Sunscarab",
+    "region": "solar-dominion",
+    "regionName": "Solar Dominion",
+    "design": "Six-legged golden scarab construct with polished ivory wing covers, orange crystal abdomen and a flat solar disc horn.",
+    "actions": [
+      {
+        "name": "Sun Disc",
+        "description": "Scarab folds front legs, solar horn tilts back, head snaps RIGHT to launch a disc, lowers horn to cool."
+      },
+      {
+        "name": "Shell Flash",
+        "description": "Scarab braces legs, wing covers separate revealing crystal, body flashes forward in a pulse pose, covers slowly close."
+      }
+    ],
+    "counter": "Disc has a visible return path; cover the row or dodge twice. Open wing covers reveal its weak crystal.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "brassmane",
+    "name": "Brassmane",
+    "region": "solar-dominion",
+    "regionName": "Solar Dominion",
+    "design": "Four-legged brass guardian lion with ivory carved muzzle, geometric gold mane, teal crystal eyes and articulated metal tail.",
+    "actions": [
+      {
+        "name": "Royal Pounce",
+        "description": "Lion lowers front shoulders, hind legs bunch, leaps RIGHT with forepaws extended, lands on four legs."
+      },
+      {
+        "name": "Mane Guard",
+        "description": "Lion raises mane plates like a shield, crouches and turns guarded face RIGHT, performs short head shove, plates lower."
+      }
+    ],
+    "counter": "Wait out frontal mane guard, bait pounce and punish landing. No unlimited reflection or instant counterattack.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "orbit-jelly",
+    "name": "Orbit Jelly",
+    "region": "astral-ridge",
+    "regionName": "Astral Ridge",
+    "design": "Floating translucent midnight-blue jellyfish creature with three small solid crystal satellites on short orbiting tendrils and violet bell, no face or limbs.",
+    "actions": [
+      {
+        "name": "Satellite Cast",
+        "description": "Jelly bell contracts, one satellite curls close, tendril whips crystal RIGHT, satellite returns and bell droops."
+      },
+      {
+        "name": "Gravity Dip",
+        "description": "Jelly lifts bell high, tendrils curl inward, body drops toward ground compressing bell, floats upward slowly."
+      }
+    ],
+    "counter": "Satellite fires down a locked row; its gravity tile is warned. Attack the collapsed bell after the dip.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "glass-skater",
+    "name": "Glass Skater",
+    "region": "astral-ridge",
+    "regionName": "Astral Ridge",
+    "design": "Low four-legged crystalline spider creature with ice-blue faceted body, long thin glass blade feet, single violet lens on back.",
+    "actions": [
+      {
+        "name": "Refraction Step",
+        "description": "Spider bunches blade legs, rotates lens, slides quickly RIGHT with feet stretched, brakes into broad stance."
+      },
+      {
+        "name": "Shard Fan",
+        "description": "Spider crouches, back facets lift, body twists RIGHT flinging shards pose, facets fold exposing core."
+      }
+    ],
+    "counter": "Its slide is straight and committed. Shard-fan lanes are shown before release; exposed core is punishable.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "starquill",
+    "name": "Starquill",
+    "region": "astral-ridge",
+    "regionName": "Astral Ridge",
+    "design": "Small round indigo hedgehog-like alien quadruped with stiff silver crystal quills, tiny paws, blue snout and amber eyes.",
+    "actions": [
+      {
+        "name": "Quill Volley",
+        "description": "Creature crouches, quills rise, back arches and quills angle RIGHT in a firing pose, soft back exposed briefly."
+      },
+      {
+        "name": "Meteor Curl",
+        "description": "Creature tucks head and paws, curls into crystal sphere, rolls RIGHT, uncurls unsteadily to four paws."
+      }
+    ],
+    "counter": "Do not shoot into raised quills. Sidestep roll and attack during uncurl or quill regrowth.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "rivet-weevil",
+    "name": "Rivet Weevil",
+    "region": "foundry",
+    "regionName": "Foundry District",
+    "design": "Six-legged industrial maintenance drone shaped like a weevil, dark steel shell, orange rivet barrel snout, copper tool mandibles.",
+    "actions": [
+      {
+        "name": "Rivet Burst",
+        "description": "Weevil braces legs, snout barrel extends, body recoils firing RIGHT, barrel droops and retracts."
+      },
+      {
+        "name": "Magnet Chew",
+        "description": "Weevil crouches, copper mandibles open, scuttles RIGHT biting forward, mandibles jam then pull free."
+      }
+    ],
+    "counter": "Burst row locks during barrel extension. Its short clamp leaves a long jam recovery; exposed jaws take damage.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "slag-roller",
+    "name": "Slag Roller",
+    "region": "foundry",
+    "regionName": "Foundry District",
+    "design": "Nonhumanoid low tracked furnace maintenance machine, squat rust-orange hopper body, twin steel treads, circular front roller and tiny cyan sensors.",
+    "actions": [
+      {
+        "name": "Roller Rush",
+        "description": "Machine lowers front roller, treads bunch, surges RIGHT with tilted hopper, roller brakes and body rocks back."
+      },
+      {
+        "name": "Hopper Lob",
+        "description": "Machine plants treads, hopper lid opens, upper chute tilts upward-right to lob slag, lid settles slowly."
+      }
+    ],
+    "counter": "Evade its straight rush; attack while braking. Hopper opening telegraphs both target and vulnerability.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "clampjaw",
+    "name": "Clampjaw",
+    "region": "foundry",
+    "regionName": "Foundry District",
+    "design": "Crab-like factory crane robot on four thick hydraulic legs with a central hanging two-prong steel clamp, yellow hazard-stripe shell and red sensor.",
+    "actions": [
+      {
+        "name": "Crane Grab",
+        "description": "Robot raises clamp, spreads two jaws, extends clamp RIGHT, jaws close, winch retracts with shell open."
+      },
+      {
+        "name": "Hydraulic Slam",
+        "description": "Robot braces legs, raises entire chassis and clamp, drives clamp down-right, rebounds slowly."
+      }
+    ],
+    "counter": "Move after its grab locks; shoot the winch during extension. Slam has a marked tile and slow reset.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "scrapgull",
+    "name": "Scrapgull",
+    "region": "raider-anchorage",
+    "regionName": "Star Raider Anchorage",
+    "design": "Scrappy nonhumanoid gray seabird-like alien with rusty salvaged metal wing tips, oversized blue beak, two clawed feet and short wire tail.",
+    "actions": [
+      {
+        "name": "Scrap Drop",
+        "description": "Bird beats wings upward, talons draw a scrap pellet close, legs extend to drop pellet RIGHT, wings sag recovering."
+      },
+      {
+        "name": "Hook Dive",
+        "description": "Bird folds metal-tipped wings, tucks feet, dives body RIGHT with beak forward, flares wings to brake."
+      }
+    ],
+    "counter": "Drop tile locks while talons lift. Dodge the straight dive and punish the braking wing flare.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "tank-tick",
+    "name": "Tank Tick",
+    "region": "raider-anchorage",
+    "regionName": "Star Raider Anchorage",
+    "design": "Low six-legged fuel parasite crab with dark purple chitin, round amber translucent fuel sac, two short siphon pincers and no human features.",
+    "actions": [
+      {
+        "name": "Siphon Snap",
+        "description": "Tick spreads pincers, leans back, snaps siphon RIGHT in short reach, legs brace as it retracts."
+      },
+      {
+        "name": "Fuel Spit",
+        "description": "Tick hunches fuel sac high, throat tube inflates, spits RIGHT then sac deflates and body droops."
+      }
+    ],
+    "counter": "Prevent close attachment by shooting pincers. Spit locks a row; the emptied fuel sac leaves it weak.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  },
+  {
+    "id": "beacon-ray",
+    "name": "Beacon Ray",
+    "region": "raider-anchorage",
+    "regionName": "Star Raider Anchorage",
+    "design": "Nonhumanoid hovering manta-shaped navigation drone, slate metal wings, teal beacon core, split tail antenna and yellow sensor lights.",
+    "actions": [
+      {
+        "name": "False Ping",
+        "description": "Ray tilts wings upward, core rotates, one wing points RIGHT emitting ping pose, wings flatten and core dims."
+      },
+      {
+        "name": "Wing Cutter",
+        "description": "Ray folds one wing back, sweeps whole body RIGHT with sharp opposite wing extended, brakes with both wings up."
+      }
+    ],
+    "counter": "False marker is non-damaging and real strike locks visibly. Attack after its wing cut or while beacon recharges.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "rift-snail",
+    "name": "Rift Snail",
+    "region": "central-relay",
+    "regionName": "Central Relay and Calamity Rift",
+    "design": "Strange low violet snail with broken concentric stone shell, luminous cyan seams, two black eye stalks and broad lavender foot; physically present creature.",
+    "actions": [
+      {
+        "name": "Fracture Pulse",
+        "description": "Snail withdraws stalks, shell segments separate slightly, shell tilts RIGHT in pulse pose, segments close slowly."
+      },
+      {
+        "name": "Phase Crawl",
+        "description": "Snail bunches foot, shell compresses sideways, body stretches crawling RIGHT, foot slowly reforms beneath shell."
+      }
+    ],
+    "counter": "Shell separation warns of pulse. Its displacement destination is marked; it cannot teleport straight into damage.",
+    "timings": [
+      750,
+      220,
+      900,
+      1000,
+      260,
+      1150
+    ],
+    "nonHuman": true,
+    "role": "controller"
+  },
+  {
+    "id": "phasehound",
+    "name": "Phasehound",
+    "region": "central-relay",
+    "regionName": "Central Relay and Calamity Rift",
+    "design": "Lean four-legged charcoal alien hound with long pointed ears, pale segmented spine plates, cyan eyes and forked tail, no human anatomy.",
+    "actions": [
+      {
+        "name": "Rift Lunge",
+        "description": "Hound lowers head, rear legs bunch, lunges RIGHT with jaws open, lands staggered."
+      },
+      {
+        "name": "Spine Burst",
+        "description": "Hound plants paws, spine plates rise, neck arches and plates angle RIGHT in firing pose, plates fold exposing back."
+      }
+    ],
+    "counter": "Its pounce follows a locked row. Bait the leap, then attack landing or the soft back after a spine burst.",
+    "timings": [
+      550,
+      180,
+      700,
+      750,
+      220,
+      850
+    ],
+    "nonHuman": true,
+    "role": "mobile"
+  },
+  {
+    "id": "concord-sentinel",
+    "name": "Concord Sentinel",
+    "region": "central-relay",
+    "regionName": "Central Relay and Calamity Rift",
+    "design": "Floating nonhumanoid machine made from three nested bronze and ivory articulated rings around one teal crystal core, small stabilizer fins, no human body.",
+    "actions": [
+      {
+        "name": "Ring Lance",
+        "description": "Rings rotate into alignment, crystal points RIGHT, inner ring opens firing aperture, outer rings recoil and separate."
+      },
+      {
+        "name": "Lockdown Arc",
+        "description": "Rings fan outward, fins spread and core lowers, rings sweep toward RIGHT marking a column, core exposed in recovery."
+      }
+    ],
+    "counter": "Read ring alignment before the row lance. Lockdown always leaves an escape column; strike the separated core.",
+    "timings": [
+      1050,
+      260,
+      1200,
+      1200,
+      300,
+      1400
+    ],
+    "nonHuman": true,
+    "role": "heavy"
+  }
+]
