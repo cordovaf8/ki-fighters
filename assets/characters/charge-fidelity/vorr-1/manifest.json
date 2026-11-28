@@ -1,0 +1,228 @@
+{
+  "key": "vorr-1",
+  "id": "vorr",
+  "form": 1,
+  "name": "Vorr",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 207,
+  "scale": 0.9393939393939394,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 41,
+        "top": 30,
+        "width": 222,
+        "height": 264
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 264
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 354,
+        "top": 57,
+        "width": 223,
+        "height": 237
+      },
+      "width": 209,
+      "height": 223,
+      "nativeSourceHeight": 237
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 664,
+        "top": 38,
+        "width": 228,
+        "height": 256
+      },
+      "width": 214,
+      "height": 240,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 979,
+        "top": 42,
+        "width": 228,
+        "height": 252
+      },
+      "width": 214,
+      "height": 237,
+      "nativeSourceHeight": 252
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 38,
+        "top": 360,
+        "width": 252,
+        "height": 248
+      },
+      "width": 237,
+      "height": 233,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 353,
+        "top": 359,
+        "width": 225,
+        "height": 249
+      },
+      "width": 211,
+      "height": 234,
+      "nativeSourceHeight": 249
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 669,
+        "top": 357,
+        "width": 224,
+        "height": 251
+      },
+      "width": 210,
+      "height": 236,
+      "nativeSourceHeight": 251
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 982,
+        "top": 353,
+        "width": 231,
+        "height": 255
+      },
+      "width": 217,
+      "height": 240,
+      "nativeSourceHeight": 255
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 43,
+        "top": 663,
+        "width": 221,
+        "height": 258
+      },
+      "width": 208,
+      "height": 242,
+      "nativeSourceHeight": 258
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 354,
+        "top": 657,
+        "width": 223,
+        "height": 264
+      },
+      "width": 209,
+      "height": 248,
+      "nativeSourceHeight": 264
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 666,
+        "top": 662,
+        "width": 224,
+        "height": 259
+      },
+      "width": 210,
+      "height": 243,
+      "nativeSourceHeight": 259
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 982,
+        "top": 661,
+        "width": 223,
+        "height": 260
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 38,
+        "top": 1023,
+        "width": 225,
+        "height": 212
+      },
+      "width": 211,
+      "height": 199,
+      "nativeSourceHeight": 212
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 354,
+        "top": 969,
+        "width": 224,
+        "height": 266
+      },
+      "width": 210,
+      "height": 250,
+      "nativeSourceHeight": 266
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 664,
+        "top": 972,
+        "width": 232,
+        "height": 263
+      },
+      "width": 218,
+      "height": 247,
+      "nativeSourceHeight": 263
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 979,
+        "top": 987,
+        "width": 226,
+        "height": 248
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 248
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 264,
+  "atlas": "vorr-1/atlas.webp",
+  "idleReference": "assets/characters/vorr/form-1-idle0.png",
+  "source": "assets/characters/charge-fidelity/vorr-1/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

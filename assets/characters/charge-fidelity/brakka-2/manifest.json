@@ -1,0 +1,228 @@
+{
+  "key": "brakka-2",
+  "id": "brakka",
+  "form": 2,
+  "name": "Brakka",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 224,
+  "scale": 0.9538461538461539,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 42,
+        "top": 51,
+        "width": 234,
+        "height": 260
+      },
+      "width": 224,
+      "height": 248,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 356,
+        "top": 80,
+        "width": 233,
+        "height": 231
+      },
+      "width": 222,
+      "height": 220,
+      "nativeSourceHeight": 231
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 669,
+        "top": 81,
+        "width": 233,
+        "height": 230
+      },
+      "width": 222,
+      "height": 219,
+      "nativeSourceHeight": 230
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 983,
+        "top": 51,
+        "width": 233,
+        "height": 260
+      },
+      "width": 222,
+      "height": 248,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 42,
+        "top": 370,
+        "width": 234,
+        "height": 228
+      },
+      "width": 223,
+      "height": 217,
+      "nativeSourceHeight": 228
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 357,
+        "top": 387,
+        "width": 232,
+        "height": 211
+      },
+      "width": 221,
+      "height": 201,
+      "nativeSourceHeight": 211
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 668,
+        "top": 399,
+        "width": 235,
+        "height": 199
+      },
+      "width": 224,
+      "height": 190,
+      "nativeSourceHeight": 199
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 982,
+        "top": 386,
+        "width": 235,
+        "height": 212
+      },
+      "width": 224,
+      "height": 202,
+      "nativeSourceHeight": 212
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 42,
+        "top": 678,
+        "width": 234,
+        "height": 234
+      },
+      "width": 223,
+      "height": 223,
+      "nativeSourceHeight": 234
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 356,
+        "top": 659,
+        "width": 233,
+        "height": 253
+      },
+      "width": 222,
+      "height": 241,
+      "nativeSourceHeight": 253
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 669,
+        "top": 655,
+        "width": 234,
+        "height": 257
+      },
+      "width": 223,
+      "height": 245,
+      "nativeSourceHeight": 257
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 983,
+        "top": 652,
+        "width": 233,
+        "height": 260
+      },
+      "width": 224,
+      "height": 248,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 43,
+        "top": 1015,
+        "width": 233,
+        "height": 210
+      },
+      "width": 222,
+      "height": 200,
+      "nativeSourceHeight": 210
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 356,
+        "top": 971,
+        "width": 233,
+        "height": 254
+      },
+      "width": 222,
+      "height": 242,
+      "nativeSourceHeight": 254
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 639,
+        "top": 956,
+        "width": 285,
+        "height": 269
+      },
+      "width": 272,
+      "height": 257,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 983,
+        "top": 971,
+        "width": 233,
+        "height": 254
+      },
+      "width": 224,
+      "height": 248,
+      "nativeSourceHeight": 254
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 260,
+  "atlas": "brakka-2/atlas.webp",
+  "idleReference": "assets/characters/brakka/form-2-idle0.png",
+  "source": "assets/characters/charge-fidelity/brakka-2/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

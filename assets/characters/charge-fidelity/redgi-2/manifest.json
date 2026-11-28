@@ -1,0 +1,228 @@
+{
+  "key": "redgi-2",
+  "id": "redgi",
+  "form": 2,
+  "name": "Renzai",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 207,
+  "scale": 0.8701754385964913,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 49,
+        "top": 13,
+        "width": 229,
+        "height": 285
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 285
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 364,
+        "top": 30,
+        "width": 221,
+        "height": 268
+      },
+      "width": 192,
+      "height": 233,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 677,
+        "top": 22,
+        "width": 222,
+        "height": 276
+      },
+      "width": 193,
+      "height": 240,
+      "nativeSourceHeight": 276
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 991,
+        "top": 34,
+        "width": 229,
+        "height": 264
+      },
+      "width": 199,
+      "height": 230,
+      "nativeSourceHeight": 264
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 49,
+        "top": 333,
+        "width": 223,
+        "height": 279
+      },
+      "width": 194,
+      "height": 243,
+      "nativeSourceHeight": 279
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 366,
+        "top": 332,
+        "width": 220,
+        "height": 280
+      },
+      "width": 191,
+      "height": 244,
+      "nativeSourceHeight": 280
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 671,
+        "top": 336,
+        "width": 228,
+        "height": 275
+      },
+      "width": 198,
+      "height": 239,
+      "nativeSourceHeight": 275
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 990,
+        "top": 334,
+        "width": 223,
+        "height": 277
+      },
+      "width": 194,
+      "height": 241,
+      "nativeSourceHeight": 277
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 50,
+        "top": 644,
+        "width": 222,
+        "height": 281
+      },
+      "width": 193,
+      "height": 245,
+      "nativeSourceHeight": 281
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 363,
+        "top": 653,
+        "width": 223,
+        "height": 272
+      },
+      "width": 194,
+      "height": 237,
+      "nativeSourceHeight": 272
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 674,
+        "top": 647,
+        "width": 226,
+        "height": 278
+      },
+      "width": 197,
+      "height": 242,
+      "nativeSourceHeight": 278
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 990,
+        "top": 640,
+        "width": 229,
+        "height": 285
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 285
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 49,
+        "top": 962,
+        "width": 223,
+        "height": 276
+      },
+      "width": 194,
+      "height": 240,
+      "nativeSourceHeight": 276
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 363,
+        "top": 960,
+        "width": 223,
+        "height": 278
+      },
+      "width": 194,
+      "height": 242,
+      "nativeSourceHeight": 278
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 656,
+        "top": 958,
+        "width": 256,
+        "height": 280
+      },
+      "width": 223,
+      "height": 244,
+      "nativeSourceHeight": 280
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 993,
+        "top": 959,
+        "width": 221,
+        "height": 279
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 279
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 285,
+  "atlas": "redgi-2/atlas.webp",
+  "idleReference": "assets/characters/redgi/form-2-idle0.png",
+  "source": "assets/characters/charge-fidelity/redgi-2/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

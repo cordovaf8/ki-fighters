@@ -1,0 +1,228 @@
+{
+  "key": "mage",
+  "id": "mage",
+  "form": 0,
+  "name": "Vaelis",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 176,
+  "scale": 0.9429657794676806,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 75,
+        "top": 17,
+        "width": 180,
+        "height": 263
+      },
+      "width": 176,
+      "height": 248,
+      "nativeSourceHeight": 263
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 405,
+        "top": 18,
+        "width": 177,
+        "height": 262
+      },
+      "width": 167,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 733,
+        "top": 17,
+        "width": 176,
+        "height": 263
+      },
+      "width": 166,
+      "height": 248,
+      "nativeSourceHeight": 263
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1057,
+        "top": 18,
+        "width": 179,
+        "height": 262
+      },
+      "width": 169,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 72,
+        "top": 318,
+        "width": 180,
+        "height": 262
+      },
+      "width": 170,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 402,
+        "top": 318,
+        "width": 178,
+        "height": 262
+      },
+      "width": 168,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 732,
+        "top": 318,
+        "width": 205,
+        "height": 262
+      },
+      "width": 193,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1060,
+        "top": 318,
+        "width": 207,
+        "height": 262
+      },
+      "width": 195,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 76,
+        "top": 618,
+        "width": 176,
+        "height": 261
+      },
+      "width": 166,
+      "height": 246,
+      "nativeSourceHeight": 261
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 404,
+        "top": 618,
+        "width": 176,
+        "height": 261
+      },
+      "width": 166,
+      "height": 246,
+      "nativeSourceHeight": 261
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 732,
+        "top": 618,
+        "width": 178,
+        "height": 261
+      },
+      "width": 168,
+      "height": 246,
+      "nativeSourceHeight": 261
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1060,
+        "top": 618,
+        "width": 179,
+        "height": 261
+      },
+      "width": 176,
+      "height": 248,
+      "nativeSourceHeight": 261
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 62,
+        "top": 943,
+        "width": 190,
+        "height": 236
+      },
+      "width": 179,
+      "height": 223,
+      "nativeSourceHeight": 236
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 400,
+        "top": 921,
+        "width": 180,
+        "height": 258
+      },
+      "width": 170,
+      "height": 243,
+      "nativeSourceHeight": 258
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 722,
+        "top": 917,
+        "width": 206,
+        "height": 262
+      },
+      "width": 194,
+      "height": 247,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1059,
+        "top": 920,
+        "width": 181,
+        "height": 259
+      },
+      "width": 176,
+      "height": 248,
+      "nativeSourceHeight": 259
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 263,
+  "atlas": "mage/atlas.webp",
+  "idleReference": "assets/characters/mage/form-0-idle0.png",
+  "source": "assets/characters/charge-fidelity/mage/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

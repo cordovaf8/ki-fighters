@@ -1,0 +1,228 @@
+{
+  "key": "goro-2",
+  "id": "goro",
+  "form": 2,
+  "name": "Master Goro",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 206,
+  "scale": 0.9185185185185185,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 64,
+        "top": 33,
+        "width": 210,
+        "height": 270
+      },
+      "width": 206,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 378,
+        "top": 33,
+        "width": 210,
+        "height": 270
+      },
+      "width": 193,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 691,
+        "top": 33,
+        "width": 211,
+        "height": 270
+      },
+      "width": 194,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1005,
+        "top": 33,
+        "width": 210,
+        "height": 270
+      },
+      "width": 193,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 64,
+        "top": 347,
+        "width": 231,
+        "height": 269
+      },
+      "width": 212,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 378,
+        "top": 347,
+        "width": 235,
+        "height": 269
+      },
+      "width": 216,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 691,
+        "top": 347,
+        "width": 231,
+        "height": 269
+      },
+      "width": 212,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1005,
+        "top": 347,
+        "width": 211,
+        "height": 269
+      },
+      "width": 194,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 64,
+        "top": 660,
+        "width": 210,
+        "height": 269
+      },
+      "width": 193,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 378,
+        "top": 660,
+        "width": 210,
+        "height": 269
+      },
+      "width": 193,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 691,
+        "top": 660,
+        "width": 210,
+        "height": 269
+      },
+      "width": 193,
+      "height": 247,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1005,
+        "top": 660,
+        "width": 209,
+        "height": 269
+      },
+      "width": 206,
+      "height": 248,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 63,
+        "top": 992,
+        "width": 211,
+        "height": 251
+      },
+      "width": 194,
+      "height": 231,
+      "nativeSourceHeight": 251
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 376,
+        "top": 973,
+        "width": 213,
+        "height": 270
+      },
+      "width": 196,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 662,
+        "top": 973,
+        "width": 263,
+        "height": 270
+      },
+      "width": 242,
+      "height": 248,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1005,
+        "top": 973,
+        "width": 211,
+        "height": 270
+      },
+      "width": 206,
+      "height": 248,
+      "nativeSourceHeight": 270
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 270,
+  "atlas": "goro-2/atlas.webp",
+  "idleReference": "assets/characters/goro/form-2-idle0.png",
+  "source": "assets/characters/charge-fidelity/goro-2/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

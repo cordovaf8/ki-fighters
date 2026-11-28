@@ -1,0 +1,228 @@
+{
+  "key": "redhair",
+  "id": "redhair",
+  "form": 0,
+  "name": "Kael Ignis",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 258,
+  "scale": 0.9763779527559056,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 45,
+        "top": 17,
+        "width": 255,
+        "height": 254
+      },
+      "width": 258,
+      "height": 248,
+      "nativeSourceHeight": 254
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 410,
+        "top": 39,
+        "width": 253,
+        "height": 231
+      },
+      "width": 247,
+      "height": 226,
+      "nativeSourceHeight": 231
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 773,
+        "top": 14,
+        "width": 254,
+        "height": 256
+      },
+      "width": 248,
+      "height": 250,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1137,
+        "top": 17,
+        "width": 253,
+        "height": 253
+      },
+      "width": 247,
+      "height": 247,
+      "nativeSourceHeight": 253
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 39,
+        "top": 287,
+        "width": 266,
+        "height": 252
+      },
+      "width": 260,
+      "height": 246,
+      "nativeSourceHeight": 252
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 395,
+        "top": 302,
+        "width": 287,
+        "height": 237
+      },
+      "width": 280,
+      "height": 231,
+      "nativeSourceHeight": 237
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 759,
+        "top": 299,
+        "width": 288,
+        "height": 240
+      },
+      "width": 281,
+      "height": 234,
+      "nativeSourceHeight": 240
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1121,
+        "top": 287,
+        "width": 278,
+        "height": 252
+      },
+      "width": 271,
+      "height": 246,
+      "nativeSourceHeight": 252
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 53,
+        "top": 556,
+        "width": 251,
+        "height": 256
+      },
+      "width": 245,
+      "height": 250,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 404,
+        "top": 562,
+        "width": 261,
+        "height": 250
+      },
+      "width": 255,
+      "height": 244,
+      "nativeSourceHeight": 250
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 767,
+        "top": 559,
+        "width": 261,
+        "height": 253
+      },
+      "width": 255,
+      "height": 247,
+      "nativeSourceHeight": 253
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1132,
+        "top": 556,
+        "width": 255,
+        "height": 256
+      },
+      "width": 258,
+      "height": 248,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 46,
+        "top": 857,
+        "width": 253,
+        "height": 227
+      },
+      "width": 247,
+      "height": 222,
+      "nativeSourceHeight": 227
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 403,
+        "top": 831,
+        "width": 261,
+        "height": 253
+      },
+      "width": 255,
+      "height": 247,
+      "nativeSourceHeight": 253
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 749,
+        "top": 824,
+        "width": 295,
+        "height": 260
+      },
+      "width": 288,
+      "height": 254,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1133,
+        "top": 830,
+        "width": 258,
+        "height": 254
+      },
+      "width": 258,
+      "height": 248,
+      "nativeSourceHeight": 254
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 254,
+  "atlas": "redhair/atlas.webp",
+  "idleReference": "assets/characters/redhair/form-0-idle0.png",
+  "source": "assets/characters/charge-fidelity/redhair/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

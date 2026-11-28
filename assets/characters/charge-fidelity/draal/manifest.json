@@ -1,0 +1,228 @@
+{
+  "key": "draal",
+  "id": "draal",
+  "form": 0,
+  "name": "Draal",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 215,
+  "scale": 0.8611111111111112,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 37,
+        "top": 10,
+        "width": 241,
+        "height": 288
+      },
+      "width": 215,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 350,
+        "top": 10,
+        "width": 262,
+        "height": 288
+      },
+      "width": 226,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 664,
+        "top": 10,
+        "width": 248,
+        "height": 288
+      },
+      "width": 214,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 978,
+        "top": 10,
+        "width": 243,
+        "height": 288
+      },
+      "width": 209,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 37,
+        "top": 324,
+        "width": 266,
+        "height": 288
+      },
+      "width": 229,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 350,
+        "top": 323,
+        "width": 242,
+        "height": 289
+      },
+      "width": 208,
+      "height": 249,
+      "nativeSourceHeight": 289
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 664,
+        "top": 324,
+        "width": 241,
+        "height": 288
+      },
+      "width": 208,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 978,
+        "top": 323,
+        "width": 241,
+        "height": 289
+      },
+      "width": 208,
+      "height": 249,
+      "nativeSourceHeight": 289
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 37,
+        "top": 637,
+        "width": 243,
+        "height": 288
+      },
+      "width": 209,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 351,
+        "top": 637,
+        "width": 243,
+        "height": 288
+      },
+      "width": 209,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 664,
+        "top": 637,
+        "width": 241,
+        "height": 288
+      },
+      "width": 208,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 978,
+        "top": 637,
+        "width": 241,
+        "height": 288
+      },
+      "width": 215,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 30,
+        "top": 974,
+        "width": 248,
+        "height": 265
+      },
+      "width": 214,
+      "height": 228,
+      "nativeSourceHeight": 265
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 346,
+        "top": 950,
+        "width": 246,
+        "height": 289
+      },
+      "width": 212,
+      "height": 249,
+      "nativeSourceHeight": 289
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 653,
+        "top": 951,
+        "width": 273,
+        "height": 288
+      },
+      "width": 235,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 974,
+        "top": 952,
+        "width": 245,
+        "height": 287
+      },
+      "width": 215,
+      "height": 248,
+      "nativeSourceHeight": 287
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 288,
+  "atlas": "draal/atlas.webp",
+  "idleReference": "assets/characters/draal/base-idle0.png",
+  "source": "assets/characters/charge-fidelity/draal/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

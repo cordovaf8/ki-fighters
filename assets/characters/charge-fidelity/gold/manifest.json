@@ -1,0 +1,228 @@
+{
+  "key": "gold",
+  "id": "gold",
+  "form": 0,
+  "name": "Aurelia Sol",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 174,
+  "scale": 1.008130081300813,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 112,
+        "top": 22,
+        "width": 164,
+        "height": 246
+      },
+      "width": 174,
+      "height": 248,
+      "nativeSourceHeight": 246
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 476,
+        "top": 22,
+        "width": 164,
+        "height": 246
+      },
+      "width": 165,
+      "height": 248,
+      "nativeSourceHeight": 246
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 827,
+        "top": 22,
+        "width": 175,
+        "height": 246
+      },
+      "width": 176,
+      "height": 248,
+      "nativeSourceHeight": 246
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1198,
+        "top": 12,
+        "width": 168,
+        "height": 256
+      },
+      "width": 169,
+      "height": 258,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 114,
+        "top": 280,
+        "width": 164,
+        "height": 259
+      },
+      "width": 165,
+      "height": 261,
+      "nativeSourceHeight": 259
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 476,
+        "top": 291,
+        "width": 165,
+        "height": 248
+      },
+      "width": 166,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 839,
+        "top": 291,
+        "width": 168,
+        "height": 248
+      },
+      "width": 169,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1201,
+        "top": 292,
+        "width": 165,
+        "height": 247
+      },
+      "width": 166,
+      "height": 249,
+      "nativeSourceHeight": 247
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 114,
+        "top": 562,
+        "width": 164,
+        "height": 248
+      },
+      "width": 165,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 476,
+        "top": 562,
+        "width": 165,
+        "height": 248
+      },
+      "width": 166,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 838,
+        "top": 562,
+        "width": 165,
+        "height": 248
+      },
+      "width": 166,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1201,
+        "top": 564,
+        "width": 165,
+        "height": 246
+      },
+      "width": 174,
+      "height": 248,
+      "nativeSourceHeight": 246
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 107,
+        "top": 860,
+        "width": 171,
+        "height": 222
+      },
+      "width": 172,
+      "height": 224,
+      "nativeSourceHeight": 222
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 475,
+        "top": 834,
+        "width": 167,
+        "height": 248
+      },
+      "width": 168,
+      "height": 250,
+      "nativeSourceHeight": 248
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 820,
+        "top": 831,
+        "width": 190,
+        "height": 251
+      },
+      "width": 192,
+      "height": 253,
+      "nativeSourceHeight": 251
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1202,
+        "top": 834,
+        "width": 164,
+        "height": 248
+      },
+      "width": 174,
+      "height": 248,
+      "nativeSourceHeight": 248
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 246,
+  "atlas": "gold/atlas.webp",
+  "idleReference": "assets/characters/gold/form-0-idle0.png",
+  "source": "assets/characters/charge-fidelity/gold/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

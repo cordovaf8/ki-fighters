@@ -1,0 +1,228 @@
+{
+  "key": "jin-1",
+  "id": "jin",
+  "form": 1,
+  "name": "Jin Arashi",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 185,
+  "scale": 0.8551724137931035,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 57,
+        "top": 15,
+        "width": 202,
+        "height": 290
+      },
+      "width": 185,
+      "height": 248,
+      "nativeSourceHeight": 290
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 364,
+        "top": 33,
+        "width": 206,
+        "height": 272
+      },
+      "width": 176,
+      "height": 233,
+      "nativeSourceHeight": 272
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 673,
+        "top": 20,
+        "width": 199,
+        "height": 285
+      },
+      "width": 170,
+      "height": 244,
+      "nativeSourceHeight": 285
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 982,
+        "top": 18,
+        "width": 203,
+        "height": 287
+      },
+      "width": 174,
+      "height": 245,
+      "nativeSourceHeight": 287
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 58,
+        "top": 322,
+        "width": 205,
+        "height": 294
+      },
+      "width": 175,
+      "height": 251,
+      "nativeSourceHeight": 294
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 361,
+        "top": 346,
+        "width": 207,
+        "height": 270
+      },
+      "width": 177,
+      "height": 231,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 666,
+        "top": 345,
+        "width": 209,
+        "height": 271
+      },
+      "width": 179,
+      "height": 232,
+      "nativeSourceHeight": 271
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 983,
+        "top": 346,
+        "width": 206,
+        "height": 270
+      },
+      "width": 176,
+      "height": 231,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 58,
+        "top": 639,
+        "width": 203,
+        "height": 290
+      },
+      "width": 174,
+      "height": 248,
+      "nativeSourceHeight": 290
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 366,
+        "top": 643,
+        "width": 204,
+        "height": 286
+      },
+      "width": 174,
+      "height": 245,
+      "nativeSourceHeight": 286
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 670,
+        "top": 646,
+        "width": 206,
+        "height": 283
+      },
+      "width": 176,
+      "height": 242,
+      "nativeSourceHeight": 283
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 982,
+        "top": 641,
+        "width": 205,
+        "height": 288
+      },
+      "width": 185,
+      "height": 248,
+      "nativeSourceHeight": 288
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 50,
+        "top": 970,
+        "width": 209,
+        "height": 269
+      },
+      "width": 179,
+      "height": 230,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 365,
+        "top": 952,
+        "width": 206,
+        "height": 286
+      },
+      "width": 176,
+      "height": 245,
+      "nativeSourceHeight": 286
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 644,
+        "top": 955,
+        "width": 257,
+        "height": 284
+      },
+      "width": 220,
+      "height": 243,
+      "nativeSourceHeight": 284
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 984,
+        "top": 956,
+        "width": 206,
+        "height": 282
+      },
+      "width": 185,
+      "height": 248,
+      "nativeSourceHeight": 282
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 290,
+  "atlas": "jin-1/atlas.webp",
+  "idleReference": "assets/characters/jin/armor-01-idle0.png",
+  "source": "assets/characters/charge-fidelity/jin-1/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

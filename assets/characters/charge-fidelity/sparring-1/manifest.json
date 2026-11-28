@@ -1,0 +1,228 @@
+{
+  "key": "sparring-1",
+  "id": "sparring",
+  "form": 1,
+  "name": "Sora Kuren",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 207,
+  "scale": 0.9051094890510949,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 64,
+        "top": 23,
+        "width": 229,
+        "height": 274
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 274
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 374,
+        "top": 23,
+        "width": 233,
+        "height": 273
+      },
+      "width": 211,
+      "height": 247,
+      "nativeSourceHeight": 273
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 691,
+        "top": 27,
+        "width": 232,
+        "height": 269
+      },
+      "width": 210,
+      "height": 243,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 997,
+        "top": 26,
+        "width": 242,
+        "height": 270
+      },
+      "width": 219,
+      "height": 244,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 59,
+        "top": 332,
+        "width": 242,
+        "height": 261
+      },
+      "width": 219,
+      "height": 236,
+      "nativeSourceHeight": 261
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 368,
+        "top": 330,
+        "width": 240,
+        "height": 262
+      },
+      "width": 217,
+      "height": 237,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 676,
+        "top": 332,
+        "width": 261,
+        "height": 260
+      },
+      "width": 236,
+      "height": 235,
+      "nativeSourceHeight": 260
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 1012,
+        "top": 329,
+        "width": 226,
+        "height": 263
+      },
+      "width": 205,
+      "height": 238,
+      "nativeSourceHeight": 263
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 63,
+        "top": 633,
+        "width": 227,
+        "height": 270
+      },
+      "width": 205,
+      "height": 244,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 381,
+        "top": 634,
+        "width": 226,
+        "height": 269
+      },
+      "width": 205,
+      "height": 243,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 697,
+        "top": 634,
+        "width": 229,
+        "height": 269
+      },
+      "width": 207,
+      "height": 243,
+      "nativeSourceHeight": 269
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1016,
+        "top": 633,
+        "width": 224,
+        "height": 272
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 272
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 64,
+        "top": 963,
+        "width": 224,
+        "height": 265
+      },
+      "width": 203,
+      "height": 240,
+      "nativeSourceHeight": 265
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 372,
+        "top": 941,
+        "width": 238,
+        "height": 287
+      },
+      "width": 215,
+      "height": 260,
+      "nativeSourceHeight": 287
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 673,
+        "top": 945,
+        "width": 255,
+        "height": 283
+      },
+      "width": 231,
+      "height": 256,
+      "nativeSourceHeight": 283
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1014,
+        "top": 959,
+        "width": 229,
+        "height": 269
+      },
+      "width": 207,
+      "height": 248,
+      "nativeSourceHeight": 269
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 274,
+  "atlas": "sparring-1/atlas.webp",
+  "idleReference": "assets/characters/sparring/form-1-idle0.png",
+  "source": "assets/characters/charge-fidelity/sparring-1/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

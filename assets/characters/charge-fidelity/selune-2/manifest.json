@@ -1,0 +1,228 @@
+{
+  "key": "selune-2",
+  "id": "selune",
+  "form": 2,
+  "name": "Selune",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 219,
+  "scale": 0.9288389513108615,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 48,
+        "top": 29,
+        "width": 230,
+        "height": 267
+      },
+      "width": 219,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 363,
+        "top": 29,
+        "width": 229,
+        "height": 267
+      },
+      "width": 213,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 676,
+        "top": 29,
+        "width": 229,
+        "height": 267
+      },
+      "width": 213,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 991,
+        "top": 29,
+        "width": 228,
+        "height": 267
+      },
+      "width": 212,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 48,
+        "top": 342,
+        "width": 230,
+        "height": 268
+      },
+      "width": 214,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 361,
+        "top": 342,
+        "width": 237,
+        "height": 268
+      },
+      "width": 220,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 673,
+        "top": 342,
+        "width": 248,
+        "height": 268
+      },
+      "width": 230,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 990,
+        "top": 342,
+        "width": 229,
+        "height": 268
+      },
+      "width": 213,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 49,
+        "top": 656,
+        "width": 229,
+        "height": 267
+      },
+      "width": 213,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 363,
+        "top": 656,
+        "width": 229,
+        "height": 267
+      },
+      "width": 213,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 673,
+        "top": 656,
+        "width": 232,
+        "height": 267
+      },
+      "width": 215,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 990,
+        "top": 656,
+        "width": 229,
+        "height": 267
+      },
+      "width": 219,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 45,
+        "top": 970,
+        "width": 233,
+        "height": 267
+      },
+      "width": 216,
+      "height": 248,
+      "nativeSourceHeight": 267
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 361,
+        "top": 969,
+        "width": 231,
+        "height": 268
+      },
+      "width": 215,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 665,
+        "top": 969,
+        "width": 250,
+        "height": 268
+      },
+      "width": 232,
+      "height": 249,
+      "nativeSourceHeight": 268
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 986,
+        "top": 969,
+        "width": 233,
+        "height": 268
+      },
+      "width": 219,
+      "height": 248,
+      "nativeSourceHeight": 268
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 267,
+  "atlas": "selune-2/atlas.webp",
+  "idleReference": "assets/characters/selune/form-2-idle0.png",
+  "source": "assets/characters/charge-fidelity/selune-2/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}

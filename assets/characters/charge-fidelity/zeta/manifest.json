@@ -1,0 +1,228 @@
+{
+  "key": "zeta",
+  "id": "zeta",
+  "form": 0,
+  "name": "ZETA-7",
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "feetY": 300,
+  "idleHeight": 248,
+  "idleWidth": 187,
+  "scale": 0.9649805447470817,
+  "frames": [
+    {
+      "index": 0,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 65,
+        "top": 36,
+        "width": 210,
+        "height": 257
+      },
+      "width": 187,
+      "height": 248,
+      "nativeSourceHeight": 257
+    },
+    {
+      "index": 1,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 377,
+        "top": 46,
+        "width": 208,
+        "height": 247
+      },
+      "width": 201,
+      "height": 238,
+      "nativeSourceHeight": 247
+    },
+    {
+      "index": 2,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 685,
+        "top": 54,
+        "width": 208,
+        "height": 239
+      },
+      "width": 201,
+      "height": 231,
+      "nativeSourceHeight": 239
+    },
+    {
+      "index": 3,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 997,
+        "top": 42,
+        "width": 212,
+        "height": 251
+      },
+      "width": 205,
+      "height": 242,
+      "nativeSourceHeight": 251
+    },
+    {
+      "index": 4,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 58,
+        "top": 353,
+        "width": 211,
+        "height": 254
+      },
+      "width": 204,
+      "height": 245,
+      "nativeSourceHeight": 254
+    },
+    {
+      "index": 5,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 371,
+        "top": 351,
+        "width": 211,
+        "height": 256
+      },
+      "width": 204,
+      "height": 247,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 6,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 686,
+        "top": 342,
+        "width": 208,
+        "height": 265
+      },
+      "width": 201,
+      "height": 256,
+      "nativeSourceHeight": 265
+    },
+    {
+      "index": 7,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 998,
+        "top": 345,
+        "width": 210,
+        "height": 262
+      },
+      "width": 203,
+      "height": 253,
+      "nativeSourceHeight": 262
+    },
+    {
+      "index": 8,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 63,
+        "top": 664,
+        "width": 204,
+        "height": 256
+      },
+      "width": 197,
+      "height": 247,
+      "nativeSourceHeight": 256
+    },
+    {
+      "index": 9,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 379,
+        "top": 666,
+        "width": 205,
+        "height": 254
+      },
+      "width": 198,
+      "height": 245,
+      "nativeSourceHeight": 254
+    },
+    {
+      "index": 10,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 693,
+        "top": 665,
+        "width": 206,
+        "height": 255
+      },
+      "width": 199,
+      "height": 246,
+      "nativeSourceHeight": 255
+    },
+    {
+      "index": 11,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1004,
+        "top": 663,
+        "width": 212,
+        "height": 257
+      },
+      "width": 187,
+      "height": 248,
+      "nativeSourceHeight": 257
+    },
+    {
+      "index": 12,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 70,
+        "top": 1002,
+        "width": 202,
+        "height": 232
+      },
+      "width": 195,
+      "height": 224,
+      "nativeSourceHeight": 232
+    },
+    {
+      "index": 13,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 372,
+        "top": 982,
+        "width": 214,
+        "height": 253
+      },
+      "width": 207,
+      "height": 244,
+      "nativeSourceHeight": 253
+    },
+    {
+      "index": 14,
+      "neutralReference": false,
+      "sourceBox": {
+        "left": 674,
+        "top": 965,
+        "width": 237,
+        "height": 270
+      },
+      "width": 229,
+      "height": 261,
+      "nativeSourceHeight": 270
+    },
+    {
+      "index": 15,
+      "neutralReference": true,
+      "sourceBox": {
+        "left": 1003,
+        "top": 983,
+        "width": 209,
+        "height": 251
+      },
+      "width": 187,
+      "height": 248,
+      "nativeSourceHeight": 251
+    }
+  ],
+  "uniqueFrames": 14,
+  "nativeIdleHeight": 257,
+  "atlas": "zeta/atlas.webp",
+  "idleReference": "assets/characters/zeta/base-idle0.png",
+  "source": "assets/characters/charge-fidelity/zeta/source-sheet.png",
+  "method": "Idle-referenced repaint; exact original neutral poses; uniform animation scale"
+}
