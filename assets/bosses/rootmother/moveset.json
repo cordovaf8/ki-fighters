@@ -1,0 +1,204 @@
+{
+  "regionId": "emerald",
+  "id": "rootmother",
+  "name": "Rootmother Veyra",
+  "hp": 1280,
+  "movement": "rooted-independent-limbs",
+  "counter": {
+    "type": "roots",
+    "nodes": [
+      0,
+      2
+    ],
+    "hp": 24,
+    "windowMs": 4000
+  },
+  "completionFlag": "boss_rootmother_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "A colossal rooted plant guardian with a wooden DEERLIKE SKULL, hanging moss, thick branching trunk body, closed blossom chest and spreading woody feeder roots. Huge crown of leaves and cream-pink flower buds. No human torso, legs or face. Rooted immobile body.",
+  "armor": 0.2,
+  "exposureMs": 3500,
+  "mechanicDamage": 0,
+  "attacks": [
+    {
+      "id": "spear",
+      "name": "Root Spear",
+      "telegraphMs": 1000,
+      "activeMs": 220,
+      "recoveryMs": 950,
+      "pattern": "tile",
+      "damage": 26
+    },
+    {
+      "id": "lash",
+      "name": "Canopy Lash",
+      "telegraphMs": 1050,
+      "activeMs": 300,
+      "recoveryMs": 1000,
+      "pattern": "aim-row",
+      "damage": 24
+    },
+    {
+      "id": "spores",
+      "name": "Spore Breath",
+      "telegraphMs": 1000,
+      "activeMs": 700,
+      "recoveryMs": 1100,
+      "pattern": "row-projectile",
+      "damage": 14
+    }
+  ],
+  "motion": [
+    "rooted trunk breathes while moss and leaves sway",
+    "roots shift in place, head slowly tracks without walking",
+    "front root coils, sharp root rises, root drives down, withdraw",
+    "wooden crown leans, branch arm lashes sideways, returns",
+    "skull rises and blossom gathers, open petal exhale, recoil",
+    "two feeder roots snap, trunk bows and chest petals separate",
+    "blossom fully open exposing pale bright heart",
+    "petals fold shut while feeder roots regrow",
+    "one feeder root severed visibly hanging beside trunk",
+    "roots fold and blossom rests gently closed alive",
+    "rooted sway with one feeder root missing",
+    "trunk sways lower with two feeder roots severed"
+  ],
+  "exposureMul": 1,
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    0,
+    1,
+    2
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}

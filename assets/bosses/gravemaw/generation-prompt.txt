@@ -1,0 +1,19 @@
+Use case: stylized-concept. Production transparent pixel-art BOSS ANIMATION ATLAS for an anime tactical grid game. A genuinely huge nonhuman regional boss, not a normal fighter with a monster head.
+CHARACTER Gravemaw, the Canyon Excavator: A gigantic SIX-LIMBED armored burrowing quarry beast, squat pangolin-mole-crab anatomy, wedge digging head, layered sandstone carapace, ore-black claws, old freight cables tangled across back. Broad low quadruped-like main body plus two extra digging forelimbs, no human face or hands.
+Camera: fixed slightly elevated battle-side view, boss canonically faces SCREEN LEFT toward a smaller player outside the image. Strong readable creature silhouette, crisp pixel edges, dark selective outline, 3-tone shaded material, restrained highlights, neutral consistent lighting. Detailed large sprite, not tiny emoji or concept painting.
+EXACT GRID: EIGHT equal columns by SIX equal rows = 48 complete full-body sprites. One same boss in every cell, no text, no drawn grid. Every four consecutive cells are a four-pose mini-animation. Row1: first4 idle, next4 movement. Row2: first4 attackA, next4 attackB. Row3: first4 attackC, next4 counter reaction. Row4: first4 exposed vulnerable state, next4 recovery. Row5: first4 armor break, next4 defeat. Row6: first4 movement with first permanent damage state, next4 movement with second permanent damage state.
+EXACT MOTION per four-frame clip, in that order:
+idle: carapace heaves slowly while claws brace; four distinct successive poses.
+move: low six-limb digging crawl with sand plates shifting; four distinct successive poses.
+attackA: head draws back, wedge lowers, lunge forward, recoil; four distinct successive poses.
+attackB: foreclaws lift, spread, rake downward, withdraw; four distinct successive poses.
+attackC: jaw opens, throat expands, spit posture, close jaw; four distinct successive poses.
+counter: head strikes brace, neck buckles, carapace lifts; four distinct successive poses.
+exposed: jaw lowered open, exposed soft mouth and neck; four distinct successive poses.
+recover: claws push upright, head armor settles; four distinct successive poses.
+break: first head plate cracks and separates; four distinct successive poses.
+defeat: digging limbs fold, head rests low alive; four distinct successive poses.
+damagedMoveA: walking with one head plate broken exposing cheek; four distinct successive poses.
+damagedMoveB: limping above-ground crawl with two head plates broken; four distinct successive poses.
+Frame consistency: body, face, colors, materials, limb count and physical attachments identical across all 48 poses except specified opening/broken parts. Keep each full silhouette within central 70% width and 72% height of its cell. Empty wide transparent margins; never let horns, tail, ring, wings, limbs or raised parts touch cell borders. Same camera and ONE FIXED SCALE across every pose. Move in place, no translation across atlas. For stationary bosses, movement is in-place articulation, not legs being invented. Keep all connected body parts in each frame; no detached scenery. Every cell must contain a visible boss silhouette even when burrowing or defeated. No complete disappearance.
+No projectiles, standalone magic beams, ground scenery, tile grid, action labels, numbers, dramatic glow clouds, cast shadows, dropped objects in adjacent cells, human heroes or extra monsters. Attacks show the boss's body actions; effects will be drawn separately by code. Genuine transparent alpha background, no black background and no checkerboard. EXACTLY 8 columns and 6 rows.

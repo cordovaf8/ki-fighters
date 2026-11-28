@@ -1,0 +1,205 @@
+{
+  "regionId": "titan-canyon",
+  "id": "gravemaw",
+  "name": "Gravemaw, the Canyon Excavator",
+  "hp": 1200,
+  "movement": "burrow-and-ram",
+  "counter": {
+    "type": "brace",
+    "nodes": [
+      0,
+      2
+    ],
+    "hp": 8
+  },
+  "completionFlag": "boss_gravemaw_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "A gigantic SIX-LIMBED armored burrowing quarry beast, squat pangolin-mole-crab anatomy, wedge digging head, layered sandstone carapace, ore-black claws, old freight cables tangled across back. Broad low quadruped-like main body plus two extra digging forelimbs, no human face or hands.",
+  "armor": 0.15,
+  "exposureMs": 3500,
+  "mechanicDamage": 0.1,
+  "attacks": [
+    {
+      "id": "ram",
+      "name": "Freight Ram",
+      "telegraphMs": 1200,
+      "activeMs": 300,
+      "recoveryMs": 1100,
+      "pattern": "aim-row",
+      "damage": 32,
+      "counterMoment": "release"
+    },
+    {
+      "id": "claw",
+      "name": "Quarry Hands",
+      "telegraphMs": 900,
+      "activeMs": 280,
+      "recoveryMs": 800,
+      "pattern": "outer-row",
+      "damage": 25
+    },
+    {
+      "id": "stone",
+      "name": "Stone Spit",
+      "telegraphMs": 750,
+      "activeMs": 350,
+      "recoveryMs": 900,
+      "pattern": "row-projectile",
+      "damage": 20,
+      "parryable": true
+    }
+  ],
+  "motion": [
+    "carapace heaves slowly while claws brace",
+    "low six-limb digging crawl with sand plates shifting",
+    "head draws back, wedge lowers, lunge forward, recoil",
+    "foreclaws lift, spread, rake downward, withdraw",
+    "jaw opens, throat expands, spit posture, close jaw",
+    "head strikes brace, neck buckles, carapace lifts",
+    "jaw lowered open, exposed soft mouth and neck",
+    "claws push upright, head armor settles",
+    "first head plate cracks and separates",
+    "digging limbs fold, head rests low alive",
+    "walking with one head plate broken exposing cheek",
+    "limping above-ground crawl with two head plates broken"
+  ],
+  "exposureMul": 1,
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    0,
+    1,
+    2
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}

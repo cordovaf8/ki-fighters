@@ -1,0 +1,206 @@
+{
+  "regionId": "stormbreak",
+  "id": "stormbell",
+  "name": "Raigorn, the Stormbell Colossus",
+  "hp": 480,
+  "movement": "slow-grounded",
+  "counter": {
+    "type": "ground",
+    "nodes": [
+      0,
+      2
+    ],
+    "hp": 24
+  },
+  "completionFlag": "boss_stormbell_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "A massive six-point-antlered mountain stag, slate stone shoulder plates, rain-dark blue-gray fur, copper antlers holding a hanging bronze warning bell, cyan seams between antler prongs. Four heavy hooves and a deep chest. NO humanoid arms.",
+  "armor": 0.2,
+  "exposureMs": 3000,
+  "mechanicDamage": 0.08,
+  "attacks": [
+    {
+      "id": "discharge",
+      "name": "Antler Discharge",
+      "telegraphMs": 1000,
+      "activeMs": 220,
+      "recoveryMs": 900,
+      "pattern": "outer-row",
+      "damage": 28,
+      "counterMoment": "release"
+    },
+    {
+      "id": "quake",
+      "name": "Forehoof Quake",
+      "telegraphMs": 850,
+      "activeMs": 220,
+      "recoveryMs": 800,
+      "pattern": "column",
+      "damage": 24
+    },
+    {
+      "id": "rainlash",
+      "name": "Rainlash",
+      "telegraphMs": 700,
+      "activeMs": 420,
+      "recoveryMs": 800,
+      "pattern": "outer-projectiles",
+      "damage": 16,
+      "parryable": true
+    }
+  ],
+  "motion": [
+    "breathing, bell subtly swings",
+    "slow four-hoof weight transfer",
+    "lower antlers, gather charge, thrust head releasing lightning, recoil",
+    "lift front hooves, lean up, slam both hooves, settle",
+    "raise antlers, turn neck, shake antler tips, settle",
+    "electrical shock bends knees, chest plate loosens",
+    "kneeling exhausted with open bright chest seam",
+    "raise head then push heavy body upright",
+    "antler insulation cracks, one shoulder plate falls",
+    "sink to knees, bow head, rest calmly alive",
+    "one cracked shoulder plate while walking",
+    "discharged copper antlers and loose bell while walking"
+  ],
+  "exposureMul": 1,
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    0,
+    0,
+    1,
+    2
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}
