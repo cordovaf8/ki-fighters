@@ -1,0 +1,19 @@
+Use case: stylized-concept. Production transparent pixel-art BOSS ANIMATION ATLAS for an anime tactical grid game. A genuinely huge nonhuman regional boss, not a normal fighter with a monster head.
+CHARACTER Azhren, the Bellstep Wyrm: A huge RED-AND-IVORY MOUNTAIN DRAGON, long coiled scaled body, two clawed forelegs, bronze bell plates down spine, short proud horns, broad dragon muzzle. Entire coiled body and tail fit frame. House-sized but springy, not humanoid, not a small gecko.
+Camera: fixed slightly elevated battle-side view, boss canonically faces SCREEN LEFT toward a smaller player outside the image. Strong readable creature silhouette, crisp pixel edges, dark selective outline, 3-tone shaded material, restrained highlights, neutral consistent lighting. Detailed large sprite, not tiny emoji or concept painting.
+EXACT GRID: EIGHT equal columns by SIX equal rows = 48 complete full-body sprites. One same boss in every cell, no text, no drawn grid. Every four consecutive cells are a four-pose mini-animation. Row1: first4 idle, next4 movement. Row2: first4 attackA, next4 attackB. Row3: first4 attackC, next4 counter reaction. Row4: first4 exposed vulnerable state, next4 recovery. Row5: first4 armor break, next4 defeat. Row6: first4 movement with first permanent damage state, next4 movement with second permanent damage state.
+EXACT MOTION per four-frame clip, in that order:
+idle: coiled dragon balances, bell plates tremble; four distinct successive poses.
+move: fast springy whole-body coil and stretched leap; four distinct successive poses.
+attackA: coil tightly, lift head, dive forward low, land; four distinct successive poses.
+attackB: foreclaws pull inward, claw swipe, follow through; four distinct successive poses.
+attackC: spine arches, bell plates fan, shakes out shards, settles; four distinct successive poses.
+counter: sonic shock bends body, forelegs collapse, throat exposed; four distinct successive poses.
+exposed: fully grounded dragon with vulnerable pale throat lifted; four distinct successive poses.
+recover: forelegs push up, body recoils back into perched coil; four distinct successive poses.
+break: a bronze bell mantle plate cracks and falls; four distinct successive poses.
+defeat: long body folds resting calmly with bells still; four distinct successive poses.
+damagedMoveA: leaping with one bronze spinal plate broken; four distinct successive poses.
+damagedMoveB: leaping with several broken plates and pale throat visible; four distinct successive poses.
+Frame consistency: body, face, colors, materials, limb count and physical attachments identical across all 48 poses except specified opening/broken parts. Keep each full silhouette within central 70% width and 72% height of its cell. Empty wide transparent margins; never let horns, tail, ring, wings, limbs or raised parts touch cell borders. Same camera and ONE FIXED SCALE across every pose. Move in place, no translation across atlas. For stationary bosses, movement is in-place articulation, not legs being invented. Keep all connected body parts in each frame; no detached scenery. Every cell must contain a visible boss silhouette even when burrowing or defeated. No complete disappearance.
+No projectiles, standalone magic beams, ground scenery, tile grid, action labels, numbers, dramatic glow clouds, cast shadows, dropped objects in adjacent cells, human heroes or extra monsters. Attacks show the boss's body actions; effects will be drawn separately by code. Genuine transparent alpha background, no black background and no checkerboard. EXACTLY 8 columns and 6 rows.

@@ -1,0 +1,19 @@
+Use case: stylized-concept. Production transparent pixel-art BOSS ANIMATION ATLAS for an anime tactical grid game. A genuinely huge nonhuman regional boss, not a normal fighter with a monster head.
+CHARACTER Draal, the Concord Colossus: Draal as a GIGANTIC DRACONIC TORSO bound into a broken physical relay ring. Blue-purple dragon muzzle and swept spikes, ornate dark metal and ivory plates, huge crystal magenta heart behind sternum shutters, thick attached command cables acting as grounded limbs. Lower body is the Engine chassis, not normal humanoid legs. Ring and cables entirely inside every cell.
+Camera: fixed slightly elevated battle-side view, boss canonically faces SCREEN LEFT toward a smaller player outside the image. Strong readable creature silhouette, crisp pixel edges, dark selective outline, 3-tone shaded material, restrained highlights, neutral consistent lighting. Detailed large sprite, not tiny emoji or concept painting.
+EXACT GRID: EIGHT equal columns by SIX equal rows = 48 complete full-body sprites. One same boss in every cell, no text, no drawn grid. Every four consecutive cells are a four-pose mini-animation. Row1: first4 idle, next4 movement. Row2: first4 attackA, next4 attackB. Row3: first4 attackC, next4 counter reaction. Row4: first4 exposed vulnerable state, next4 recovery. Row5: first4 armor break, next4 defeat. Row6: first4 movement with first permanent damage state, next4 movement with second permanent damage state.
+EXACT MOTION per four-frame clip, in that order:
+idle: ring anchored, torso breathes, attached cables shift; four distinct successive poses.
+move: torso leans across ring while cables change footing; four distinct successive poses.
+attackA: head and sternum turn, conducting node glows, lance release stance; four distinct successive poses.
+attackB: thick cable rises, arches, slams down, retracts; four distinct successive poses.
+attackC: dragon maw opens, throat gathers power, two-stage breath stance; four distinct successive poses.
+counter: three command nodes fail, torso bows and heart armor opens; four distinct successive poses.
+exposed: sternum shutters open around massive crystal heart; four distinct successive poses.
+recover: ring lifts and heart plates close; four distinct successive poses.
+break: relay ring fractures and one cable separates; four distinct successive poses.
+defeat: controlled collapse into ring, heart dims, body settles; four distinct successive poses.
+damagedMoveA: torso shifts inside cracked relay ring; four distinct successive poses.
+damagedMoveB: ring lowered and tilted with heart in reach of ground attacks; four distinct successive poses.
+Frame consistency: body, face, colors, materials, limb count and physical attachments identical across all 48 poses except specified opening/broken parts. Keep each full silhouette within central 70% width and 72% height of its cell. Empty wide transparent margins; never let horns, tail, ring, wings, limbs or raised parts touch cell borders. Same camera and ONE FIXED SCALE across every pose. Move in place, no translation across atlas. For stationary bosses, movement is in-place articulation, not legs being invented. Keep all connected body parts in each frame; no detached scenery. Every cell must contain a visible boss silhouette even when burrowing or defeated. No complete disappearance.
+No projectiles, standalone magic beams, ground scenery, tile grid, action labels, numbers, dramatic glow clouds, cast shadows, dropped objects in adjacent cells, human heroes or extra monsters. Attacks show the boss's body actions; effects will be drawn separately by code. Genuine transparent alpha background, no black background and no checkerboard. EXACTLY 8 columns and 6 rows.

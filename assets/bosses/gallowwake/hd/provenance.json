@@ -1,0 +1,84 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "reference-based high-detail repaint",
+  "originalsPreserved": true,
+  "sources": [
+    {
+      "part": 0,
+      "frames": [
+        0,
+        7
+      ],
+      "source": "source-0.png",
+      "prompt": "final-prompt-0.txt",
+      "references": [
+        "../source-sheet.png"
+      ]
+    },
+    {
+      "part": 1,
+      "frames": [
+        8,
+        15
+      ],
+      "source": "source-1.png",
+      "prompt": "final-prompt-1.txt",
+      "references": [
+        "../source-sheet.png",
+        "source-0.png"
+      ]
+    },
+    {
+      "part": 2,
+      "frames": [
+        16,
+        23
+      ],
+      "source": "source-2.png",
+      "prompt": "final-prompt-2.txt",
+      "references": [
+        "../source-sheet.png",
+        "source-0.png"
+      ]
+    },
+    {
+      "part": 3,
+      "frames": [
+        24,
+        31
+      ],
+      "source": "source-3.png",
+      "prompt": "final-prompt-3.txt",
+      "references": [
+        "../source-sheet.png",
+        "source-0.png"
+      ]
+    },
+    {
+      "part": 4,
+      "frames": [
+        32,
+        39
+      ],
+      "source": "source-4.png",
+      "prompt": "final-prompt-4.txt",
+      "references": [
+        "../source-sheet.png",
+        "source-0.png"
+      ]
+    },
+    {
+      "part": 5,
+      "frames": [
+        40,
+        47
+      ],
+      "source": "source-5.png",
+      "prompt": "final-prompt-5.txt",
+      "references": [
+        "../source-sheet.png",
+        "source-0.png"
+      ]
+    }
+  ]
+}

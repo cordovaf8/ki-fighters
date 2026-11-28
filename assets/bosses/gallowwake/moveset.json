@@ -1,0 +1,206 @@
+{
+  "regionId": "raider-anchorage",
+  "id": "gallowwake",
+  "name": "Gallowwake, the Dock-Eater",
+  "hp": 1000,
+  "movement": "fast-pass-and-anchor",
+  "counter": {
+    "type": "winches",
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "hp": 24
+  },
+  "completionFlag": "boss_gallowwake_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "A huge ARMORED SALVAGE LEVIATHAN, organic blue-green manta-crab body with broad fin claws, layered rust-brown shell, raider docking harness, short attached cargo chains, two visible winches and folded grapnel appendages. No ship scenery and no humans. Entire broad body and fins fit frame.",
+  "armor": 0.2,
+  "exposureMul": 1.5,
+  "exposureMs": 3200,
+  "mechanicDamage": 0,
+  "attacks": [
+    {
+      "id": "hook",
+      "name": "Berth Hook",
+      "telegraphMs": 1000,
+      "activeMs": 300,
+      "recoveryMs": 1100,
+      "pattern": "aim-row",
+      "damage": 26,
+      "counterMoment": "release"
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo Sweep",
+      "telegraphMs": 1000,
+      "activeMs": 300,
+      "recoveryMs": 1100,
+      "pattern": "aim-row",
+      "damage": 26
+    },
+    {
+      "id": "rush",
+      "name": "Dock Rush",
+      "telegraphMs": 1100,
+      "activeMs": 280,
+      "recoveryMs": 1000,
+      "pattern": "aim-row",
+      "damage": 30
+    }
+  ],
+  "motion": [
+    "leviathan flexes fin claws, harness chains sway",
+    "fast whole-body horizontal pass, fins stretch then recoil",
+    "grapnel folds back, claw fires forward, winch tenses",
+    "fin claw sweeps and cargo harness twists",
+    "body flattens, fins sweep back, full fast rush posture",
+    "two attached chains pull taut, body pinned low",
+    "grounded throat exposed between spread foreclaws",
+    "fin claws pull up and harness slackens",
+    "one harness plate breaks leaving winch exposed",
+    "harness falls loose, animal settles alive",
+    "fast pass with one harness plate broken",
+    "fast pass with two harness plates broken and loose straps"
+  ],
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}

@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "status": "animation-assets-and-executable-workshop",
+  "designDocument": "docs/REGIONAL_BOSSES.md",
+  "healthBasis": "Initial tuning at 8 basic and 40 charged damage before multipliers; final giant HP excludes earlier Draal phases.",
+  "bosses": [
+    {
+      "regionId": "stormbreak",
+      "id": "stormbell",
+      "name": "Raigorn, the Stormbell Colossus",
+      "hp": 480,
+      "movement": "slow-grounded",
+      "counter": "ground antler discharge through an armed post",
+      "completionFlag": "boss_stormbell_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "titan-canyon",
+      "id": "gravemaw",
+      "name": "Gravemaw, the Canyon Excavator",
+      "hp": 1200,
+      "movement": "burrow-and-ram",
+      "counter": "bait a committed ram into a reinforced freight brace",
+      "completionFlag": "boss_gravemaw_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "inferno",
+      "id": "kilnheart",
+      "name": "Kilnheart, the Walking Furnace",
+      "hp": 1040,
+      "movement": "planted-with-heavy-step",
+      "counter": "time coolant for the furnace inhale",
+      "completionFlag": "boss_kilnheart_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "moonveil",
+      "id": "mirrorback",
+      "name": "Mourning Crown, the Mirrorback Sovereign",
+      "hp": 960,
+      "movement": "stationary-with-moving-neck",
+      "counter": "turn shrine mirrors to reflect the crown ray",
+      "completionFlag": "boss_mirrorback_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "emerald",
+      "id": "rootmother",
+      "name": "Rootmother Veyra",
+      "hp": 1280,
+      "movement": "rooted-independent-limbs",
+      "counter": "break two feeder roots within the regrowth interval",
+      "completionFlag": "boss_rootmother_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "scarlet-heights",
+      "id": "bellstep",
+      "name": "Azhren, the Bellstep Wyrm",
+      "hp": 720,
+      "movement": "fast-perch-and-leap",
+      "counter": "ring both anchor bells to earn grounded stun",
+      "completionFlag": "boss_bellstep_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "astral-ridge",
+      "id": "orryx",
+      "name": "Orryx, the Falling Observatory",
+      "hp": 1120,
+      "movement": "hover-and-crash",
+      "counter": "break two orbiting anchor tethers to force landing",
+      "completionFlag": "boss_orryx_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "solar-dominion",
+      "id": "aurum",
+      "name": "Aurum Bastion, the Procession Titan",
+      "hp": 1840,
+      "movement": "slow-directional-brace",
+      "counter": "bait shield allocation and break unshielded leg locks",
+      "completionFlag": "boss_aurum_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "foundry",
+      "id": "maw09",
+      "name": "MAW-09, the Assembly Devourer",
+      "hp": 1440,
+      "movement": "tall-gantry-walk",
+      "counter": "lure beneath stamping press and break supporting legs",
+      "completionFlag": "boss_maw09_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "raider-anchorage",
+      "id": "gallowwake",
+      "name": "Gallowwake, the Dock-Eater",
+      "hp": 1000,
+      "movement": "fast-pass-and-anchor",
+      "counter": "bait grapnels into bollards and jam the winches",
+      "completionFlag": "boss_gallowwake_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    },
+    {
+      "regionId": "central-relay",
+      "id": "concord-colossus",
+      "name": "Draal, the Concord Colossus",
+      "hp": 2000,
+      "movement": "anchored-torso-and-cables",
+      "counter": "break conducting command nodes to expose the heart",
+      "completionFlag": "boss_concord_colossus_cleared",
+      "required": true,
+      "basicActionSolution": true,
+      "requiresDedicatedBody": true
+    }
+  ],
+  "campaignIntegrated": false
+}

@@ -1,0 +1,203 @@
+{
+  "regionId": "astral-ridge",
+  "id": "orryx",
+  "name": "Orryx, the Falling Observatory",
+  "hp": 1120,
+  "movement": "hover-and-crash",
+  "counter": {
+    "type": "anchors",
+    "nodes": [
+      0,
+      2
+    ],
+    "hp": 24
+  },
+  "completionFlag": "boss_orryx_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "A GIGANTIC SOLID MINERAL CRYSTAL RAY, lavender-blue crystalline manta body with visible internal faults and three attached heavy anchor stones on short violet tethers under its body. Broken telescope rings and lenses ride on back. Three compact attached anchors stay in frame. No human body, no floating detached scene objects.",
+  "armor": 0.25,
+  "exposureMs": 3000,
+  "mechanicDamage": 0.08,
+  "attacks": [
+    {
+      "id": "lens",
+      "name": "Lens Fall",
+      "telegraphMs": 1100,
+      "activeMs": 350,
+      "recoveryMs": 950,
+      "pattern": "column",
+      "damage": 26
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit Cut",
+      "telegraphMs": 1000,
+      "activeMs": 300,
+      "recoveryMs": 900,
+      "pattern": "aim-row",
+      "damage": 24
+    },
+    {
+      "id": "gravity",
+      "name": "Gravity Draw",
+      "telegraphMs": 1100,
+      "activeMs": 350,
+      "recoveryMs": 1000,
+      "pattern": "tile",
+      "damage": 28
+    }
+  ],
+  "motion": [
+    "hovering manta fins undulate, tethered stones sway",
+    "ray tilts and drifts with fins opening and closing",
+    "back lenses align, ray arches, fin snap casts shards, settles",
+    "one tethered anchor swings across beneath body",
+    "body contracts around central gravity lens, curls inward",
+    "two tethers snap and body crashes downward",
+    "grounded ray with fractured pale underside exposed",
+    "fins push body up and tethers re-tension",
+    "one anchor tether visibly snaps",
+    "ray rests grounded with fins folded alive",
+    "drifting with one anchor tether broken",
+    "slow grounded fin shuffle with two broken anchor tethers"
+  ],
+  "exposureMul": 1,
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    1,
+    0,
+    2
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}

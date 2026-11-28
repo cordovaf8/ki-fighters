@@ -1,0 +1,205 @@
+{
+  "regionId": "central-relay",
+  "id": "concord-colossus",
+  "name": "Draal, the Concord Colossus",
+  "hp": 2000,
+  "movement": "anchored-torso-and-cables",
+  "counter": {
+    "type": "commands",
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "hp": 24
+  },
+  "completionFlag": "boss_concord_colossus_cleared",
+  "required": true,
+  "basicActionSolution": true,
+  "requiresDedicatedBody": true,
+  "body": "Draal as a GIGANTIC DRACONIC TORSO bound into a broken physical relay ring. Blue-purple dragon muzzle and swept spikes, ornate dark metal and ivory plates, huge crystal magenta heart behind sternum shutters, thick attached command cables acting as grounded limbs. Lower body is the Engine chassis, not normal humanoid legs. Ring and cables entirely inside every cell.",
+  "armor": 0.15,
+  "exposureMs": 4000,
+  "mechanicDamage": 0.08,
+  "attacks": [
+    {
+      "id": "lance",
+      "name": "Command Lance",
+      "telegraphMs": 1200,
+      "activeMs": 300,
+      "recoveryMs": 1100,
+      "pattern": "aim-row",
+      "damage": 32
+    },
+    {
+      "id": "verdict",
+      "name": "Cable Verdict",
+      "telegraphMs": 1100,
+      "activeMs": 280,
+      "recoveryMs": 1000,
+      "pattern": "column",
+      "damage": 30
+    },
+    {
+      "id": "exhale",
+      "name": "Calamity Exhale",
+      "telegraphMs": 1400,
+      "activeMs": 650,
+      "recoveryMs": 1200,
+      "pattern": "sequential-rows",
+      "damage": 26
+    }
+  ],
+  "motion": [
+    "ring anchored, torso breathes, attached cables shift",
+    "torso leans across ring while cables change footing",
+    "head and sternum turn, conducting node glows, lance release stance",
+    "thick cable rises, arches, slams down, retracts",
+    "dragon maw opens, throat gathers power, two-stage breath stance",
+    "three command nodes fail, torso bows and heart armor opens",
+    "sternum shutters open around massive crystal heart",
+    "ring lifts and heart plates close",
+    "relay ring fractures and one cable separates",
+    "controlled collapse into ring, heart dims, body settles",
+    "torso shifts inside cracked relay ring",
+    "ring lowered and tilted with heart in reach of ground attacks"
+  ],
+  "exposureMul": 1,
+  "frameWidth": 768,
+  "frameHeight": 640,
+  "anchor": {
+    "x": 384,
+    "y": 588
+  },
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameMs": 180,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "attackA": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackB": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "attackC": {
+      "frames": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "counter": {
+      "frames": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "exposed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "recover": {
+      "frames": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "break": {
+      "frames": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "frameMs": 130,
+      "loop": false
+    },
+    "defeat": {
+      "frames": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "frameMs": 220,
+      "loop": false
+    },
+    "damagedMoveA": {
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "frameMs": 130,
+      "loop": true
+    },
+    "damagedMoveB": {
+      "frames": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "frameMs": 130,
+      "loop": true
+    }
+  },
+  "lateSequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "logicalFrameWidth": 384,
+  "logicalFrameHeight": 320,
+  "assetScale": 2
+}
