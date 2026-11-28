@@ -1,0 +1,186 @@
+// usage: node more.mjs <kokoro folder> <output folder>
+import { pathToFileURL } from 'node:url';
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const [, , kdir, out] = process.argv;
+const req = createRequire(path.join(kdir, 'package.json'));
+const { KokoroTTS } = await import(pathToFileURL(path.join(kdir, 'node_modules/kokoro-js/dist/kokoro.js')));
+const hf = await import(pathToFileURL(req.resolve('@huggingface/transformers').replace(/\.cjs$/, '.mjs')));
+hf.env.cacheDir = path.join(kdir, 'models');
+hf.env.allowRemoteModels = false; // everything is already on disk
+
+const LINE = 'The relay is flashing again. The lamps went out while I was on the bridge!';
+const SR = 24000;
+const vec = (id) => { const b = fs.readFileSync(path.join(kdir, 'node_modules/kokoro-js/voices', id + '.bin')); return new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength)); };
+
+const tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'fp32', device: 'cpu' });
+
+// Capture the phoneme ids for each accent, so blends can be run with a mixed style vector.
+const ids = {};
+const orig = tts.generate_from_ids.bind(tts);
+let want = null;
+tts.generate_from_ids = (i, o) => { if (want) ids[want] = i; return orig(i, o); };
+async function blend(mix, speed) {
+  const t = ids.a;
+  const off = 256 * Math.min(Math.max(t.dims.at(-1) - 2, 0), 509);
+  const st = new Float32Array(256);
+  for (const [id, w] of mix) { const v = vec(id); for (let k = 0; k < 256; k++) st[k] += v[off + k] * w; }
+  const { waveform } = await tts.model({ input_ids: t, style: new hf.Tensor('float32', st, [1, 256]), speed: new hf.Tensor('float32', [speed], [1]) });
+  return waveform.data;
+}
+
+function finish(x) {
+  let peak = 0;
+  for (const v of x) peak = Math.max(peak, Math.abs(v));
+  const th = peak * 0.015;
+  let s = x.findIndex((v) => Math.abs(v) > th), e = x.findLastIndex((v) => Math.abs(v) > th);
+  s = Math.max(0, s - SR * 0.06 | 0); e = Math.min(x.length, e + SR * 0.18 | 0);
+  const g = 10 ** (-1.5 / 20) / peak;
+  return x.slice(s, e).map((v) => v * g);
+}
+function f0(y) { // median pitch by normalized autocorrelation over 40 ms frames
+  const N = 960, r = [];
+  for (let p = 0; p + N * 2 < y.length; p += 480) {
+    let en = 0; for (let i = 0; i < N; i++) en += y[p + i] ** 2;
+    if (en / N < 0.002) continue;
+    let best = 0, lag = 0;
+    const c = [];
+    for (let L = 60; L <= 340; L++) {
+      let a = 0, b = 0; for (let i = 0; i < N; i++) { a += y[p + i] * y[p + i + L]; b += y[p + i + L] ** 2; }
+      c[L] = a / Math.sqrt(en * b + 1e-9); if (c[L] > best) { best = c[L]; lag = L; }
+    }
+    if (best < 0.6) continue;
+    for (let L = 61; L < lag; L++) if (c[L] > best * 0.93 && c[L] > c[L - 1] && c[L] >= c[L + 1]) { lag = L; break; }
+    r.push(SR / lag);
+  }
+  r.sort((a, b) => a - b);
+  return { mid: Math.round(r[r.length >> 1]), lo: Math.round(r[r.length * 0.1 | 0]), hi: Math.round(r[r.length * 0.9 | 0]) };
+}
+function wav(file, y) {
+  const n = y.length, b = Buffer.alloc(44 + n * 2);
+  b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16);
+  b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28);
+  b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40);
+  for (let i = 0; i < n; i++) b.writeInt16LE(Math.round(Math.max(-1, Math.min(1, y[i])) * 32767), 44 + i * 2);
+  fs.writeFileSync(file, b);
+}
+
+fs.mkdirSync(out, { recursive: true });
+const rows = [];
+const add = (key, name, group, x) => {
+  const y = finish(x); wav(path.join(out, key + '.wav'), y);
+  const row = { key, name, group, sec: +(y.length / SR).toFixed(2), ...f0(y) };
+  rows.push(row); console.log(JSON.stringify(row));
+};
+
+// Raise pitch and vocal-tract size together by resampling; the model speaks slower first so the timing stays natural.
+function raise(x, r) {
+  if (r === 1) return x;
+  const n = Math.floor((x.length - 1) / r), y = new Float32Array(n), H = 16, fc = Math.min(1, 1 / r);
+  for (let k = 0; k < n; k++) {
+    const p = k * r, c = Math.floor(p); let v = 0;
+    for (let q = c - H + 1; q <= c + H; q++) {
+      if (q < 0 || q >= x.length) continue;
+      const d = p - q, a = Math.PI * d * fc;
+      v += x[q] * fc * (a === 0 ? 1 : Math.sin(a) / a) * (0.5 + 0.5 * Math.cos(Math.PI * d / H));
+    }
+    y[k] = v;
+  }
+  return y;
+}
+
+const rmsTo = (x) => { // trim, then match loudness across voices (speech RMS about -20 dBFS, peak at most -1.5 dB)
+  let y = finish(x), act = 0, n = 0, pk = 0;
+  for (const v of y) { pk = Math.max(pk, Math.abs(v)); if (Math.abs(v) > 0.02) { act += v * v; n++; } }
+  const g = Math.min(0.1 * 1.25 / Math.sqrt(act / n), 0.84 / pk);
+  return y.map((v) => v * g);
+};
+const SC = {
+  goro: [['goro', 'Jin. The kettle has gone cold twice.'], ['jin', LINE], ['goro', 'Then today is a good day to be steady. A short lesson.'],
+    ['goro', 'Move on the tiles. Use light blasts, then hold one and let it go. Guard when you mean to. Come close and strike.'],
+    ['goro', 'If you catch a blast the moment you raise your guard, it goes back where it came from. Pretty, but not required.']],
+  renzai: [['renzai', 'Took you long enough, Jin.'], ['renzai', "Goro says we spar until one of us can't stand. I've been practicing something new."],
+    ['jin', 'You say that every time.'], ['renzai', 'And this time I mean it. Ready?']],
+};
+const seen = {};
+async function idsFor(text, acc) {
+  if (seen[acc + text]) return seen[acc + text];
+  want = acc; await tts.generate(text, { voice: acc === 'b' ? 'bm_lewis' : 'am_onyx' }); want = null;
+  return (seen[acc + text] = ids[acc]);
+}
+// v: { mix, r: voice raise (<1 lowers), speed, acc }
+async function say(text, v) {
+  ids.a = await idsFor(text, v.acc || 'a');
+  return rmsTo(growl(finish(raise(await blend(v.mix, v.speed / v.r), v.r)), v.growl || 0));
+}
+
+// Guttural growl: a half-pitch pulse that follows the voice, light noise roughness, warm saturation.
+function growl(x, depth) {
+  if (!depth) return x;
+  const hop = 240, N = 960, tr = [];
+  let last = 95;
+  for (let p = 0; p < x.length; p += hop) {
+    let best = 0, lag = 0, en = 0;
+    if (p + N + 340 < x.length) {
+      for (let i = 0; i < N; i++) en += x[p + i] ** 2;
+      if (en / N > 5e-4) for (let L = 120; L <= 340; L += 2) {
+        let a = 0, b = 0; for (let i = 0; i < N; i += 2) { a += x[p + i] * x[p + i + L]; b += x[p + i + L] ** 2; }
+        const c = a / Math.sqrt(en / 2 * b + 1e-9); if (c > best) { best = c; lag = L; }
+      }
+    }
+    if (best > 0.55) last += 0.5 * (SR / lag - last);
+    tr.push([last, best > 0.5 ? 1 : 0]);
+  }
+  let ph = 0, n1 = 0, amt = 0, seed = 7;
+  const y = new Float32Array(x.length);
+  for (let i = 0; i < x.length; i++) {
+    const [f, v] = tr[Math.min(tr.length - 1, i / hop | 0)];
+    seed = (seed * 1664525 + 1013904223) >>> 0;
+    n1 += 0.012 * ((seed / 2 ** 32 * 2 - 1) - n1);      // slow noise, so the growl is uneven
+    amt += 0.002 * (v - amt);
+    ph += (f / 2) * (1 + n1 * 2.2) / SR;
+    const pulse = 0.5 + 0.5 * Math.cos(2 * Math.PI * ph);
+    const g = 1 - amt * depth * pulse * (1 + n1 * 1.5);
+    y[i] = Math.tanh(x[i] * g * (1.4 + depth * 2)) ;
+  }
+  return y;
+}
+const JIN = { mix: [['am_onyx', .7], ['am_eric', .3]], r: 1.1, speed: 1.12 };
+const C = {
+  goro: [
+    ['michael-low', 'Michael, older (chosen)', { mix: [['am_michael', 1]], r: .88, speed: .92 }],
+    ['michael-slow', 'Michael, slow, not lowered', { mix: [['am_michael', 1]], r: 1, speed: .92 }],
+    ['michael-fast', 'Michael, older, normal speed', { mix: [['am_michael', 1]], r: .88, speed: 1.05 }],
+  ],
+  renzai: [
+    ['fenrir-deep', 'Fenrir, deep, no growl', { mix: [['am_fenrir', 1]], r: .82, speed: 1.02 }],
+    ['fenrir-growl', 'Fenrir, deep, growl', { mix: [['am_fenrir', 1]], r: .82, speed: 1.02, growl: .45 }],
+    ['fenrir-growl2', 'Fenrir, deep, heavy growl', { mix: [['am_fenrir', 1]], r: .8, speed: 1, growl: .75 }],
+    ['adam-growl', 'Adam, deep, growl', { mix: [['am_adam', 1]], r: .85, speed: 1.03, growl: .45 }],
+    ['echo-growl', 'Echo, deep, growl', { mix: [['am_echo', 1]], r: .86, speed: 1.03, growl: .45 }],
+    ['puck-growl', 'Puck, deep, growl', { mix: [['am_puck', 1]], r: .86, speed: 1.03, growl: .45 }],
+    ['lewis-fenrir-growl', 'Lewis + Fenrir, growl', { mix: [['bm_lewis', .5], ['am_fenrir', .5]], r: .95, speed: 1.05, growl: .45 }],
+    ['onyx-fenrir-growl', 'Onyx + Fenrir, growl', { mix: [['am_onyx', .5], ['am_fenrir', .5]], r: .92, speed: 1.03, growl: .5 }],
+    ['onyx-growl2', 'Onyx, heavy growl', { mix: [['am_onyx', 1]], r: .96, speed: 1.03, growl: .75 }],
+  ],
+};
+fs.mkdirSync(path.join(out, 'lines'), { recursive: true });
+for (const who of ['goro', 'renzai']) {
+  const jin = {};
+  for (const [w, t] of SC[who]) if (w === 'jin') { jin[t] = await say(t, JIN); wav(path.join(out, 'lines', 'jin__' + who + '.wav'), jin[t]); }
+  for (const [key, name, v] of C[who]) {
+    const parts = [], own = []; let k = 0;
+    for (const [w, t] of SC[who]) {
+      const y = w === 'jin' ? jin[t] : await say(t, v);
+      if (w !== 'jin') { own.push(y); wav(path.join(out, 'lines', who + '__' + key + '__' + k++ + '.wav'), y); }
+      parts.push(y, new Float32Array(SR * .4 | 0));
+    }
+    const cat = (a) => { const z = new Float32Array(a.reduce((n, q) => n + q.length, 0)); let o = 0; for (const q of a) { z.set(q, o); o += q.length; } return z; };
+    const all = cat(parts); wav(path.join(out, who + '__' + key + '.wav'), all);
+    const row = { who, key, name, sec: +(all.length / SR).toFixed(1), ...f0(cat(own)) }; rows.push(row); console.log(JSON.stringify(row));
+  }
+}
+fs.writeFileSync(path.join(out, 'script.json'), JSON.stringify(SC));
+fs.writeFileSync(path.join(out, 'rows.json'), JSON.stringify(rows));

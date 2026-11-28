@@ -1,0 +1,18 @@
+JIN ARASHI - NON-PIXELATED MODELING REFERENCES
+
+Three designs: Base, Storm Awakened (first armor), and Tempest Ascended (full armor).
+Each design includes a four-view turnaround and separate front, left-side,
+back, and front-three-quarter PNGs.
+
+These are design references, not an existing 3D mesh or rig. The unseen back
+surfaces are new interpretations consistent with the game's front artwork.
+
+Use the individual view files when you want one character view per image.
+Keep all supplied views for a given model from the SAME form folder.
+The turnaround sheets are for comparing proportions and costume details.
+
+Character: athletic young anime martial artist. Base and first armor retain
+brown spiky hair and an exposed face. The final armor encloses the head and
+body. The long blue sash tails hang at the FRONT in all forms.
+
+Pose: neutral A-pose. White background. No aura or combat effects.

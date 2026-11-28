@@ -1,0 +1,500 @@
+
+> ki-legends@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: eleven regional boss profiles each provide three timed attacks and twelve animation clips
+ok 1 - eleven regional boss profiles each provide three timed attacks and twelve animation clips
+  ---
+  duration_ms: 1.4507
+  type: 'test'
+  ...
+# Subtest: Raigorn grounding cancels the targeted discharge and gives one finite opening
+ok 2 - Raigorn grounding cancels the targeted discharge and gives one finite opening
+  ---
+  duration_ms: 0.9904
+  type: 'test'
+  ...
+# Subtest: Gravemaw cannot be hit underground and brace breaks permanently improve damage
+ok 3 - Gravemaw cannot be hit underground and brace breaks permanently improve damage
+  ---
+  duration_ms: 0.394
+  type: 'test'
+  ...
+# Subtest: Kilnheart coolant works during the inhale; fire still damages the exposed heart fully
+ok 4 - Kilnheart coolant works during the inhale; fire still damages the exposed heart fully
+  ---
+  duration_ms: 0.3003
+  type: 'test'
+  ...
+# Subtest: Moonveil mirrors toggle and body reflections grant time to leave the row
+ok 5 - Moonveil mirrors toggle and body reflections grant time to leave the row
+  ---
+  duration_ms: 0.9108
+  type: 'test'
+  ...
+# Subtest: Rootmother feeders have a finite regrowth timer and do not heal lost core HP
+ok 6 - Rootmother feeders have a finite regrowth timer and do not heal lost core HP
+  ---
+  duration_ms: 0.8974
+  type: 'test'
+  ...
+# Subtest: Azhren requires the bell stun and its exposed throat rewards the counter
+ok 7 - Azhren requires the bell stun and its exposed throat rewards the counter
+  ---
+  duration_ms: 0.4028
+  type: 'test'
+  ...
+# Subtest: Orryx alternates reachable anchors, remembers breaks and rejects floor hits while airborne
+ok 8 - Orryx alternates reachable anchors, remembers breaks and rejects floor hits while airborne
+  ---
+  duration_ms: 0.4782
+  type: 'test'
+  ...
+# Subtest: Aurum locks respect shield allocation and the low-health phase retains one unshielded lane
+ok 9 - Aurum locks respect shield allocation and the low-health phase retains one unshielded lane
+  ---
+  duration_ms: 0.6725
+  type: 'test'
+  ...
+# Subtest: MAW beacon and press are two separate inputs with an announced latch window
+ok 10 - MAW beacon and press are two separate inputs with an announced latch window
+  ---
+  duration_ms: 0.6423
+  type: 'test'
+  ...
+# Subtest: Gallowwake grapnels must miss before the winch becomes reachable and two chains earn a pin
+ok 11 - Gallowwake grapnels must miss before the winch becomes reachable and two chains earn a pin
+  ---
+  duration_ms: 0.3826
+  type: 'test'
+  ...
+# Subtest: Draal conducting nodes advance sequentially and one wide cast cannot break future nodes
+ok 12 - Draal conducting nodes advance sequentially and one wide cast cannot break future nodes
+  ---
+  duration_ms: 0.2464
+  type: 'test'
+  ...
+# Subtest: wide hits and duplicated attack events cannot multiply core damage
+ok 13 - wide hits and duplicated attack events cannot multiply core damage
+  ---
+  duration_ms: 0.1946
+  type: 'test'
+  ...
+# Subtest: replayed attack IDs cannot damage a second mechanism after the first node changes
+ok 14 - replayed attack IDs cannot damage a second mechanism after the first node changes
+  ---
+  duration_ms: 0.2389
+  type: 'test'
+  ...
+# Subtest: boss warnings, counters, Ki and resource cooldowns freeze on pause
+ok 15 - boss warnings, counters, Ki and resource cooldowns freeze on pause
+  ---
+  duration_ms: 0.2416
+  type: 'test'
+  ...
+# Subtest: sequential sweeps and burn ticks use separate moments instead of one simultaneous hit
+ok 16 - sequential sweeps and burn ticks use separate moments instead of one simultaneous hit
+  ---
+  duration_ms: 0.246
+  type: 'test'
+  ...
+# Subtest: gravity pull gives a separate collapse escape window
+ok 17 - gravity pull gives a separate collapse escape window
+  ---
+  duration_ms: 0.1059
+  type: 'test'
+  ...
+# Subtest: defeat animation advances and clearing emits exactly one completion flag
+ok 18 - defeat animation advances and clearing emits exactly one completion flag
+  ---
+  duration_ms: 0.209
+  type: 'test'
+  ...
+# Subtest: every telegraph leaves a reachable allied safe tile and all poses remain inside the atlas
+ok 19 - every telegraph leaves a reachable allied safe tile and all poses remain inside the atlas
+  ---
+  duration_ms: 0.3264
+  type: 'test'
+  ...
+# Subtest: every boss can be cleared with baseline movement and basic shots, without cards or essence charges
+ok 20 - every boss can be cleared with baseline movement and basic shots, without cards or essence charges
+  ---
+  duration_ms: 20.5076
+  type: 'test'
+  ...
+# Subtest: Faultslide has a warned front that advances tile by tile
+ok 21 - Faultslide has a warned front that advances tile by tile
+  ---
+  duration_ms: 1.3056
+  type: 'test'
+  ...
+# Subtest: Furnace Breath channels for 600 ms then leaves exactly one second of fire
+ok 22 - Furnace Breath channels for 600 ms then leaves exactly one second of fire
+  ---
+  duration_ms: 0.2811
+  type: 'test'
+  ...
+# Subtest: Dawn Column threatens a fixed column across all three rows
+ok 23 - Dawn Column threatens a fixed column across all three rows
+  ---
+  duration_ms: 0.668
+  type: 'test'
+  ...
+# Subtest: Astral Relay shoots from the old lane after the caster changes rows
+ok 24 - Astral Relay shoots from the old lane after the caster changes rows
+  ---
+  duration_ms: 0.1421
+  type: 'test'
+  ...
+# Subtest: all prototype states have valid frames and deterministic clock sampling
+ok 25 - all prototype states have valid frames and deterministic clock sampling
+  ---
+  duration_ms: 5.2682
+  type: 'test'
+  ...
+# Subtest: real charged actions spend Ki once, reject re-entry and deny insufficient Ki
+ok 26 - real charged actions spend Ki once, reject re-entry and deny insufficient Ki
+  ---
+  duration_ms: 1.399
+  type: 'test'
+  ...
+# Subtest: Faultslide damages a target once, in either arena direction, and can be dodged
+ok 27 - Faultslide damages a target once, in either arena direction, and can be dodged
+  ---
+  duration_ms: 1.3695
+  type: 'test'
+  ...
+# Subtest: Furnace Breath has capped non-stagger damage and exactly one second of ground fire
+ok 28 - Furnace Breath has capped non-stagger damage and exactly one second of ground fire
+  ---
+  duration_ms: 0.6895
+  type: 'test'
+  ...
+# Subtest: interruption cancels an unreleased cast; a burning channel stops and leaves a finite field
+ok 29 - interruption cancels an unreleased cast; a burning channel stops and leaves a finite field
+  ---
+  duration_ms: 0.3448
+  type: 'test'
+  ...
+# Subtest: Dawn Column locks the column at release and covers all rows
+ok 30 - Dawn Column locks the column at release and covers all rows
+  ---
+  duration_ms: 0.4215
+  type: 'test'
+  ...
+# Subtest: Astral Relay redirects exactly two basic origins and expires or breaks correctly
+ok 31 - Astral Relay redirects exactly two basic origins and expires or breaks correctly
+  ---
+  duration_ms: 0.8913
+  type: 'test'
+  ...
+# Subtest: broken tiles, paused clocks, defeated owners and scene cleanup cannot retain damaging fields
+ok 32 - broken tiles, paused clocks, defeated owners and scene cleanup cannot retain damaging fields
+  ---
+  duration_ms: 0.3022
+  type: 'test'
+  ...
+# Subtest: Brakka transformations add a delayed eruption and a warned second-row branch without repeat hits
+ok 33 - Brakka transformations add a delayed eruption and a warned second-row branch without repeat hits
+  ---
+  duration_ms: 0.3695
+  type: 'test'
+  ...
+# Subtest: Kael transformations extend reach and spread only the final tip, with the same one-second burn
+ok 34 - Kael transformations extend reach and spread only the final tip, with the same one-second burn
+  ---
+  duration_ms: 0.3172
+  type: 'test'
+  ...
+# Subtest: Aurelia transformations warn repeat and advancing columns on both arena sides
+ok 35 - Aurelia transformations warn repeat and advancing columns on both arena sides
+  ---
+  duration_ms: 0.4483
+  type: 'test'
+  ...
+# Subtest: Vaelis transformations gain finite relay uses and final-form split-lane shots preserve their damage budget
+ok 36 - Vaelis transformations gain finite relay uses and final-form split-lane shots preserve their damage budget
+  ---
+  duration_ms: 0.217
+  type: 'test'
+  ...
+# Subtest: civilian diagonal travel keeps the same ground speed as cardinal walking
+ok 37 - civilian diagonal travel keeps the same ground speed as cardinal walking
+  ---
+  duration_ms: 0.9989
+  type: 'test'
+  ...
+# Subtest: civilian walking cadence stops at obstacles and standing preserves the last facing
+ok 38 - civilian walking cadence stops at obstacles and standing preserves the last facing
+  ---
+  duration_ms: 0.1262
+  type: 'test'
+  ...
+# Subtest: civilian bounds prevent leaving the map and a long browser stall cannot teleport an actor
+ok 39 - civilian bounds prevent leaving the map and a long browser stall cannot teleport an actor
+  ---
+  duration_ms: 0.1389
+  type: 'test'
+  ...
+# Subtest: civilian clips stay in their facing row and include both planted feet and passing steps
+ok 40 - civilian clips stay in their facing row and include both planted feet and passing steps
+  ---
+  duration_ms: 0.7198
+  type: 'test'
+  ...
+# Subtest: Jin faces all eight screen-space directions
+ok 41 - Jin faces all eight screen-space directions
+  ---
+  duration_ms: 0.7801
+  type: 'test'
+  ...
+# Subtest: diagonal travel has the same speed and cadence as cardinal travel
+ok 42 - diagonal travel has the same speed and cadence as cardinal travel
+  ---
+  duration_ms: 0.3547
+  type: 'test'
+  ...
+# Subtest: stopping retains facing and returns to the standing frame; walls stop walking
+ok 43 - stopping retains facing and returns to the standing frame; walls stop walking
+  ---
+  duration_ms: 0.1154
+  type: 'test'
+  ...
+# Subtest: Jin has two transformations and keeps his unique charge in his armored final form
+ok 44 - Jin has two transformations and keeps his unique charge in his armored final form
+  ---
+  duration_ms: 0.7649
+  type: 'test'
+  ...
+# Subtest: perfect basic blast is returned and damages original shooter
+ok 45 - perfect basic blast is returned and damages original shooter
+  ---
+  duration_ms: 1.0223
+  type: 'test'
+  ...
+# Subtest: perfect charged blast is returned and damages original shooter
+ok 46 - perfect charged blast is returned and damages original shooter
+  ---
+  duration_ms: 0.1526
+  type: 'test'
+  ...
+# Subtest: late, held, released, interrupted and broken guards cannot parry
+ok 47 - late, held, released, interrupted and broken guards cannot parry
+  ---
+  duration_ms: 0.4078
+  type: 'test'
+  ...
+# Subtest: special projectiles are not reflectable
+ok 48 - special projectiles are not reflectable
+  ---
+  duration_ms: 0.2326
+  type: 'test'
+  ...
+# Subtest: miss cooldown blocks mashing; clean parries can chain after a fresh press
+ok 49 - miss cooldown blocks mashing; clean parries can chain after a fresh press
+  ---
+  duration_ms: 0.2122
+  type: 'test'
+  ...
+# Subtest: a held block that becomes actionable does not get a fresh parry window
+ok 50 - a held block that becomes actionable does not get a fresh parry window
+  ---
+  duration_ms: 0.0943
+  type: 'test'
+  ...
+# Subtest: ordinary AI guarding does not accidentally parry
+ok 51 - ordinary AI guarding does not accidentally parry
+  ---
+  duration_ms: 0.086
+  type: 'test'
+  ...
+# Subtest: swept collision catches fast blasts in both directions
+ok 52 - swept collision catches fast blasts in both directions
+  ---
+  duration_ms: 0.3248
+  type: 'test'
+  ...
+# Subtest: reflection rallies cap speed and damage, and a different row is safe
+ok 53 - reflection rallies cap speed and damage, and a different row is safe
+  ---
+  duration_ms: 0.3445
+  type: 'test'
+  ...
+# Subtest: hitstop freezes combat clock while continuing visual sync
+ok 54 - hitstop freezes combat clock while continuing visual sync
+  ---
+  duration_ms: 0.2345
+  type: 'test'
+  ...
+# Subtest: parrying a themed rocket keeps its weapon and reverses its direction
+ok 55 - parrying a themed rocket keeps its weapon and reverses its direction
+  ---
+  duration_ms: 0.1236
+  type: 'test'
+  ...
+# Subtest: removing themed projectiles also destroys their trail graphics
+ok 56 - removing themed projectiles also destroys their trail graphics
+  ---
+  duration_ms: 0.0729
+  type: 'test'
+  ...
+# Subtest: manual Ki charging restores transformed fighters, caps Ki, and prevents firing
+ok 57 - manual Ki charging restores transformed fighters, caps Ki, and prevents firing
+  ---
+  duration_ms: 0.2124
+  type: 'test'
+  ...
+# Subtest: interrupting a manual Ki charge clears its pose and stops transformed regeneration
+ok 58 - interrupting a manual Ki charge clears its pose and stops transformed regeneration
+  ---
+  duration_ms: 0.0659
+  type: 'test'
+  ...
+# Subtest: defeat voice belongs to the defeated fighter and plays only once
+ok 59 - defeat voice belongs to the defeated fighter and plays only once
+  ---
+  duration_ms: 0.6365
+  type: 'test'
+  ...
+# Subtest: charging audio is throttled, ready sounds once, and cancellation stops it
+ok 60 - charging audio is throttled, ready sounds once, and cancellation stops it
+  ---
+  duration_ms: 0.1976
+  type: 'test'
+  ...
+# Subtest: Sora keeps her artwork while Master Goro is a separate selectable trainer
+ok 61 - Sora keeps her artwork while Master Goro is a separate selectable trainer
+  ---
+  duration_ms: 0.1086
+  type: 'test'
+  ...
+# Subtest: all thirteen characters have distinct charged kit names in every form
+ok 62 - all thirteen characters have distinct charged kit names in every form
+  ---
+  duration_ms: 1.0096
+  type: 'test'
+  ...
+# Subtest: Jin fixed-tile strikes share one damage budget and do not follow a dodging target
+ok 63 - Jin fixed-tile strikes share one damage budget and do not follow a dodging target
+  ---
+  duration_ms: 2.4613
+  type: 'test'
+  ...
+# Subtest: Goro pushes once on a clean hit, never through the arena edge or a block
+ok 64 - Goro pushes once on a clean hit, never through the arena edge or a block
+  ---
+  duration_ms: 0.4462
+  type: 'test'
+  ...
+# Subtest: Goro intercepts a bounded number of projectiles at the gust rather than teleporting them to his hands
+ok 65 - Goro intercepts a bounded number of projectiles at the gust rather than teleporting them to his hands
+  ---
+  duration_ms: 0.5151
+  type: 'test'
+  ...
+# Subtest: Renzai advances only onto legal territory, confirms a three-hit chain and caps its damage
+ok 66 - Renzai advances only onto legal territory, confirms a three-hit chain and caps its damage
+  ---
+  duration_ms: 0.6361
+  type: 'test'
+  ...
+# Subtest: Renzai stops follow-ups on block or miss and cannot hit an unconfirmed finisher
+ok 67 - Renzai stops follow-ups on block or miss and cannot hit an unconfirmed finisher
+  ---
+  duration_ms: 0.6874
+  type: 'test'
+  ...
+# Subtest: Selune always preserves the safe eye, including both evolved ring patterns
+ok 68 - Selune always preserves the safe eye, including both evolved ring patterns
+  ---
+  duration_ms: 1.2577
+  type: 'test'
+  ...
+# Subtest: ZETA telegraphs finite staggered patterns and heat blocks additional siege charges
+ok 69 - ZETA telegraphs finite staggered patterns and heat blocks additional siege charges
+  ---
+  duration_ms: 0.8504
+  type: 'test'
+  ...
+# Subtest: ZETA overheat never disables movement/guard and cools on the battle clock
+ok 70 - ZETA overheat never disables movement/guard and cools on the battle clock
+  ---
+  duration_ms: 0.3436
+  type: 'test'
+  ...
+# Subtest: Draal pulls one legal step without damage, then gives a separate collapse escape window
+ok 71 - Draal pulls one legal step without damage, then gives a separate collapse escape window
+  ---
+  duration_ms: 0.4772
+  type: 'test'
+  ...
+# Subtest: final gravity coverage retains corner escape tiles and warns for six hundred ms after the pull
+ok 72 - final gravity coverage retains corner escape tiles and warns for six hundred ms after the pull
+  ---
+  duration_ms: 0.1786
+  type: 'test'
+  ...
+# Subtest: Vorr tether breaks on row change or caster interruption, and a successful pull remains legal
+ok 73 - Vorr tether breaks on row change or caster interruption, and a successful pull remains legal
+  ---
+  duration_ms: 0.3468
+  type: 'test'
+  ...
+# Subtest: blocked harpoons cannot attach; reflected harpoons use their actual current owner
+ok 74 - blocked harpoons cannot attach; reflected harpoons use their actual current owner
+  ---
+  duration_ms: 0.0857
+  type: 'test'
+  ...
+# Subtest: final tether creates a separately warned landing pulse after a successful pull
+ok 75 - final tether creates a separately warned landing pulse after a successful pull
+  ---
+  duration_ms: 0.1443
+  type: 'test'
+  ...
+# Subtest: Orun absorbs a normal shot, heavy shots break through at reduced strength, and beams remove cover
+ok 76 - Orun absorbs a normal shot, heavy shots break through at reduced strength, and beams remove cover
+  ---
+  duration_ms: 0.627
+  type: 'test'
+  ...
+# Subtest: evolved bulwarks have finite reflections and can be consumed for a legal vine escape
+ok 77 - evolved bulwarks have finite reflections and can be consumed for a legal vine escape
+  ---
+  duration_ms: 0.2916
+  type: 'test'
+  ...
+# Subtest: cover behind its owner cannot magically intercept a shot that reaches the owner first
+ok 78 - cover behind its owner cannot magically intercept a shot that reaches the owner first
+  ---
+  duration_ms: 0.2206
+  type: 'test'
+  ...
+# Subtest: Sora locks the return lane at the turn, catches for a finite refund and cancels steering on reflection
+ok 79 - Sora locks the return lane at the turn, catches for a finite refund and cancels steering on reflection
+  ---
+  duration_ms: 0.44
+  type: 'test'
+  ...
+# Subtest: Sora cannot hit the same opponent twice over both legs of a single throw
+ok 80 - Sora cannot hit the same opponent twice over both legs of a single throw
+  ---
+  duration_ms: 0.2259
+  type: 'test'
+  ...
+# Subtest: mirrored new kits keep their target panels inside the grid and share normal resource rules
+ok 81 - mirrored new kits keep their target panels inside the grid and share normal resource rules
+  ---
+  duration_ms: 0.9651
+  type: 'test'
+  ...
+1..81
+# tests 81
+# suites 0
+# pass 81
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 173.635

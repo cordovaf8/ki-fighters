@@ -1,0 +1,9 @@
+ERROR Failed to execute 'texImage2D' on 'WebGLRenderingContext': The image element contains cross-origin data, and may not be loaded.
+{
+  hook: true,
+  scenes: [
+    { key: 'Boot', active: false, progress: 1 },
+    { key: 'Menu', active: false, progress: 0 },
+    { key: 'Battle', active: false, progress: 0 }
+  ]
+}

@@ -1,0 +1,5 @@
+page.waitForFunction: Timeout 60000ms exceeded.
+    at C:\Users\GLaptop\Desktop\dbz game\charge-fidelity-runtime-check.cjs:19:258 {
+  log: [],
+  name: 'TimeoutError'
+}
