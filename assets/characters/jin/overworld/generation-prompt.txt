@@ -1,0 +1,19 @@
+Use case: identity-preserve.
+Asset type: production transparent pixel-art sprite atlas for Jin Arashi in a fixed-camera 2.5D isometric exploration RPG.
+Input image 1 is the exact CHARACTER IDENTITY AND COSTUME reference, not a pose to copy. Match this combat sprite closely: tousled dark brown spiky hair, young masculine face, warm peach skin, charcoal sleeveless wrap gi, visible blue undershirt neckline, cobalt blue waist sash with two long front ends, loose charcoal trousers, blue wristbands, blue boots with ivory white ankle bands and ivory toe caps. No gloves, no sword, no armor, no aura.
+Create ONE technical animation sheet, exactly SEVEN equally spaced columns and FIVE equally spaced rows. Prefer canvas 1792x1280; every cell is a 256x256 square. Total EXACTLY 35 full-body sprites, one centered sprite per cell. All sprites same scale, same head size, same foot baseline, full body visible with generous empty transparent margin. Character height about 190 pixels per cell. No overlapping cells, no drawn grid, no text, no labels, no floor/shadows. Genuine transparent background.
+Rows are five distinct viewing angles from the slightly elevated camera used for an isometric world:
+ROW 1: SOUTH, directly toward camera; both eyes visible, chest facing camera.
+ROW 2: SOUTHWEST, front-left three-quarter, walking toward lower left.
+ROW 3: WEST, full left side profile, walking to screen left.
+ROW 4: NORTHWEST, back-left three-quarter, walking toward upper left; mostly back visible.
+ROW 5: NORTH, directly away from camera; back of spiky hair, back of dark gi, blue sash tied around waist, backs of boots; NO face visible.
+Within EACH row COLUMN 1 is relaxed standing idle, arms down, NOT a fighting guard. COLUMNS 2-7 form a true SIX FRAME walk cycle in that row's direction:
+2 left foot forward/right arm forward contact,
+3 weight passes over left foot, right foot lifts,
+4 right foot swings forward passing beside left,
+5 right foot forward/left arm forward contact,
+6 weight passes over right foot, left foot lifts,
+7 left foot swings forward passing beside right.
+Real opposite arm and leg swing, clearly alternate legs and knee bends; consistent anatomy, no duplicates. Belt ends sway subtly. Keep character rooted to same cell feet position without horizontal drift.
+Style: crisp hand-crafted 2D anime RPG pixel art, compact approximately four-head-tall overworld proportions with slightly visible top of head, limited clean clustered shading, dark crisp outlines, no painterly rendering, no blurry edges. Preserve reference outfit and palette. This is animation art to be sliced, not a game screenshot or presentation. Do not add anything beyond the 35 aligned sprites.

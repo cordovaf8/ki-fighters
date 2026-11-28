@@ -1,0 +1,21 @@
+Use case: identity-preserve.
+Renzai: young athletic male martial artist with warm peach skin and large wild dark charcoal/plum spiky hair swept outward and back. Sleeveless crimson-red wrap gi and loose red pants, dark navy V-neck undershirt visible at collar, blue waist sash with two long cloth ends hanging in FRONT and short split red gi skirt panels, white bandage wraps covering both forearms and wrists with fingers bare, dark navy/black boots with white toe caps and white bands. No gloves, headband, swords, armor, tail or aura. Match supplied combat design; this is NOT Jin in a red recolor: preserve Renzai's larger wild spiky hair silhouette and distinctive white forearm wraps. Rear views show hair spikes and back of red gi; no long waist cloth on the back. Walk with a confident, energetic grounded stride, never in a fighting stance.
+Asset type: technical production transparent pixel-art overworld animation sheet for a fixed-camera 2.5D isometric exploration RPG.
+Reference image 1 is the CHARACTER IDENTITY AND COSTUME. Reference image 2 is Jin's existing OVERWORLD SHEET: match its scale, crisp pixel clustering, compact four-head-tall body proportions and exact row/column organization. Do not draw Jin or copy his costume.
+Create ONE animation sheet with exactly SEVEN equal square columns and FIVE equal square rows. Canvas aspect 7:5, preferably 1792x1280. Total exactly 35 full-body sprites, one centered sprite per cell. Same scale and foot baseline in every cell; generous transparent margins, head and feet entirely inside each cell. Genuine transparent background. No grid, text, labels, shadows, aura, weapons or scenery.
+Rows from top to bottom:
+1 SOUTH, front view facing camera, two eyes visible.
+2 SOUTHWEST, front-left three-quarter facing lower left.
+3 WEST, left side profile facing screen left.
+4 NORTHWEST, back-left three-quarter, mostly back visible.
+5 NORTH, directly away from camera, back of head, back of clothing, NO face.
+Columns in EVERY row:
+1 relaxed standing idle, arms comfortably down, NOT combat guard.
+2 left foot forward/right arm forward contact;
+3 weight over left foot, right heel lifting;
+4 right foot swinging forward, passing left;
+5 right foot forward/left arm forward contact;
+6 weight over right foot, left heel lifting;
+7 left foot swinging forward, passing right.
+Columns 2-7 form a complete six-pose walk loop. Alternate the legs clearly, show knee bends and opposite arm swings. Root character to same spot inside each cell, no travel across sheet.
+Style: clean hand-crafted anime RPG pixel art, crisp dark outlines and clustered limited shading, slightly elevated exploration camera. Match Jin sheet's finished pixel-art density. No smooth painted miniatures, no blurred edges. Keep outfit and anatomy perfectly consistent, including rear angles.
