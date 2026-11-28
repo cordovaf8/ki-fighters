@@ -32,18 +32,20 @@ export class CombatSystem {
 
   spawnProjectile(owner, o) {
     const s = this.scene;
-    const targetY = s.grid.center(owner.col, o.row).y + owner.handY - owner.pos.y;
+    const targetY = s.grid.center(o.origin?.col ?? owner.col, o.row).y + owner.handY - owner.pos.y;
+    const sourceX = o.origin ? s.grid.center(o.origin.col,o.origin.row).x : owner.handX;
+    const sourceY = o.origin ? targetY : owner.handY;
     // o.texture overrides the fighter's own blast look (the grapple hook uses it).
     const style = o.texture ? null : PROJECTILE_STYLES[owner.id];
     const scale = o.texture ? 1.2 : style ? (o.big ? 1.05 : o.mid ? .95 : .8) : (o.big ? 2.4 : o.mid ? 1.8 : 1.4);
-    const spr = s.add.image(owner.handX, owner.handY, o.texture || (style ? projectileTexture(owner.id, o.big) : `blast_${owner.id}`)).setScale(scale).setDepth(15 + o.row * 10);
+    const spr = s.add.image(sourceX, sourceY, o.texture || (style ? projectileTexture(owner.id, o.big) : `blast_${owner.id}`)).setScale(scale).setDepth(15 + o.row * 10);
     if (style || o.texture) spr.setFlipX(owner.facing < 0);
     else spr.setBlendMode(Phaser.BlendModes.ADD);
     const proj = {
       texture: o.texture || null,
       hook: !!o.hook, caster: owner, hooked: false,
       chain: o.hook ? s.add.graphics().setDepth(14 + o.row * 10) : null,
-      owner, row: o.row, x: owner.handX, y: owner.handY, targetY,
+      owner, row: o.row, x: sourceX, y: sourceY, targetY,
       vx: owner.facing * (o.speed || Data.config.fighter.blastSpeed) * (o.big ? 0.85 : 1),
       damage: o.damage, baseDamage: o.damage, heavy: !!o.heavy, big: !!o.big, spr, alive: true,
       parryable: !!o.parryable, reflects: 0,
@@ -58,6 +60,7 @@ export class CombatSystem {
   /** Side effects of a landed technique projectile: stun and Ki theft. */
   onTechniqueHit(owner, foe, p) {
     const s = this.scene;
+    s.chargedAttacks?.onProjectileHit(p,foe);
     if (p.stunMs && foe.alive) this.stun(foe, p.stunMs);
     if (p.stealKi && foe.alive) {
       const taken = Math.min(foe.ki, p.stealKi);
@@ -80,6 +83,7 @@ export class CombatSystem {
 
   /** Send a parried blast back down its row at the fighter who threw it. */
   reflect(p, parrier) {
+    this.scene.chargedAttacks?.projectileReflected(p);
     const pc = Data.config.parry;
     p.owner = parrier;
     p.reflects++;
@@ -98,6 +102,7 @@ export class CombatSystem {
 
   killProjectile(p, burst = true) {
     if (!p.alive) return;
+    this.scene.chargedAttacks?.projectileKilled(p);
     p.alive = false;
     p.spr.destroy();
     p.trail?.destroy();
@@ -115,11 +120,13 @@ export class CombatSystem {
     const { width } = Data.config.game;
     for (const p of this.projectiles) {
       if (!p.alive) continue;
+      if(p.special==='disc'&&p.disc){this.scene.chargedAttacks.advanceDisc(p,dt);if(p.alive)animateProjectile(p,this.scene.clock);continue;}
       const previousX = p.x;
       p.x += p.vx * step;
       p.y += Phaser.Math.Clamp(p.targetY - p.y, -600 * step, 600 * step);
       p.spr.setPosition(p.x, p.y);
       animateProjectile(p, this.scene.clock);
+      if(this.scene.chargedAttacks?.projectileObjects(p,previousX))continue;
       if (p.chain) this.drawChain(p);
       const foe = p.owner.foe;
       // Sweep the travelled segment so fast blasts cannot skip a fighter.
@@ -144,6 +151,7 @@ export class CombatSystem {
           continue;
         }
         // Basic blasts are parryable; technique projectiles are not.
+        p.lastBlocked=foe.blocking;
         const dealt = foe.receive({ amount: p.damage, heavy: p.heavy, unblockable: p.unblockable, kind: p.parryable ? (p.big ? 'charged' : 'blast') : 'technique' });
         if (dealt > 0) this.onTechniqueHit(p.owner, foe, p);
         this.killProjectile(p);
@@ -257,6 +265,7 @@ export class CombatSystem {
           }
         }
       } else {
+        this.scene.chargedAttacks?.beamObjects(b.owner,b.rows);
         const foe = b.owner.foe;
         if (!b.hit && foe.alive && b.rows.includes(foe.row)) {
           const dealt = foe.receive({ amount: b.damage, heavy: true, kind: 'technique' });
@@ -688,6 +697,7 @@ export class CombatSystem {
 
   threatAt(side, col, row) {
     const s = this.scene;
+    if (s.chargedAttacks?.threatAt(side,col,row)) return true;
     for (const h of this.hazards) {
       if (h.owner.side !== side && h.tiles.some((t) => t.col === col && t.row === row)) return true;
     }
@@ -702,6 +712,7 @@ export class CombatSystem {
 
   /** Clears every live attack; used when the fight ends. */
   stopAll() {
+    this.scene.chargedAttacks?.stopAll();
     this.beams.forEach((b) => this.endBeam(b, true));
     this.beams = [];
     this.projectiles.forEach((p) => this.killProjectile(p, false));
@@ -710,6 +721,7 @@ export class CombatSystem {
   }
 
   update(dt) {
+    this.scene.chargedAttacks?.update();
     const now = this.scene.clock;
     this.hazards = this.hazards.filter((h) => now < h.until);
     this.updateProjectiles(dt);

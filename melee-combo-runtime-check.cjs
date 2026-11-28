@@ -5,13 +5,13 @@ await esbuild.build({plugins:[spriteAssets],stdin:{contents:"import './src/main.
 const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 try{
 const p=await b.newPage({viewport:{width:1600,height:2200}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
-await p.route('**/game.js',r=>r.fulfill({path:'base-animation-runtime.js',contentType:'application/javascript'}));await p.goto('file:///C:/Users/GLaptop/Desktop/dbz%20game/index.html');await p.waitForFunction(()=>window.__check?.S.game?.scene?.isActive('Menu'));
+await p.route('**/game.js*',r=>r.fulfill({path:'base-animation-runtime.js',contentType:'application/javascript'}));await p.goto('file:///C:/Users/GLaptop/Desktop/dbz%20game/index.html');await p.waitForFunction(()=>window.__check?.S.game?.scene?.isActive('Menu'));
 await p.locator('[data-act=menu]').click();await p.locator('[data-act=training]').click();await p.getByRole('button',{name:/Skip/}).click();await p.waitForTimeout(200);
 
 
 const report=await p.evaluate(()=>{
 const {S,Data,Fighter}=window.__check,s=S.game.scene.getScene('Battle');s.ai.update=()=>{};const results=[];
-const canvas=document.createElement('canvas');canvas.id='combo-preview';canvas.width=1440;canvas.height=12*180+40;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#111728';c.fillRect(0,0,canvas.width,canvas.height);c.fillStyle='white';c.font='14px sans-serif';for(let i=0;i<3;i++){c.fillText('Front punch',i*480+15,23);c.fillText('Back-hand cross',i*480+165,23);c.fillText('Front uppercut',i*480+325,23);}let row=0;
+const canvas=document.createElement('canvas');canvas.id='combo-preview';canvas.width=1440;canvas.height=13*180+40;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#111728';c.fillRect(0,0,canvas.width,canvas.height);c.fillStyle='white';c.font='14px sans-serif';for(let i=0;i<3;i++){c.fillText('Front punch',i*480+15,23);c.fillText('Back-hand cross',i*480+165,23);c.fillText('Front uppercut',i*480+325,23);}let row=0;
 const sample=document.createElement('canvas');sample.width=320;sample.height=320;const cc=sample.getContext('2d',{willReadFrequently:true});
 for(const[id,def]of Object.entries(Data.fighters)){
 const f=new Fighter(s,{id,def,side:'player',stats:def.stats,maxForm:def.forms.length-1,col:1,row:1});f.foe=s.enemy;
@@ -30,5 +30,5 @@ for(const key of ['sprite','shadow','aura','orb'])f[key].destroy();f.stormAura?.
 }
 s.state='inspect';document.getElementById('stage').style.display='none';document.body.style.display='block';document.body.style.overflow='auto';document.body.append(canvas);return results;
 });
-assert.equal(report.length,36);for(const r of report){assert.equal(r.distinct,3,r.id+' '+r.form);assert.ok(r.solid&&r.finished);assert.equal(r.first,'punch');assert.equal(r.second,'punchBack');assert.equal(r.third,'uppercut');}assert.deepEqual(errors,[]);await p.locator('#combo-preview').screenshot({path:'all-melee-combos-preview.png'});console.log(JSON.stringify({characters:12,forms:36,distinctStrikes:108,comboOrder:'front punch, rear cross, front uppercut',renderingAndRecovery:'passed',errors}));
+assert.equal(report.length,39);for(const r of report){assert.equal(r.distinct,3,r.id+' '+r.form);assert.ok(r.solid&&r.finished);assert.equal(r.first,'punch');assert.equal(r.second,'punchBack');assert.equal(r.third,'uppercut');}assert.deepEqual(errors,[]);await p.locator('#combo-preview').screenshot({path:'all-melee-combos-preview.png'});console.log(JSON.stringify({characters:13,forms:39,distinctStrikes:117,comboOrder:'front punch, rear cross, front uppercut',renderingAndRecovery:'passed',errors}));
 }finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1)});

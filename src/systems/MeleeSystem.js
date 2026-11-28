@@ -151,6 +151,7 @@ export class MeleeSystem {
 
   resolveHit(f, def, n) {
     const s = this.scene;
+    s.chargedAttacks?.strikeObjects(f,this.reachTiles(f));
     const foe = f.foe;
     const t = this.targetTile(f);
     const spot = s.grid.inBounds(t.col, t.row) ? s.grid.center(t.col, t.row) : { x: f.pos.x + f.facing * 90, y: f.pos.y };

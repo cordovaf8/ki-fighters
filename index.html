@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ki Legends</title>
-  <link rel="stylesheet" href="css/style.css?v=8bde323f7098">
+  <link rel="stylesheet" href="css/style.css?v=713544982bea">
   <style>
     /* Loading screen: shown while game.js (about 40 MB with all the fighter art) downloads. */
     #boot { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.1em;
@@ -103,10 +103,10 @@
       document.body.appendChild(s);
     }
 
-    if (location.protocol === 'file:' || !window.XMLHttpRequest || !window.URL || !URL.createObjectURL) return run('game.js?v=8bde323f7098');
+    if (location.protocol === 'file:' || !window.XMLHttpRequest || !window.URL || !URL.createObjectURL) return run('game.js?v=713544982bea');
 
     var x = new XMLHttpRequest();
-    x.open('GET', 'game.js?v=8bde323f7098');
+    x.open('GET', 'game.js?v=713544982bea');
     x.responseType = 'blob';
     x.onprogress = function (e) {
       var mb = (e.loaded / 1048576).toFixed(1);
@@ -119,13 +119,13 @@
       }
     };
     x.onload = function () {
-      if (x.status !== 200) return run('game.js?v=8bde323f7098'); // let the browser try it the plain way
+      if (x.status !== 200) return run('game.js?v=713544982bea'); // let the browser try it the plain way
       boot.classList.remove('unknown');
       fill.style.width = '100%';
       msg.textContent = 'Starting...';
       run(URL.createObjectURL(x.response));
     };
-    x.onerror = function () { run('game.js?v=8bde323f7098'); };
+    x.onerror = function () { run('game.js?v=713544982bea'); };
     x.send();
   })();
   </script>

@@ -2,7 +2,7 @@ import fs from 'node:fs';import sharp from 'sharp';
 const p='src/data/fighters.json',d=JSON.parse(fs.readFileSync(p));const imports=[],entries=[];
 for(const[id,f]of Object.entries(d)){
  f.meleePoses=['punch','punchBack','uppercut'];
- if(id==='jin')continue;
+ if(id==='jin'||id==='goro')continue;
  const dir=`assets/characters/${id}`,sheet=`${dir}/melee-combo-poses.png`,m=await sharp(sheet).metadata();
  for(let form=0;form<3;form++)for(let col=0;col<2;col++){
   const pose=col===0?'punchBack':'uppercut',left=Math.round(col*m.width/2),top=Math.round(form*m.height/3),width=Math.round((col+1)*m.width/2)-left,height=Math.round((form+1)*m.height/3)-top;

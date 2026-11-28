@@ -1,0 +1,60 @@
+import fs from 'node:fs';
+import sharp from 'sharp';
+const root='assets/prototypes/charged-attacks';
+const characters={brakka:'brakka',redhair:'kael',gold:'aurelia',mage:'vaelis'};
+const images={},metrics={},manifest={frameWidth:256,frameHeight:256,feet:{x:128,y:240},forms:[]};
+async function read(file){
+ const {data,info}=await sharp(file).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+ const bands=[];let start=-1,last=-1;
+ for(let y=0;y<info.height;y++){
+  let n=0;for(let x=0;x<info.width;x++)if(data[(y*info.width+x)*4+3]>=128)n++;
+  if(n>15){if(start<0)start=y;last=y;}
+  if(start>=0&&(y-last>6||y===info.height-1)){if(last-start>40)bands.push({top:Math.max(0,start-8),bottom:Math.min(info.height,last+9)});start=-1;}
+ }
+ return {data,info,bands};
+}
+function part(source,row,col){
+ const {data,info,bands}=source,band=bands[row];if(!band)throw Error(`Missing source row ${row}`);
+ const sx=Math.round(col*info.width/4),sy=band.top,cw=Math.round((col+1)*info.width/4)-sx,ch=band.bottom-sy;
+ const visited=new Uint8Array(cw*ch),opaque=(x,y)=>data[((sy+y)*info.width+sx+x)*4+3]>=128;let largest=[];
+ for(let y=0;y<ch;y++)for(let x=0;x<cw;x++){
+  const index=y*cw+x;if(visited[index]||!opaque(x,y))continue;const q=[index];visited[index]=1;
+  for(let at=0;at<q.length;at++){const cx=q[at]%cw,cy=Math.floor(q[at]/cw);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
+   const nx=cx+dx,ny=cy+dy,n=ny*cw+nx;if(nx<0||ny<0||nx>=cw||ny>=ch||visited[n]||!opaque(nx,ny))continue;visited[n]=1;q.push(n);
+  }}if(q.length>largest.length)largest=q;
+ }
+ if(largest.length<1000)throw Error('Empty animation cell');
+ const pixels=Buffer.alloc(cw*ch*4);let l=cw,t=ch,r=0,b=0;
+ for(const n of largest){const x=n%cw,y=Math.floor(n/cw),s=((sy+y)*info.width+sx+x)*4;data.copy(pixels,n*4,s,s+4);pixels[n*4+3]=255;l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);b=Math.max(b,y);}
+ return{pixels,cw,ch,l,r,t,b};
+}
+async function silhouette(png){const {data,info}=await sharp(png).ensureAlpha().raw().toBuffer({resolveWithObject:true});let top=info.height,bottom=0;for(let y=0;y<info.height;y++)for(let x=0;x<info.width;x++)if(data[(y*info.width+x)*4+3]>=128){top=Math.min(top,y);bottom=Math.max(bottom,y);}return{idleHeight:bottom-top+1,feetY:bottom+1};}
+for(const [id,folder]of Object.entries(characters)){
+ metrics[id]=await silhouette(`${root}/${folder}/frames/00.png`);
+ const source=await read(`${root}/${folder}/forms/${fs.existsSync(`${root}/${folder}/forms/source-sheet-v2.png`)?'source-sheet-v2.png':'source-sheet.png'}`);
+ const override=`${root}/${folder}/forms/source-form-2.png`;
+ if(source.bands.length!==8&&!(id==='redhair'&&source.bands.length===7&&fs.existsSync(override)))throw Error(`${id}: expected 8 rows, got ${source.bands.length}`);
+ for(const form of [1,2]){
+  const own=form===2&&fs.existsSync(override)?await read(override):source;
+  const offset=own===source?(form-1)*4:0;
+  if(own!==source&&own.bands.length!==4)throw Error(`${id}: form override must have 4 rows`);
+  const parts=Array.from({length:16},(_,i)=>part(own,offset+Math.floor(i/4),i%4));
+  const scale=Math.min(210/Math.max(...parts.map(p=>p.b-p.t+1)),112/Math.max(...parts.map(p=>Math.max(Math.abs(p.l-p.cw/2),Math.abs(p.r-p.cw/2)))));
+  const dir=`${root}/${folder}/forms/form-${form}`;fs.mkdirSync(`${dir}/frames`,{recursive:true});const layers=[];
+  for(const [i,p]of parts.entries()){
+   const w=Math.round((p.r-p.l+1)*scale),h=Math.round((p.b-p.t+1)*scale);
+   const png=await sharp(p.pixels,{raw:{width:p.cw,height:p.ch,channels:4}}).extract({left:p.l,top:p.t,width:p.r-p.l+1,height:p.b-p.t+1}).resize(w,h,{kernel:'nearest'}).png().toBuffer();
+   const m=await silhouette(png),frame=await sharp({create:{width:256,height:256,channels:4,background:'#00000000'}}).composite([{input:png,left:128+Math.round((p.l-p.cw/2)*scale),top:240-m.feetY}]).png().toBuffer();
+   fs.writeFileSync(`${dir}/frames/${String(i).padStart(2,'0')}.png`,frame);layers.push({input:frame,left:i%4*256,top:Math.floor(i/4)*256});
+   if(i===0)metrics[`${id}-${form}`]=await silhouette(frame);
+  }
+  const atlas=await sharp({create:{width:1024,height:1024,channels:4,background:'#00000000'}}).composite(layers).png().toBuffer();fs.writeFileSync(`${dir}/atlas.png`,atlas);
+  await sharp({create:{width:1024,height:1024,channels:4,background:'#192636'}}).composite(layers).png().toFile(`${dir}/contact-sheet.png`);
+  images[`${id}-${form}`]='data:image/webp;base64,'+(await sharp(atlas).webp({lossless:true,effort:4}).toBuffer()).toString('base64');
+  manifest.forms.push({id,form,frames:16,charge:[0,1,2,3,4,5,6,7,8,9,10,11],transformation:[12,13,14,15],atlas:`${folder}/forms/form-${form}/atlas.png`,...metrics[`${id}-${form}`]});
+  console.log(`${id} form ${form}: 12 charge poses + 4 transformation poses`);
+ }
+}
+fs.writeFileSync(`${root}/form-manifest.json`,JSON.stringify(manifest,null,2)+'\n');
+fs.writeFileSync('src/assets/charge-form-images.js','// Generated by build-charge-form-assets.mjs.\nexport const chargeFormImages='+JSON.stringify(images)+';\n');
+fs.writeFileSync('src/assets/charge-body-metrics.js','// Measured idle silhouettes. One uniform scale per character/form.\nexport const chargeBodyMetrics='+JSON.stringify(metrics)+';\n');

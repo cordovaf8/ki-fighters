@@ -20,9 +20,15 @@ export const spriteAssets = {
       const stamp = statSync(path).mtimeMs;
       const hit = cache.get(path);
       if (hit && hit.stamp === stamp) return { contents: hit.contents, loader: 'text' };
-      const contents = 'data:image/webp;base64,' + (await sharp(path)
-        .resize({ width: 512, height: 512, fit: 'inside', withoutEnlargement: true, kernel: 'nearest' })
-        .webp(WEBP)
+      // A spritesheet's exact cell dimensions are part of its animation format.
+      // Preserve the new overworld atlas instead of resizing it like a portrait.
+      const isOverworldAtlas = /[\\/]overworld[\\/][a-z]+-overworld-atlas\.png$/.test(path);
+      const isBossAtlas = /[\\/]bosses[\\/][^\\/]+[\\/](?:hd[\\/])?atlas\.png$/.test(path);
+      const preserveAtlas = isOverworldAtlas || isBossAtlas;
+      let image = sharp(path);
+      if (!preserveAtlas) image = image.resize({ width: 512, height: 512, fit: 'inside', withoutEnlargement: true, kernel: 'nearest' });
+      const contents = 'data:image/webp;base64,' + (await image
+        .webp(preserveAtlas ? {lossless:true,effort:4} : WEBP)
         .toBuffer()).toString('base64');
       cache.set(path, { stamp, contents });
       return { contents, loader: 'text' };

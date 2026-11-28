@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import sharp from 'sharp';
+import {spriteAssets} from './build-sprite-assets.mjs';
+import {fileURLToPath} from 'node:url';
+let load;
+spriteAssets.setup({onLoad(_options,callback){load=callback;}});
+const {contents}=await load({path:fileURLToPath(new URL('./assets/bosses/stormbell/hd/atlas.png',import.meta.url))});
+const metadata=await sharp(Buffer.from(contents.split(',')[1],'base64')).metadata();
+assert.equal(metadata.width,6144);assert.equal(metadata.height,3840);
+console.log('Boss PNG import retains all 6144 × 3840 pixels.');

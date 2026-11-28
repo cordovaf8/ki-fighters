@@ -7,6 +7,8 @@ import { KiSystem } from './KiSystem.js';
 import { StormAura } from './StormAura.js';
 import { PROJECTILE_STYLES } from './ProjectileStyles.js';
 import { finalChargeIsBeam } from './ThemedBeams.js';
+import {CHARGED_KITS} from './ChargedAttackForms.js';
+import {ChargeReadyAura,chargeReadyStyle} from './ChargeReadyAura.js';
 
 const HAND_Y = 68; // height of a fighter's hands above their feet, in screen pixels
 
@@ -70,6 +72,7 @@ export class Fighter {
     this.stormAura = this.id === 'jin' ? new StormAura(scene) : null;
     this.orb = scene.add.circle(c.x, c.y, 6, this.kiColor, 0.95).setVisible(false);
     this.orb.setBlendMode(Phaser.BlendModes.ADD);
+    this.chargeReadyAura = new ChargeReadyAura(scene);
   }
 
   get form() { return this.def.forms[this.formIndex]; }
@@ -91,7 +94,7 @@ export class Fighter {
 
   canAct() {
     const s = this.scene;
-    return this.alive && !this.locked && !this.kiCharging && s.clock >= this.lockUntil && s.clock >= this.hurtUntil;
+    return this.alive && !this.locked && !this.kiCharging && !this.chargedCast && s.clock >= this.lockUntil && s.clock >= this.hurtUntil;
   }
 
   lockFor(ms) {
@@ -131,7 +134,8 @@ export class Fighter {
     const c = this.col + dc;
     const r = this.row + dr;
     if (!s.grid.canEnter(this, c, r)) return false;
-    this.moveReadyAt = s.clock + Data.config.fighter.moveCooldownMs / this.speedMul;
+    const stride=s.clock<(this.discStrideUntil||0)?(this.discStrideMul||1):1;
+    this.moveReadyAt = s.clock + Data.config.fighter.moveCooldownMs * stride / this.speedMul;
     this.placeAt(c, r, 55);
     S.audio.play('move');
     return true;
@@ -158,6 +162,7 @@ export class Fighter {
     const fast = this.hasPerk('fastTeleport');
     const cost = fast ? cfg.teleportKiCost / 2 : cfg.teleportKiCost;
     if (!free && (!this.canAct() || this.blocking || s.clock < this.teleportReadyAt || this.ki < cost)) return false;
+    if(this.id==='green'&&s.chargedAttacks?.bulwarkStep(this,{free,cost}))return true;
 
     let dest = null;
     if (dir) {
@@ -196,8 +201,11 @@ export class Fighter {
     const cfg = Data.config.fighter;
     if (!this.alive || this.blocking) return false;
     if (!force && !this.canAct()) return false;
+    if (charged && s.chargedAttacks && CHARGED_KITS[this.id]) return s.chargedAttacks.cast(this);
+    if(!charged&&s.chargedAttacks&&!s.chargedAttacks.canBasicFire(this))return false;
     if (!charged && s.clock < this.blastReadyAt) return false;
     this.blastReadyAt = s.clock + cfg.blastCooldownMs / this.speedMul;
+    if(!charged)s.chargedAttacks?.onBasicFire(this);
 
     if (charged && (finalChargeIsBeam(this) || (this.hasPerk('chargedBeam') && !PROJECTILE_STYLES[this.id]))) {
       s.combat.fireBeam(this, { rows: 'self', chargeMs: 160, durationMs: 520,
@@ -206,7 +214,10 @@ export class Fighter {
     }
     const boost = this.hasPerk('blastBoost');
     const damage = (charged ? (this.hasPerk('chargedBeam') ? 70 : cfg.chargedDamage) : cfg.blastDamage * (boost ? 1.5 : 1)) * this.atkMul;
-    s.combat.spawnProjectile(this, { row: this.row, damage, heavy: charged, big: charged, mid: boost && !charged, parryable: true });
+    const origin = !charged ? s.chargedAttacks?.projectileOrigin(this) : null;
+    if(origin)this.relayAnimationStart=s.clock;
+    s.combat.spawnProjectile(this, { row: origin?.row ?? this.row, origin, damage:damage*(origin?.damageMul??1), heavy: charged, big: charged, mid: boost && !charged, parryable: true });
+    if(origin?.echo)s.combat.spawnProjectile(this,{row:origin.echo.row,origin:origin.echo,damage:damage*origin.echo.damageMul,mid:true,parryable:true});
     this.setPose('shoot', charged ? 240 : 180);
     S.audio.play(charged ? 'bigblast' : 'blast', this);
     return true;
@@ -263,6 +274,7 @@ export class Fighter {
   interrupt() {
     this.stopKiCharge();
     this.chargeStart = null;
+    this.chargeReadyAura?.hide();
     this.stopBlock();
     if (this.action) {
       const a = this.action;
@@ -299,6 +311,7 @@ export class Fighter {
     }
     dmg = Math.max(1, Math.round(dmg));
     this.hp = Math.max(0, this.hp - dmg);
+    s.chargedAttacks?.onHit(this, blocked);
     // Landing a hit builds the attacker's power gauge.
     s.transform?.gain(this.foe, hit.kind || 'blast', dmg, blocked);
 
@@ -346,12 +359,15 @@ export class Fighter {
     if (!this.alive) return;
     S.audio.play('defeat', this);
     this.alive = false;
+    this.transformVisual = null;
+    this.scene.chargedAttacks?.clearOwner(this);
     this.interrupt();
     this.locked = true;
     this.pose = 'hurt';
     this.poseUntil = Infinity;
     this.aura.setVisible(false);
     this.orb.setVisible(false);
+    this.chargeReadyAura?.hide();
   }
 
   setForm(index) {
@@ -375,7 +391,7 @@ export class Fighter {
         S.audio.play('charge', this);
         this.nextChargeSoundAt = now + 180;
       }
-      if (chargingShot && now - this.chargeStart >= Data.config.fighter.chargeMs && !this.chargeSoundReady) {
+      if (chargingShot && now - this.chargeStart >= (this.chargeNeed ?? Data.config.fighter.chargeMs) && !this.chargeSoundReady) {
         S.audio.play('charged', this);
         this.chargeSoundReady = true;
       }
@@ -452,5 +468,10 @@ export class Fighter {
       const chargeColor = PROJECTILE_STYLES[this.id]?.color;
       this.orb.setFillStyle(full ? 0xffffff : chargeColor ? hexInt(chargeColor) : this.kiColor, 0.95);
     }
+    s.chargedAttacks?.renderFighter(this);
+    const castingBody=s.chargedAttacks?.visuals?.sprites.get(this);
+    this.chargeReadyAura.update(this,castingBody?.visible?castingBody:this.sprite,now);
+    // Custom casting artwork previously hid the hand orb for every kit.
+    this.orb.setVisible(charging&&chargeReadyStyle(this)==='orb');
   }
 }

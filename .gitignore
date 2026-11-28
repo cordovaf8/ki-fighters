@@ -14,3 +14,10 @@ desktop.ini
 
 # Leftover build output from before the desktop split
 dist/
+
+# Scratch work and bulky inputs kept out of GitHub (files over 100 MB are refused)
+tmp/
+output/**/*.zip
+# Raw image-generation sheets: the packed atlases and frames made from them are kept
+assets/**/source-sheet.png
+assets/**/hd/source-*.png

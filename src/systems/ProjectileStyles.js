@@ -2,7 +2,8 @@
 // Bodies use normal blending so metal, rocks and bombs retain their color.
 export const PROJECTILE_STYLES = {
   jin: { shape: 'storm', color: '#6feaff', basic: 'Storm Bolt', charged: 'Tempest Spear' },
-  sparring: { shape: 'palm', color: '#ffe28a', basic: 'Focus Disc', charged: 'Grandmaster Seal' },
+  sparring: { shape: 'palm', color: '#ff758b', basic: 'Courier Disc', charged: 'Dawn Seal' },
+  goro: { shape: 'palm', color: '#ffe28a', basic: 'Focus Disc', charged: 'Grandmaster Seal' },
   brakka: { shape: 'rock', color: '#ff9640', basic: 'Stone Shot', charged: 'Magma Boulder' },
   selune: { shape: 'moon', color: '#cdb2ff', basic: 'Moon Crescent', charged: 'Eclipse Orb' },
   vorr: { shape: 'alien', color: '#aeff57', basic: 'Plasma Dart', charged: 'Alien Torpedo' },

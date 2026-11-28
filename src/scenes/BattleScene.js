@@ -15,6 +15,7 @@ import { FocusGaugeSystem } from '../systems/FocusGaugeSystem.js';
 import { TransformationSystem } from '../systems/TransformationSystem.js';
 import { EnemyAI } from '../systems/EnemyAI.js';
 import { MeleeSystem } from '../systems/MeleeSystem.js';
+import {ChargedAttackSystem} from '../systems/ChargedAttackSystem.js';
 import { EffectsSystem } from '../systems/EffectsSystem.js';
 
 // All input arrives as named actions from the InputSystem, so the controller
@@ -62,6 +63,8 @@ export class BattleScene extends Phaser.Scene {
     this.player.foe = this.enemy;
     this.enemy.foe = this.player;
     this.grid.fighters = [this.player, this.enemy];
+    this.chargedAttacks = new ChargedAttackSystem(this);
+    this.events.once('shutdown',()=>this.chargedAttacks.destroy());
 
     this.techniques = new TechniqueSystem(this);
     this.transform = new TransformationSystem(this);
@@ -281,6 +284,7 @@ export class BattleScene extends Phaser.Scene {
     this.combat.drawBeams(time);
     this.player.render(time);
     this.enemy.render(time);
+    this.chargedAttacks?.draw();
     S.ui.hud.update(this.player, this.enemy, this.gauge);
   }
 

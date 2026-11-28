@@ -1,0 +1,31 @@
+export const CHARGED_KITS={
+ jin:{name:'Thunderfall',cost:12,warning:350,recovery:1050,cooldown:1900,releaseSound:'bigblast',impactSound:'teleport'},
+ goro:{name:'Turning Palm',cost:12,warning:350,recovery:850,cooldown:1800,releaseSound:'parry'},
+ redgi:{name:'Scarlet Pursuit',cost:14,warning:350,recovery:1100,cooldown:2000,releaseSound:'uppercut'},
+ sparring:{name:'Crosswind Return',cost:12,warning:180,recovery:360,cooldown:2100,discSpeed:1000,stride:1,refund:3,releaseSound:'swing'},
+ selune:{name:'Hollow Moon',cost:14,warning:650,recovery:1050,cooldown:2100,releaseSound:'charged',impactSound:'parry'},
+ vorr:{name:'Predator Tether',readyCue:'orb',cost:14,warning:220,recovery:1000,cooldown:2200,releaseSound:'bigblast'},
+ zeta:{name:'Siege Pattern',readyCue:'orb',cost:14,warning:500,recovery:1450,cooldown:2400,heat:40,releaseSound:'bigblast',impactSound:'explode'},
+ draal:{name:'Event Horizon',cost:16,warning:600,recovery:1250,cooldown:2500,collapseDelay:350,releaseSound:'beamcharge',impactSound:'explode'},
+ green:{name:'Briar Bulwark',cost:10,warning:180,recovery:430,cooldown:2000,lifetime:2000,blocks:1,reflects:0,releaseSound:'crack'},
+ brakka:{name:'Faultslide',cost:12,warning:350,recovery:900,cooldown:1700},
+ redhair:{name:'Furnace Breath',cost:14,warning:350,recovery:1100,cooldown:2200},
+ gold:{name:'Dawn Column',cost:14,warning:550,recovery:1000,cooldown:1800},
+ mage:{name:'Astral Relay',cost:10,warning:0,recovery:200,cooldown:2000,shots:2,lifetime:2000},
+};
+const FORMS={
+ jin:[{}, {name:'Storm Echo',cost:16,recovery:1250,cooldown:2300}, {name:'Tempest Judgment',cost:22,recovery:1600,cooldown:2800}],
+ goro:[{}, {name:'Crimson Redirection',cost:16,recovery:850,cooldown:1900}, {name:'Golden Reversal',cost:22,recovery:1200,cooldown:2500}],
+ redgi:[{}, {name:'Crimson Pursuit',cost:18,recovery:1050,cooldown:2100}, {name:'Scarlet Dragon Rush',cost:24,recovery:1200,cooldown:2400}],
+ sparring:[{}, {name:'Crimson Crosswind',cost:16,recovery:340,cooldown:2200,discSpeed:1150,stride:.8,refund:4}, {name:'Dawn Cyclone',cost:22,recovery:320,cooldown:2400,discSpeed:1250,stride:.65,refund:6}],
+ selune:[{}, {name:'Lunar Reprise',cost:18,recovery:1500,cooldown:2500}, {name:'Eclipse Crown',cost:24,recovery:1650,cooldown:2800}],
+ vorr:[{}, {name:'Apex Harpoon',cost:18,recovery:1050,cooldown:2300}, {name:'Devourer Tether',cost:24,recovery:1150,cooldown:2600}],
+ zeta:[{}, {name:'Overclock Barrage',cost:18,recovery:1800,cooldown:2700,heat:48}, {name:'Omega Siege',cost:24,recovery:2000,cooldown:3000,heat:60}],
+ draal:[{}, {name:'Unbound Singularity',cost:21,warning:650,recovery:1500,cooldown:2800,collapseDelay:450}, {name:'Calamity Horizon',cost:28,warning:750,recovery:1850,cooldown:3200,collapseDelay:600}],
+ green:[{}, {name:'Emerald Bastion',cost:14,recovery:450,cooldown:2400,lifetime:2500,blocks:2,reflects:1}, {name:'Guardian Grove',cost:20,recovery:480,cooldown:2800,lifetime:3000,blocks:3,reflects:2}],
+ brakka:[{}, {name:'Magma Faultslide',cost:16,recovery:1100,cooldown:2100}, {name:'Titan Faultline',cost:22,warning:400,recovery:1250,cooldown:2500}],
+ redhair:[{}, {name:'Blazing Furnace',cost:18,cooldown:2400,reach:3}, {name:'Sovereign Inferno',cost:24,warning:450,recovery:1300,cooldown:2600,reach:3}],
+ gold:[{}, {name:'Radiant Judgment',cost:18,warning:600,recovery:1500,cooldown:2400}, {name:'Solar Procession',cost:24,warning:650,recovery:1600,cooldown:2600}],
+ mage:[{}, {name:'Resonant Relay',cost:14,recovery:250,cooldown:2500,shots:3,lifetime:2500}, {name:'Archmage Convergence',cost:20,recovery:300,cooldown:3000,shots:4,lifetime:3000}],
+};
+export function chargedKit(f){const base=CHARGED_KITS[f.id];return base?{...base,...FORMS[f.id][Math.min(2,f.formIndex||0)],tier:Math.min(2,f.formIndex||0)}:null;}

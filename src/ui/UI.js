@@ -1,3 +1,4 @@
+import { goroImages } from '../assets/goro-images.js';
 // HTML interface: title, menus, the run hub, rewards, technique selection,
 // pause, results and the end-of-run summary. Phaser renders the fight; the DOM renders the rest.
 //
@@ -20,7 +21,7 @@ const FOCUSABLE = '[data-act], input[data-set]';
 // Rows of the controls table: [what it does, controller buttons, keyboard keys]
 const CONTROLS = [
   ['Move between your tiles', `${pad('dpad')} or ${pad('stick')}`, `${key('W A S D')} / ${key('Arrows')}`],
-  ['Ki blast &mdash; hold and release to fire a charged blast', pad('x'), `${key('J')} / ${key('Z')}`],
+  ['Ki blast &mdash; hold and release for your character\'s charged attack', pad('x'), `${key('J')} / ${key('Z')}`],
   ['Punch combo: press up to 3 times. Hits the tile right in front of you', pad('y'), `${key('H')} / ${key('V')}`],
   ['Use your next selected technique', pad('a'), `${key('K')} / ${key('X')}`],
   ['Vanish (teleport, costs Ki). Hold a direction to aim it', pad('b'), key('Space')],
@@ -424,10 +425,10 @@ export class UI {
     this.render(`
       <div class="screen full character-screen">
         <header><h2>Choose Your Fighter</h2><button class="btn sm ghost" data-act="character-back" data-back>${P('back')} Back</button></header>
-        <p class="note">Choose from all 12 fighters for your runs and training.</p>
+        <p class="note">Choose from all ${Object.values(Data.fighters).filter(f => f.playable).length} fighters for your runs and training.</p>
         <div class="character-grid scroll">${Object.entries(Data.fighters).filter(([, f]) => f.playable).map(([id, f]) => `
-          <button class="fighter-card ${id === S.run.fighterId ? 'selected' : ''}" data-act="choose-character" data-id="${id}" aria-pressed="${id === S.run.fighterId}" ${id === S.run.fighterId ? 'data-default' : ''}>
-            <img src="${rosterImages[f.rosterCell ?? PORTRAITS[id]]}" alt="" />
+          <button class="fighter-card ${id === S.run.fighterId ? 'selected' : ''}" data-act="choose-character" data-id="${id}" title="${f.bio || f.title}" aria-pressed="${id === S.run.fighterId}" ${id === S.run.fighterId ? 'data-default' : ''}>
+            <img src="${id === 'goro' ? goroImages['goro-form-0-idle0'] : rosterImages[f.rosterCell ?? PORTRAITS[id]]}" alt="" />
             <strong>${f.name}</strong><span>${f.title}</span>
             <small>${f.forms.slice(1).map(form => form.name).join(' · ')}</small>
           </button>`).join('')}</div>
@@ -599,7 +600,7 @@ export class UI {
           <ul class="tips two">
             <li>A run is one sitting: fight all five opponents in a row, from the canyon brawler to the warlord at the top.</li>
             <li>Every win levels you up (+${c.perWin.hp} Health, +${c.perWin.atk} Attack, +${c.perWin.def} Defense) and lets you pick one of three rewards: a new technique for your deck, or a stat boost.</li>
-            <li>Jin's final transformation, Tempest Ascended, unlocks after 2 wins and fires charged lightning beams.</li>
+            <li>Jin's final transformation, Tempest Ascended, unlocks after 2 wins and upgrades his charge to the three-strike Tempest Judgment.</li>
             <li>Health is full again at the start of every fight. Lose and you can spend one of your ${c.continues} continues to retry that fight.</li>
             <li>Nothing carries over: when the run ends you get a results screen, and the next run starts fresh. Only your settings are remembered.</li>
           </ul>
@@ -609,6 +610,13 @@ export class UI {
             <li>When the <b>Focus Gauge</b> fills, press ${P('focus')} to pause and pick up to three techniques of the same school. Unpicked cards stay in your hand.</li>
             <li>Flashing tiles warn of an incoming beam, rush or explosion. Move, block or Vanish.</li>
             <li>Press and hold ${P('block')} just before a basic or charged blast hits to <b>parry</b> it back. The perfect window is ${Data.config.parry.windowMs} ms. Holding block longer guards normally; special attacks cannot be reflected.</li>
+            <li><b>Unique charges:</b> Brakka sends a rockslide down his row (12 Ki). Kael channels flame through the next two tiles, leaving one second of fire (14 Ki). Aurelia strikes all rows of the opponent's release-locked column (14 Ki). These area attacks can be guarded or dodged, but not reflected.</li>
+            <li>Vaelis's charge places a <b>rune</b> at his current tile (10 Ki). For two seconds, his next two basic shots fire from that tile even if he changes rows. Enemy attacks can destroy the rune. The HUD shows charge cooldowns and remaining rune shots.</li>
+            <li><b>Jin:</b> lightning strikes a marked tile twice; dodge between strikes. <b>Goro:</b> a short palm fan pushes enemies and redirects incoming shots. <b>Renzai:</b> a legal forward step starts a three-hit rush; blocking or dodging the opener stops the combo.</li>
+            <li><b>Sora:</b> throw a returning disc, then move to choose its return row. Catch it for Ki; parrying it cancels the return. <b>Selune:</b> a moon ring strikes around the marked tile; its hollow center is safe. <b>Vorr:</b> a harpoon attaches a delayed pull; change rows or hit the caster to break the tether.</li>
+            <li><b>ZETA:</b> staggered mortars mark an L-shaped pattern. Shots build heat; stop firing to cool down. <b>Draal:</b> a gravity well pulls nearby enemies before a separately warned collapse. <b>Orun:</b> grow cover on the next open allied tile; normal blasts are absorbed, heavy blasts break through at half strength. Vanish consumes your cover for a vine escape.</li>
+            <li>Every character's higher forms upgrade their own charge: extra lightning echoes, stronger palm reversals, dragon finishers, faster discs, wider moon rings, tether landing pulses, larger mortar patterns, cross-shaped gravity collapses and reflecting briar cover. Each form has its own casting and power-up animation.</li>
+            <li><b>Transformed charges:</b> Brakka gains a magma aftershock, then a staggered second-row faultline. Kael gains three-tile flame reach, then a spreading flame tip. Aurelia gains a repeat column flash, then an advancing second column. Vaelis gains three relay shots, then four shots that split between the rune and his lane when they differ. Higher forms cost more Ki; the current cost appears beside Attack.</li>
             <li><b>Melee</b> reaches the tile directly in front of you in base form, two tiles in your second form and three in your third. Only the tile in front gets your form's full power: each tile further out hits like one form lower. Parry a punch thrown from the tile right in front of you and the attacker is stunned for a second. Press ${P('melee')} up to three times: two quick punches, then an uppercut that knocks the opponent back a tile. Blocking cuts the damage.</li>
             <li>Fire a beam into an enemy beam to start a <b>Beam Clash</b>, then mash ${P('attack')}.</li>
             <li>Your <b>power gauge</b> (under stamina) fills slowly during a fight, and faster when you land hits and techniques or parry. When it's full, press ${P('transform')} to transform. Forms last the rest of the fight, and the gauge then builds toward your next form.</li>

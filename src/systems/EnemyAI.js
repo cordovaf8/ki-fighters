@@ -1,6 +1,7 @@
 // EnemyAI: movement, defence, attacks and tactical decisions for the opponent.
 // It plays through the same Fighter interface as the human player.
 import { Data } from '../core/data.js';
+import {CHARGED_KITS} from './ChargedAttackForms.js';
 
 const STEPS = [[0, -1], [0, 1], [-1, 0], [1, 0]];
 
@@ -59,6 +60,10 @@ export class EnemyAI {
       }
     }
 
+    const relay=s.chargedAttacks?.relay(me);
+    if(relay&&!relay.aiMoved){relay.aiMoved=true;if(this.safeMove(0,-1)||this.safeMove(0,1))return;}
+    const disc=s.chargedAttacks?.activeDisc(me);
+    if(disc&&!disc.disc.aiMoved){disc.disc.aiMoved=true;if(this.safeMove(0,-1)||this.safeMove(0,1))return;}
     // 2. Power up once the power gauge is full.
     if (s.transform.ready(me) && Math.random() < 0.3 && s.transform.ascend(me)) return;
 
@@ -83,10 +88,14 @@ export class EnemyAI {
       }
     }
 
-    // 4. Basic Ki blasts whenever lined up with the player.
-    if (me.row === foe.row && now >= this.nextBlast) {
+    if(now>=this.nextBlast&&s.chargedAttacks?.canAim(me)&&Math.random()<(c.chargeChance??.3)){
+      this.nextBlast=now+1400;this.chargedShot();return;
+    }
+    if(me.id==='redhair'&&me.row===foe.row&&(foe.col-me.col)*me.facing>2&&this.safeMove(me.facing,0))return;
+    // 4. Relay shots use the rune's row even after the caster repositions.
+    if ((me.row === foe.row || relay?.tiles[0].row===foe.row) && now >= this.nextBlast) {
       this.nextBlast = now + c.blastCooldownMs * (0.8 + Math.random() * 0.5);
-      if (Math.random() < c.chargeChance) this.chargedShot();
+      if ((!s.chargedAttacks||!CHARGED_KITS[me.id])&&Math.random()<c.chargeChance)this.chargedShot();
       else me.fireBlast(false);
       return;
     }
@@ -232,7 +241,7 @@ export class EnemyAI {
   chargedShot() {
     const me = this.me;
     const s = this.scene;
-    const windup = 600;
+    const windup = Data.config.fighter.chargeMs;
     me.chargeNeed = windup;
     me.chargeStart = s.clock;
     me.lockFor(windup);
@@ -240,6 +249,7 @@ export class EnemyAI {
       if (me.chargeStart === null) return; // interrupted by a heavy hit
       me.chargeStart = null;
       if (me.alive && s.clock >= me.hurtUntil && !me.locked) me.fireBlast(true, true);
+      if(me.id==='sparring')this.nextThink=s.clock+300;
     });
   }
 }

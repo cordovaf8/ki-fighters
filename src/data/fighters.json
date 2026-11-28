@@ -31,7 +31,7 @@
         "drain": 0,
         "unlockWins": 0,
         "perks": [],
-        "note": "Standard Ki attacks",
+        "note": "Two marked lightning strikes",
         "spriteSet": "jin-base",
         "poseSprites": true,
         "spriteScale": 1
@@ -52,7 +52,7 @@
         "perks": [
           "blastBoost"
         ],
-        "note": "Enhanced Ki blasts",
+        "note": "Lightning echo also threatens a rear tile",
         "spriteSet": "jin-armor-01",
         "auraStyle": "jin-storm",
         "spriteScale": 1.03,
@@ -75,12 +75,11 @@
           "blastBoost",
           "fastTeleport"
         ],
-        "note": "Charged attack unleashes a lightning beam",
+        "note": "Three lightning strikes with an adjacent-row echo",
         "spriteSet": "jin-armor-02",
         "auraStyle": "jin-storm",
         "poseSprites": true,
         "auraScale": 1.65,
-        "chargedAttack": "beam",
         "spriteScale": 1.06
       }
     ],
@@ -91,19 +90,19 @@
     ]
   },
   "sparring": {
-    "name": "Old Master Goro",
-    "title": "Sparring Partner",
-    "archetype": "Trainer",
+    "name": "Sora Kuren",
+    "title": "Crimson Wayfarer",
+    "archetype": "Courier Duelist",
     "look": {
       "skin": "#e0b088",
-      "hair": "#e8e8ee",
-      "hairStyle": "bald",
-      "gi": "#8a5a2c",
+      "hair": "#4b173c",
+      "hairStyle": "ponytail",
+      "gi": "#442337",
       "giDark": "#64401e",
       "pants": "#3a3a44",
-      "trim": "#f0e0b0",
+      "trim": "#cf4b54",
       "boots": "#2a2030",
-      "ki": "#ffe9a0"
+      "ki": "#ff758b"
     },
     "forms": [
       {
@@ -117,7 +116,8 @@
         "perks": [],
         "spriteSet": "sparring-base",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Returning disc; move to choose its return lane"
       },
       {
         "id": "crimson_focus",
@@ -134,11 +134,12 @@
         "spriteSet": "sparring-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Faster disc and movement; catch refunds 4 Ki"
       },
       {
-        "id": "golden_grandmaster",
-        "name": "Golden Grandmaster",
+        "id": "dawn_wayfarer",
+        "name": "Dawn Wayfarer",
         "atk": 1.6,
         "speed": 1.3,
         "kiCost": 35,
@@ -152,7 +153,8 @@
         "spriteSet": "sparring-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Fastest disc and movement; catch refunds 6 Ki"
       }
     ],
     "playable": true,
@@ -166,7 +168,8 @@
       "punch",
       "punchBack",
       "uppercut"
-    ]
+    ],
+    "bio": "A former gate courier, Sora Kuren smuggled medicine through Vorr’s blockades until a convoy disappeared under her protection. She now guides refugees along the broken Concord routes, carrying a list of the missing. Goro taught her controlled breathing after she burned out her Ki on a failed rescue. She respects Jin’s compassion, trades routes and supplies with Brakka, and distrusts Aurelia’s promises of restored passage. Her Crimson Focus steadies the power she once wasted in panic; Dawn Wayfarer lets her defend a crossing long enough for others to escape."
   },
   "brakka": {
     "name": "Brakka",
@@ -278,7 +281,8 @@
         "perks": [],
         "spriteSet": "selune-base",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Moon ring surrounds a safe center"
       },
       {
         "id": "veil",
@@ -299,7 +303,8 @@
         "spriteSet": "selune-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Second moon-ring pulse"
       },
       {
         "id": "eclipse_sovereign",
@@ -317,7 +322,8 @@
         "spriteSet": "selune-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Diagonal outer ring follows the first pulse"
       }
     ],
     "playable": true,
@@ -361,7 +367,8 @@
         "perks": [],
         "spriteSet": "vorr-base",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Harpoon tethers, then pulls one legal tile"
       },
       {
         "id": "predator",
@@ -383,7 +390,8 @@
         "spriteSet": "vorr-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Successful pull refunds Ki and speeds charge recovery"
       },
       {
         "id": "star_devourer",
@@ -401,7 +409,8 @@
         "spriteSet": "vorr-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Pull adds a separately warned landing pulse"
       }
     ],
     "playable": true,
@@ -447,7 +456,8 @@
         "perks": [],
         "spriteSet": "zeta-base",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Three staggered L-pattern mortars; firing builds heat"
       },
       {
         "id": "overclock",
@@ -468,7 +478,8 @@
         "spriteSet": "zeta-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Fourth mortar repeats the first impact tile"
       },
       {
         "id": "omega_reactor",
@@ -486,7 +497,8 @@
         "spriteSet": "zeta-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Four-tile siege pattern; watch the increased heat"
       }
     ],
     "playable": true,
@@ -534,7 +546,8 @@
         "perks": [],
         "spriteSet": "draal-base",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Gravity pull precedes a warned collapse"
       },
       {
         "id": "unbound",
@@ -555,7 +568,8 @@
         "spriteSet": "draal-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Second delayed collapse on the marked tile"
       },
       {
         "id": "true_unbound",
@@ -579,7 +593,8 @@
         "spriteSet": "draal-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Cross-shaped collapse with a longer escape warning"
       }
     ],
     "playable": true,
@@ -710,7 +725,8 @@
         "perks": [],
         "spriteSet": "green-form-0",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Grow cover ahead; Vanish consumes it for an escape"
       },
       {
         "id": "emerald_surge",
@@ -727,7 +743,8 @@
         "spriteSet": "green-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Cover absorbs two shots and reflects one normal blast"
       },
       {
         "id": "verdant_guardian",
@@ -746,7 +763,8 @@
         "spriteSet": "green-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Cover absorbs three shots and reflects two normal blasts"
       }
     ],
     "meleePoses": [
@@ -790,7 +808,8 @@
         "perks": [],
         "spriteSet": "redgi-form-0",
         "poseSprites": true,
-        "spriteScale": 1
+        "spriteScale": 1,
+        "note": "Forward step and hit-confirmed three-hit rush"
       },
       {
         "id": "crimson_rush",
@@ -807,7 +826,8 @@
         "spriteSet": "redgi-form-1",
         "poseSprites": true,
         "spriteScale": 1.03,
-        "auraScale": 1.1
+        "auraScale": 1.1,
+        "note": "Faster recovery after the confirmed rush"
       },
       {
         "id": "scarlet_dragon",
@@ -826,7 +846,8 @@
         "spriteSet": "redgi-form-2",
         "poseSprites": true,
         "spriteScale": 1.06,
-        "auraScale": 1.5
+        "auraScale": 1.5,
+        "note": "Dragon finisher threatens an adjacent row"
       }
     ],
     "meleePoses": [
@@ -994,5 +1015,87 @@
       "punchBack",
       "uppercut"
     ]
+  },
+  "goro": {
+    "name": "Master Goro",
+    "title": "The Last Concord Master",
+    "archetype": "Elder Guardian",
+    "look": {
+      "skin": "#dba77f",
+      "hair": "#eeeeea",
+      "hairStyle": "bald",
+      "gi": "#bd782f",
+      "giDark": "#6b4b2c",
+      "pants": "#254b4d",
+      "trim": "#f4e3b0",
+      "boots": "#3d3430",
+      "ki": "#ffe28a"
+    },
+    "forms": [
+      {
+        "id": "base",
+        "name": "Base",
+        "atk": 1,
+        "speed": 1,
+        "kiCost": 0,
+        "drain": 0,
+        "unlockWins": 0,
+        "perks": [],
+        "spriteSet": "goro-form-0",
+        "poseSprites": true,
+        "spriteScale": 1,
+        "note": "Short palm fan shoves and redirects one shot"
+      },
+      {
+        "id": "crimson_focus",
+        "name": "Crimson Focus",
+        "atk": 1.25,
+        "speed": 1.1,
+        "kiCost": 25,
+        "drain": 3,
+        "unlockWins": 0,
+        "aura": "#ff5269",
+        "perks": [
+          "blastBoost"
+        ],
+        "spriteSet": "goro-form-1",
+        "poseSprites": true,
+        "spriteScale": 1.03,
+        "auraScale": 1.1,
+        "note": "Redirecting a shot refunds Ki"
+      },
+      {
+        "id": "golden_grandmaster",
+        "name": "Golden Grandmaster",
+        "atk": 1.6,
+        "speed": 1.3,
+        "kiCost": 35,
+        "drain": 5,
+        "unlockWins": 0,
+        "aura": "#ffe176",
+        "perks": [
+          "blastBoost",
+          "fastTeleport"
+        ],
+        "spriteSet": "goro-form-2",
+        "poseSprites": true,
+        "spriteScale": 1.06,
+        "auraScale": 1.5,
+        "note": "Second gust; redirect up to two shots"
+      }
+    ],
+    "playable": true,
+    "stats": {
+      "hp": 300,
+      "ki": 100,
+      "atk": 100,
+      "def": 100
+    },
+    "meleePoses": [
+      "punch",
+      "punchBack",
+      "uppercut"
+    ],
+    "bio": "One of the guardians who defeated Draal thirty years ago, Goro shattered the Concord Engine knowing some colonies would be stranded. He withdrew to Grandmaster Courtyard, raised Jin, and trained Renzai and the courier Sora Kuren. His warmth and teasing conceal the cost of those decisions. Crimson Focus restores his disciplined wartime strength; Golden Grandmaster awakens his surviving guardian armor. His oldest rival is Draal, his uneasy former ally is Aurelia, and his greatest fear is that protecting his students through secrecy will cost him their trust."
   }
 }

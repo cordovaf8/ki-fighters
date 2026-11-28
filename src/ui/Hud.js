@@ -2,6 +2,7 @@
 // Plain DOM, styled in CSS, updated every frame with change detection.
 import { Data } from '../core/data.js';
 import { P } from './prompts.js';
+import {CHARGED_KITS,chargedKit} from '../systems/ChargedAttackForms.js';
 
 const HINTS = [
   ['move', 'Move'],
@@ -43,6 +44,7 @@ export class Hud {
     this.el.classList.remove('hidden');
     this.put('p-name', 'text', player.name);
     this.put('e-name', 'text', enemy.name);
+    this.put('hint','html',HINTS.map(([action,label])=>`<span>${P(action)} ${action==='attack'&&CHARGED_KITS[player.id]?`Hold: ${CHARGED_KITS[player.id].name} (${CHARGED_KITS[player.id].cost} Ki)`:label}</span>`).join(''));
     this.clash(false);
   }
 
@@ -51,6 +53,12 @@ export class Hud {
   }
 
   status(f, now) {
+    if(f.guardBroken)return 'GUARD BROKEN';
+    if(f.chargedCast)return f.chargedCast.kit.name.toUpperCase();
+    const relay=f.scene.chargedAttacks?.relay(f);
+    if(relay)return `RELAY ${relay.shots} SHOTS · ${((relay.until-now)/1000).toFixed(1)}s`;
+    const innate=f.scene.chargedAttacks?.status(f);if(innate)return innate;
+    if(CHARGED_KITS[f.id]&&now<(f.chargedReadyAt||0))return `${chargedKit(f).name.toUpperCase()} · ${((f.chargedReadyAt-now)/1000).toFixed(1)}s`;
     if (f.guardBroken) return 'GUARD BROKEN';
     if (now < f.counterUntil) return 'AFTERIMAGE READY';
     if (now < (f.shadowUntil || 0)) return 'SHADOW STEP';
@@ -72,6 +80,8 @@ export class Hud {
 
   update(p, e, gauge) {
     const now = p.scene.clock;
+    const kit=chargedKit(p);
+    if(kit)this.put('hint','html',HINTS.map(([action,label])=>`<span>${P(action)} ${action==='attack'?`Hold: ${kit.name} (${kit.cost} Ki)`:label}</span>`).join(''));
     const ratio = (v, max) => Math.max(0, Math.min(1, v / max)).toFixed(3);
 
     this.put('p-hp', 'scale', ratio(p.hp, p.maxHp));

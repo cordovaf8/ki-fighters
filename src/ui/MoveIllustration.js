@@ -1,3 +1,4 @@
+import { goroImages } from '../assets/goro-images.js';
 import { basePoseImages } from '../assets/base-pose-images.js';
 
 // Small tactical illustrations use the same fighter art as the game.
@@ -5,7 +6,7 @@ export function moveIllustration(t, fighterId = 'jin') {
   const p = t.params || {}, effect = t.effect, color = {ki:'#62ddff',body:'#ffad63',spirit:'#c7a0ff'}[t.school] || '#62ddff';
   const attack = ['projectiles','beam','hook'].includes(effect), support = ['restoreKi','heal','ascend','buff','counter','shadow','mirror'].includes(effect);
   const pose = effect === 'beam' ? 'beam' : attack ? 'shoot' : support ? 'power' : 'punch';
-  const art = basePoseImages[`${fighterId}-base-${pose}`] || basePoseImages[`jin-base-${pose}`];
+  const art = goroImages[`${fighterId}-form-0-${pose}`] || basePoseImages[`${fighterId}-base-${pose}`] || basePoseImages[`jin-base-${pose}`];
   const foe = basePoseImages['brakka-base-hurt'];
   let tiles = '', marks = '';
   const affected = (c,r) => {

@@ -64,6 +64,7 @@ export class TransformationSystem {
       f.power = 0;
     }
     const target = f.formIndex + 1;
+    f.transformVisual={target,start:s.clock,end:s.clock+600};
     f.locked = true;
     f.armor = true;
     f.chargeStart = null;
@@ -78,6 +79,7 @@ export class TransformationSystem {
     S.audio.play('transform', f);
 
     s.after(600, () => {
+      f.transformVisual=null;
       f.armor = false;
       f.locked = false;
       f.clearPose();

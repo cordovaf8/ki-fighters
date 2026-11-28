@@ -111,6 +111,7 @@ function buildPoseFighter(scene, key, form, poses) {
       i * W + (W - w) / 2, H - h - 3, w, h);
     tex.add(pose, 0, i * W, 0, W, H);
     if (pose === 'idle0') {
+      tex.bodyMetrics={height:h,width:w,feetGap:3};
       // Keep the aura's original alignment independently of the new pose crops.
       if (form.auraStyle === 'jin-storm') {
         const reference = scene.textures.get('jin-armor-01-idle').getSourceImage();

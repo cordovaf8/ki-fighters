@@ -35,12 +35,12 @@ try {
 const { Fighter, CombatSystem, BattleScene, Data, S, loadData } = runtime;
 loadData();
 
-test('Jin has two transformations and the fully armored final form unlocks charged beams', () => {
+test('Jin has two transformations and keeps his unique charge in his armored final form', () => {
   const def = Data.fighters.jin;
-  const isBeam = (formIndex) => runtime.finalChargeIsBeam({ def, formIndex, form: def.forms[formIndex] });
+  const isBeam = (formIndex) => runtime.finalChargeIsBeam({ id: 'jin', def, formIndex, form: def.forms[formIndex] });
   assert.equal(isBeam(0), false); assert.equal(isBeam(1), false);
   assert.equal(def.forms.length, 3);
-  assert.equal(isBeam(2), true);
+  assert.equal(isBeam(2), false);
 });
 S.audio = { play() {} }; S.input = { rumble() {} }; S.ui = { hud: { update() {} } };
 
@@ -234,4 +234,19 @@ test('charging audio is throttled, ready sounds once, and cancellation stops it'
     assert.equal(sounds.filter(x => x === 'charge').length, 2);
     assert.equal(player.chargeSoundReady, false);
   } finally { S.audio = original; }
+});
+
+test('Sora keeps her artwork while Master Goro is a separate selectable trainer', () => {
+  assert.equal(Data.fighters.sparring.name, 'Sora Kuren');
+  assert.equal(Data.fighters.goro.name, 'Master Goro');
+  assert.equal(Data.opponents.training.fighter, 'goro');
+  assert.ok(Data.fighters.goro.playable && Data.fighters.sparring.playable);
+  assert.equal(Data.fighters.goro.forms.length, 3);
+  assert.ok(Data.fighters.goro.bio.includes('Draal'));
+  assert.ok(Data.fighters.sparring.bio.includes('courier'));
+  for (let i = 0; i < 3; i++) {
+    assert.equal(Data.fighters.goro.forms[i].spriteSet, `goro-form-${i}`);
+    assert.ok(Data.fighters.goro.forms[i].poseSprites);
+    assert.notEqual(Data.fighters.goro.forms[i].spriteSet, Data.fighters.sparring.forms[i].spriteSet);
+  }
 });

@@ -1,7 +1,8 @@
 // Opponent identity owns the arena in every battle mode.
 export const ARENAS = {
   jin: { name: 'Stormbreak Summit', kind: 'storm', sky: [0x101d37, 0x426785], ground: 0x182c3b, accent: 0x87eaff },
-  sparring: { name: 'Grandmaster Courtyard', kind: 'dojo', sky: [0x434368, 0xe7ae88], ground: 0x3a3541, accent: 0xffd89b },
+  goro: { name: 'Grandmaster Courtyard', kind: 'dojo', sky: [0x434368, 0xe7ae88], ground: 0x3a3541, accent: 0xffd89b },
+  sparring: { name: 'Wayfarer Relay', kind: 'temple', sky: [0x392640, 0xc47987], ground: 0x402c43, accent: 0xffa5bc },
   brakka: { name: 'Titan Canyon', kind: 'canyon', sky: [0x733644, 0xf8ae70], ground: 0x57312a, accent: 0xf4a45e },
   selune: { name: 'Moonveil Lake', kind: 'moon', sky: [0x090f30, 0x454a80], ground: 0x171f3d, accent: 0xd5d6ff },
   vorr: { name: 'Star Raider Outpost', kind: 'space', sky: [0x0a0c27, 0x472763], ground: 0x24203b, accent: 0xa581fa },

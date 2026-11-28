@@ -1,7 +1,8 @@
 import { PROJECTILE_STYLES } from './ProjectileStyles.js';
+import { CHARGED_KITS } from './ChargedAttackForms.js';
 
 export const BEAM_NAMES = {
-  jin: 'Tempest Lightning', sparring: 'Golden Palm Stream',
+  jin: 'Tempest Lightning', sparring: 'Dawn Crossing', goro: 'Golden Palm Stream',
   brakka: 'Magma Torrent', selune: 'Eclipse Ray', vorr: 'Alien Plasma Lance',
   zeta: 'Reactor Laser', draal: 'Calamity Dragon Breath', redhair: 'Inferno Torrent',
   green: 'Verdant Thorn Stream', redgi: 'Scarlet Dragon Breath',
@@ -9,6 +10,7 @@ export const BEAM_NAMES = {
 };
 
 export function finalChargeIsBeam(fighter) {
+  if (CHARGED_KITS[fighter.id]) return false;
   return fighter.formIndex > 0 && (fighter.form?.chargedAttack === 'beam' || fighter.formIndex === fighter.def.forms.length - 1);
 }
 

@@ -1,3 +1,5 @@
+import { goroImages } from '../assets/goro-images.js';
+import {chargeFidelity,chargeFidelityImages} from '../assets/charge-fidelity.js';
 import { jinArmorImages } from '../assets/jin-armor-images.js';
 import Phaser from 'phaser';
 import { rosterImages } from '../assets/roster-images.js';
@@ -34,6 +36,9 @@ export class BootScene extends Phaser.Scene {
   }
 
   preload() {
+    // Data URLs preserve full cells and keep local-file WebGL textures origin-clean.
+    Object.entries(chargeFidelity).forEach(([id,meta])=>this.load.spritesheet(`charge-cast-${id}`,chargeFidelityImages[id],{frameWidth:meta.frameWidth,frameHeight:meta.frameHeight}));
+    Object.entries(goroImages).forEach(([key,url])=>this.load.image(key,url));
     Object.entries(jinArmorImages).forEach(([key, url]) => this.load.image(key, url));
     Object.entries(rosterMeleeImages).forEach(([key, url]) => this.load.image(key, url));
     Object.entries(jinMeleeImages).forEach(([key, url]) => this.load.image(key, url));

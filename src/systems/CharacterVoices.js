@@ -1,7 +1,8 @@
 // Pitch, vocal resonances, breath and duration give each fighter a distinct voice.
 export const VOICES = {
   jin: { pitch: 155, formants: [760, 1250, 2550], duration: .8, rasp: .08 },
-  sparring: { pitch: 119, formants: [620, 1100, 2200], duration: .65, rasp: .17 },
+  goro: { pitch: 119, formants: [620, 1100, 2200], duration: .65, rasp: .17 },
+  sparring: { pitch: 225, formants: [850, 1550, 2800], duration: .8, rasp: .07 },
   brakka: { pitch: 78, formants: [480, 900, 1850], duration: .95, rasp: .25 },
   selune: { pitch: 245, formants: [880, 1500, 2900], duration: .9, rasp: .03 },
   vorr: { pitch: 103, formants: [510, 1400, 2350], duration: .75, rasp: .19 },
